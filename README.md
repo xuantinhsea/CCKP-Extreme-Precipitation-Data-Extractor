@@ -9,6 +9,14 @@ viewed as tables and charts and exported to CSV or PNG.
 
 ![Main window](docs/images/window_tour.png)
 
+## Download
+
+**[⬇ Download the latest version for Windows](https://github.com/xuantinhsea/CCKP-Extreme-Precipitation-Data-Extractor/releases/latest)**
+
+On the release page, choose `CCKP_Extractor_v…_Windows_x64.zip`: the program
+with the user manual and examples. No Python installation is needed. Unzip it,
+add the CCKP data (see [Data](#data)) and run `CCKP_Extractor.exe`.
+
 ## Features
 
 - Pick a country and a national or sub-national region.
