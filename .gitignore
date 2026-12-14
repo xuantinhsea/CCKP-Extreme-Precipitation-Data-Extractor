@@ -1,0 +1,31 @@
+# CCKP extremes dataset (large; download and unpack locally)
+extremesdata.tar
+extremesdata/
+
+# Build output from build_exe.bat
+build/
+dist/
+*.spec
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local editor settings (contain machine-specific paths)
+.vscode/
+.idea/
+
+# Local outputs, scratch folders and backups
+data/
+Cagayan/
+delme/
+cckp_gui_v4_backup.py
+CCKP_Subnational_Codes_Sample.csv
+Time-series_output.csv
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store

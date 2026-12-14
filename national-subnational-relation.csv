@@ -1,0 +1,3412 @@
+﻿State Code,State,Country ISO3,Country Code,Country Name
+40542,Bubanza,BDI,43,Burundi
+40543,Bujumbura Mairie,BDI,43,Burundi
+40544,Bujumbura Rural,BDI,43,Burundi
+40545,Bururi,BDI,43,Burundi
+40546,Cankuzo,BDI,43,Burundi
+40547,Cibitoke,BDI,43,Burundi
+40548,Gitega,BDI,43,Burundi
+40549,Karuzi,BDI,43,Burundi
+40550,Kayanza,BDI,43,Burundi
+40551,Kirundo,BDI,43,Burundi
+40552,Makamba,BDI,43,Burundi
+40553,Muramvya,BDI,43,Burundi
+40554,Muyinga,BDI,43,Burundi
+40555,Mwaro,BDI,43,Burundi
+40556,Ngozi,BDI,43,Burundi
+40557,Rutana,BDI,43,Burundi
+40558,Ruyigi,BDI,43,Burundi
+592,Administrative unit not available,ATF,88,French Southern and Antarctic Lands (Fr.)
+696,Administrative unit not available,IOT,38,British Indian Ocean Territory (U.K.)
+967,Anjouan,COM,58,Comoros
+968,Moheli,COM,58,Comoros
+969,Ngazidja,COM,58,Comoros
+1093,Ali Sabieh,DJI,70,Djibouti
+1094,Dikhil,DJI,70,Djibouti
+1095,Djibouti,DJI,70,Djibouti
+1096,Obock,DJI,70,Djibouti
+1097,Tadjourah,DJI,70,Djibouti
+1205,Anseba,ERI,77,Eritrea
+1206,Archipelagos,ERI,77,Eritrea
+1207,Debub,ERI,77,Eritrea
+1208,Debubawi Keih Bahri,ERI,77,Eritrea
+1209,Gash Barka,ERI,77,Eritrea
+1210,Maekel,ERI,77,Eritrea
+1211,Semenawi Keih Bahri,ERI,77,Eritrea
+1227,Addis Ababa,ETH,79,Ethiopia
+1228,Afar,ETH,79,Ethiopia
+1229,Amhara,ETH,79,Ethiopia
+1230,Beneshangul Gumu,ETH,79,Ethiopia
+1231,Dire Dawa,ETH,79,Ethiopia
+1232,Gambela,ETH,79,Ethiopia
+1233,Hareri,ETH,79,Ethiopia
+47678,Oromia,ETH,79,Ethiopia
+1236,SNNPR,ETH,79,Ethiopia
+47679,Somali,ETH,79,Ethiopia
+1237,Tigray,ETH,79,Ethiopia
+1238,Administrative unit not available,ATF,88,French Southern and Antarctic Lands (Fr.)
+1335,Administrative unit not available,ATF,88,French Southern and Antarctic Lands (Fr.)
+1713,Administrative unit not available,ATF,88,French Southern and Antarctic Lands (Fr.)
+51325,Central,KEN,133,Kenya
+51326,Coast,KEN,133,Kenya
+51327,Eastern,KEN,133,Kenya
+51328,Nairobi,KEN,133,Kenya
+51329,North Eastern,KEN,133,Kenya
+51330,Nyanza,KEN,133,Kenya
+51331,Rift Valley,KEN,133,Kenya
+51332,Western,KEN,133,Kenya
+41750,Alaotra Mangoro,MDG,150,Madagascar
+41751,Amoron I Mania,MDG,150,Madagascar
+41752,Analamanga,MDG,150,Madagascar
+41753,Analanjirofo,MDG,150,Madagascar
+41754,Androy,MDG,150,Madagascar
+41755,Anosy,MDG,150,Madagascar
+41756,Atsimo Andrefana,MDG,150,Madagascar
+41757,Atsimo Atsinanana,MDG,150,Madagascar
+41758,Atsinanana,MDG,150,Madagascar
+41759,Betsiboka,MDG,150,Madagascar
+41760,Boeny,MDG,150,Madagascar
+41761,Bongolava,MDG,150,Madagascar
+41762,Diana,MDG,150,Madagascar
+41763,Haute Matsiatra,MDG,150,Madagascar
+41764,Ihorombe,MDG,150,Madagascar
+41765,Itasy,MDG,150,Madagascar
+41766,Melaky,MDG,150,Madagascar
+41767,Menabe,MDG,150,Madagascar
+41768,Sava,MDG,150,Madagascar
+41769,Sofia,MDG,150,Madagascar
+41770,Vakinankaratra,MDG,150,Madagascar
+41771,Vatovavy Fitovinany,MDG,150,Madagascar
+2112,Cabo Delgado,MOZ,170,Mozambique
+2113,Gaza,MOZ,170,Mozambique
+2114,Inhambane,MOZ,170,Mozambique
+2115,Manica,MOZ,170,Mozambique
+2118,Nampula,MOZ,170,Mozambique
+2119,Niassa,MOZ,170,Mozambique
+2120,Sofala,MOZ,170,Mozambique
+2121,Tete,MOZ,170,Mozambique
+2122,Zambezia,MOZ,170,Mozambique
+41373,Maputo,MOZ,170,Mozambique
+65246,Lago niassa,MOZ,170,Mozambique
+2017,Administrative unit not available,MUS,160,Mauritius
+2018,Black River,MUS,160,Mauritius
+2019,Flacq,MUS,160,Mauritius
+2020,Grand Port,MUS,160,Mauritius
+2021,Moka,MUS,160,Mauritius
+2022,Pamplemousses,MUS,160,Mauritius
+2023,Plaines Wilhems,MUS,160,Mauritius
+2024,Port Louis,MUS,160,Mauritius
+2025,Riviere Du Rempart,MUS,160,Mauritius
+2026,Savanne,MUS,160,Mauritius
+1888,Central Region,MWI,152,Malawi
+1889,Northern Region,MWI,152,Malawi
+1890,Southern Region,MWI,152,Malawi
+65268,Area under National Administration,MWI,152,Malawi
+2027,Administrative unit not available,FRA,85,France
+2590,Arrondissement_du_vent,FRA,85,France
+2591,Arrondissement_souse_le_vent,FRA,85,France
+21969,East/Iburasirazuba,RWA,205,Rwanda
+21970,Kigali City/Umujyi wa Kigali,RWA,205,Rwanda
+21971,North/Amajyaruguru,RWA,205,Rwanda
+21972,South/Amajyepfo,RWA,205,Rwanda
+21973,West/Iburengerazuba,RWA,205,Rwanda
+2688,Awdal,SOM,226,Somalia
+2689,Bakool,SOM,226,Somalia
+2690,Bari,SOM,226,Somalia
+2691,Bay,SOM,226,Somalia
+2692,Banadir,SOM,226,Somalia
+2693,Galgaduud,SOM,226,Somalia
+2694,Gedo,SOM,226,Somalia
+2695,Hiraan,SOM,226,Somalia
+2696,Juba Hoose,SOM,226,Somalia
+2697,Shabelle Hoose,SOM,226,Somalia
+2698,Juba Dhexe,SOM,226,Somalia
+2699,Shabelle Dhexe,SOM,226,Somalia
+2700,Mudug,SOM,226,Somalia
+2701,Nugaal,SOM,226,Somalia
+2702,Sanaag,SOM,226,Somalia
+2703,Sool,SOM,226,Somalia
+2704,Togdheer,SOM,226,Somalia
+2705,Woqooyi Galbeed,SOM,226,Somalia
+2746,El Buheyrat,SSD,74,South Sudan
+2747,Unity,SSD,74,South Sudan
+2748,Central Equatoria,SSD,74,South Sudan
+2750,Eastern Equatoria,SSD,74,South Sudan
+2751,Jonglei,SSD,74,South Sudan
+2754,Northern Bahr El Ghazal,SSD,74,South Sudan
+2765,Warab,SSD,74,South Sudan
+2766,Western Bahr El Ghazal,SSD,74,South Sudan
+2768,Western Equatoria,SSD,74,South Sudan
+37021,Upper Nile,SSD,74,South Sudan
+61135,Aldabra,SYC,220,Seychelles
+61136,Alphonse,SYC,220,Seychelles
+61137,Anse Aux Pins,SYC,220,Seychelles
+61138,Anse Boileau,SYC,220,Seychelles
+61139,Anse Etoile,SYC,220,Seychelles
+61140,Anse Royale,SYC,220,Seychelles
+61141,Aride,SYC,220,Seychelles
+61142,Assumption,SYC,220,Seychelles
+61143,Astove,SYC,220,Seychelles
+61144,Au Cap,SYC,220,Seychelles
+61145,Baie Lazare,SYC,220,Seychelles
+61146,Beau Vallon,SYC,220,Seychelles
+61147,Bel Air,SYC,220,Seychelles
+61148,Belombre,SYC,220,Seychelles
+61149,Bijoutier,SYC,220,Seychelles
+61150,Bird,SYC,220,Seychelles
+61153,Cascade,SYC,220,Seychelles
+61154,Cerf Island,SYC,220,Seychelles
+61155,Conception,SYC,220,Seychelles
+61156,Cosmoledo,SYC,220,Seychelles
+61157,Cousin,SYC,220,Seychelles
+61158,Cousine,SYC,220,Seychelles
+61159,Curieuse,SYC,220,Seychelles
+61160,Darros,SYC,220,Seychelles
+61161,Denis,SYC,220,Seychelles
+61162,Desnoeufs,SYC,220,Seychelles
+61163,Desroches,SYC,220,Seychelles
+61164,English River,SYC,220,Seychelles
+61165,Farquhar,SYC,220,Seychelles
+61166,Felicite,SYC,220,Seychelles
+61167,Fregate,SYC,220,Seychelles
+61168,Glacis,SYC,220,Seychelles
+61169,Grand Anse Mahe,SYC,220,Seychelles
+61170,Grande Soeur,SYC,220,Seychelles
+61174,Ile du Sud,SYC,220,Seychelles
+61178,La Digue,SYC,220,Seychelles
+61179,Les Mamelles,SYC,220,Seychelles
+61182,Marie-Louise,SYC,220,Seychelles
+61183,Mont Buxton,SYC,220,Seychelles
+61184,Mont Fleuri,SYC,220,Seychelles
+61186,North Island,SYC,220,Seychelles
+61187,Petite Soeur,SYC,220,Seychelles
+61188,Plaisance,SYC,220,Seychelles
+61189,Platte,SYC,220,Seychelles
+61190,Pointe Larue,SYC,220,Seychelles
+61191,Poivre,SYC,220,Seychelles
+61192,Port Glaud,SYC,220,Seychelles
+61193,Praslin,SYC,220,Seychelles
+61194,Providence,SYC,220,Seychelles
+61195,Remire,SYC,220,Seychelles
+61196,Roche Caiman,SYC,220,Seychelles
+61199,Silhouette,SYC,220,Seychelles
+61200,St Louis,SYC,220,Seychelles
+61201,St. Francois,SYC,220,Seychelles
+61202,St. Joseph Atoll,SYC,220,Seychelles
+61203,St. Pierre,SYC,220,Seychelles
+61204,Ste Anne,SYC,220,Seychelles
+61205,Takamaka,SYC,220,Seychelles
+61206,Therese,SYC,220,Seychelles
+61207,Coetivy,SYC,220,Seychelles
+2992,Administrative unit not available,ATF,88,French Southern and Antarctic Lands (Fr.)
+48357,Arusha,TZA,257,Tanzania
+48358,Dar-es-salaam,TZA,257,Tanzania
+48359,Dodoma,TZA,257,Tanzania
+115002,Geita,TZA,257,Tanzania
+115003,Iringa,TZA,257,Tanzania
+115004,Kagera,TZA,257,Tanzania
+48371,Kaskazini Pemba,TZA,257,Tanzania
+48372,Kaskazini Unguja,TZA,257,Tanzania
+115005,Katavi,TZA,257,Tanzania
+48362,Kigoma,TZA,257,Tanzania
+48363,Kilimanjaro,TZA,257,Tanzania
+48378,Kusini Pemba,TZA,257,Tanzania
+48379,Kusini Unguja,TZA,257,Tanzania
+48364,Lindi,TZA,257,Tanzania
+48365,Manyara,TZA,257,Tanzania
+48366,Mara,TZA,257,Tanzania
+48367,Mbeya,TZA,257,Tanzania
+48382,Mjini Magharibi,TZA,257,Tanzania
+48368,Morogoro,TZA,257,Tanzania
+48369,Mtwara,TZA,257,Tanzania
+115006,Mwanza,TZA,257,Tanzania
+115007,Njombe,TZA,257,Tanzania
+48373,Pwani,TZA,257,Tanzania
+115008,Rukwa,TZA,257,Tanzania
+48375,Ruvuma,TZA,257,Tanzania
+115009,Shinyanga,TZA,257,Tanzania
+115010,Simiyu,TZA,257,Tanzania
+48377,Singida,TZA,257,Tanzania
+48380,Tabora,TZA,257,Tanzania
+48381,Tanga,TZA,257,Tanzania
+3104,Adjumani,UGA,253,Uganda
+3110,Busia,UGA,253,Uganda
+3112,Hoima,UGA,253,Uganda
+3114,Jinja,UGA,253,Uganda
+3115,Kabale,UGA,253,Uganda
+3117,Kalangala,UGA,253,Uganda
+3121,Kasese,UGA,253,Uganda
+3123,Kibaale,UGA,253,Uganda
+3125,Kisoro,UGA,253,Uganda
+3136,Moyo,UGA,253,Uganda
+3141,Ntungamo,UGA,253,Uganda
+3145,Ssembabule,UGA,253,Uganda
+42180,Kabarole,UGA,253,Uganda
+42181,Kaberamaido,UGA,253,Uganda
+42182,Kampala,UGA,253,Uganda
+42183,Kamwenge,UGA,253,Uganda
+42184,Kanungu,UGA,253,Uganda
+42185,Kayunga,UGA,253,Uganda
+42189,Mayuge,UGA,253,Uganda
+42195,Nakasongola,UGA,253,Uganda
+42197,Rukungiri,UGA,253,Uganda
+42200,Wakiso,UGA,253,Uganda
+42201,Yumbe,UGA,253,Uganda
+47067,Amolatar,UGA,253,Uganda
+47068,Amuria,UGA,253,Uganda
+47071,Butaleja,UGA,253,Uganda
+47072,Ibanda,UGA,253,Uganda
+47073,Isingiro,UGA,253,Uganda
+47074,Kaabong,UGA,253,Uganda
+47075,Kaliro,UGA,253,Uganda
+47078,Katakwi,UGA,253,Uganda
+47079,Kiruhura,UGA,253,Uganda
+47080,Koboko,UGA,253,Uganda
+47083,Luwero,UGA,253,Uganda
+47085,Mbale,UGA,253,Uganda
+47086,Mbarara,UGA,253,Uganda
+47087,Mityana,UGA,253,Uganda
+47088,Mubende,UGA,253,Uganda
+47089,Nakaseke,UGA,253,Uganda
+47090,Tororo,UGA,253,Uganda
+747,Budaka,UGA,253,Uganda
+743,Abim,UGA,253,Uganda
+745,Amuru,UGA,253,Uganda
+753,Buliisa,UGA,253,Uganda
+765,Kotido,UGA,253,Uganda
+774,Namutumba,UGA,253,Uganda
+780,Maracha,UGA,253,Uganda
+782,Oyam,UGA,253,Uganda
+789,Dokolo,UGA,253,Uganda
+1057,Arua,UGA,253,Uganda
+769,Manafwa,UGA,253,Uganda
+788,Bukedea,UGA,253,Uganda
+1080,Bududa,UGA,253,Uganda
+1371,Rakai,UGA,253,Uganda
+1372,Lyantonde,UGA,253,Uganda
+744,Amudat,UGA,253,Uganda
+749,Buikwe,UGA,253,Uganda
+756,Buyende,UGA,253,Uganda
+760,Kamuli,UGA,253,Uganda
+763,Kitgum,UGA,253,Uganda
+767,Lamwo,UGA,253,Uganda
+773,Nakapiripirit,UGA,253,Uganda
+776,Nebbi,UGA,253,Uganda
+781,Otuke,UGA,253,Uganda
+787,Zombo,UGA,253,Uganda
+1361,Kyegegwa,UGA,253,Uganda
+1362,Kyenjojo,UGA,253,Uganda
+746,Apac,UGA,253,Uganda
+748,Bugiri,UGA,253,Uganda
+750,Bukomansimbi,UGA,253,Uganda
+751,Bukwo,UGA,253,Uganda
+752,Bulambuli,UGA,253,Uganda
+754,Bundibugyo,UGA,253,Uganda
+755,Bushenyi,UGA,253,Uganda
+757,Butambala,UGA,253,Uganda
+758,Iganga,UGA,253,Uganda
+759,Kalungu,UGA,253,Uganda
+761,Kapchorwa,UGA,253,Uganda
+762,Sheema,UGA,253,Uganda
+764,Kole,UGA,253,Uganda
+766,Kween,UGA,253,Uganda
+768,Luuka,UGA,253,Uganda
+770,Masaka,UGA,253,Uganda
+771,Masindi,UGA,253,Uganda
+772,Moroto,UGA,253,Uganda
+775,Napak,UGA,253,Uganda
+777,Ngora,UGA,253,Uganda
+778,Buhweju,UGA,253,Uganda
+779,Ntoroko,UGA,253,Uganda
+783,Pader,UGA,253,Uganda
+784,Rubirizi,UGA,253,Uganda
+785,Sironko,UGA,253,Uganda
+786,Soroti,UGA,253,Uganda
+790,Agago,UGA,253,Uganda
+852,Alebtong,UGA,253,Uganda
+1082,Buvuma,UGA,253,Uganda
+1086,Gomba,UGA,253,Uganda
+1089,Gulu,UGA,253,Uganda
+1234,Kiboga,UGA,253,Uganda
+1235,Kibuku,UGA,253,Uganda
+1241,Kiryandongo,UGA,253,Uganda
+1261,Kumi,UGA,253,Uganda
+1344,Kyankwanzi,UGA,253,Uganda
+1360,Mitooma,UGA,253,Uganda
+1363,Mpigi,UGA,253,Uganda
+1364,Nwoya,UGA,253,Uganda
+1365,Serere,UGA,253,Uganda
+1366,Lwengo,UGA,253,Uganda
+1367,Mukono,UGA,253,Uganda
+1368,Namayingo,UGA,253,Uganda
+1369,Pallisa,UGA,253,Uganda
+1370,Lira,UGA,253,Uganda
+3426,Central,ZMB,270,Zambia
+3427,Copperbelt,ZMB,270,Zambia
+3428,Eastern,ZMB,270,Zambia
+3429,Luapula,ZMB,270,Zambia
+3430,Lusaka,ZMB,270,Zambia
+3431,North-Western,ZMB,270,Zambia
+3432,Northern,ZMB,270,Zambia
+3433,Southern,ZMB,270,Zambia
+3434,Western,ZMB,270,Zambia
+3437,Manicaland,ZWE,271,Zimbabwe
+3438,Mashonaland Central,ZWE,271,Zimbabwe
+3440,Mashonaland West,ZWE,271,Zimbabwe
+3441,Masvingo,ZWE,271,Zimbabwe
+3443,Matabeleland South,ZWE,271,Zimbabwe
+3444,Midlands,ZWE,271,Zimbabwe
+3435,Bulawayo,ZWE,271,Zimbabwe
+3436,Harare,ZWE,271,Zimbabwe
+69549,Matabeleland North,ZWE,271,Zimbabwe
+69550,Mashonaland East,ZWE,271,Zimbabwe
+970,Bouenza,COG,59,Congo
+190432,Brazzaville,COG,59,Congo
+971,Cuvette,COG,59,Congo
+972,Cuvette-Ouest,COG,59,Congo
+190433,Kouilou,COG,59,Congo
+974,Lekoumou,COG,59,Congo
+975,Likouala,COG,59,Congo
+976,Niari,COG,59,Congo
+977,Plateaux,COG,59,Congo
+190434,Point-Noire,COG,59,Congo
+190431,Pool,COG,59,Congo
+979,Sangha,COG,59,Congo
+1198,Annobon,GNQ,76,Equatorial Guinea
+1199,Bioko Norte,GNQ,76,Equatorial Guinea
+1200,Bioko Sur,GNQ,76,Equatorial Guinea
+1201,Centro Sur,GNQ,76,Equatorial Guinea
+1202,Kientem,GNQ,76,Equatorial Guinea
+1203,Litoral,GNQ,76,Equatorial Guinea
+1204,Welenzas,GNQ,76,Equatorial Guinea
+1275,Estuaire,GAB,89,Gabon
+1276,Haut-Ogooue,GAB,89,Gabon
+1277,Moyen-Ogooue,GAB,89,Gabon
+1278,Ngounie,GAB,89,Gabon
+1279,Nyanga,GAB,89,Gabon
+1280,Ogooue-Ivindo,GAB,89,Gabon
+1281,Ogooue-lolo,GAB,89,Gabon
+1282,Ogooue-Maritime,GAB,89,Gabon
+1283,Woleu-Ntem,GAB,89,Gabon
+870,Biltine,TCD,50,Chad
+873,Guera,TCD,50,Chad
+875,Lac,TCD,50,Chad
+876,Logone Occidental,TCD,50,Chad
+881,Salamat,TCD,50,Chad
+12904,Batha Est,TCD,50,Chad
+12905,Batha Ouest,TCD,50,Chad
+12907,Borkou,TCD,50,Chad
+12908,Ennedi,TCD,50,Chad
+12909,Tibesti,TCD,50,Chad
+12910,Baguirmi,TCD,50,Chad
+12911,Daraba,TCD,50,Chad
+12912,Hadjer Lamis,TCD,50,Chad
+12914,Barl El Gazal,TCD,50,Chad
+12915,Kanem,TCD,50,Chad
+12918,Logone Oriental,TCD,50,Chad
+12919,Mont De Lam,TCD,50,Chad
+12920,Kabia,TCD,50,Chad
+12921,Mayo-Boneye,TCD,50,Chad
+12922,Mayo-Dala,TCD,50,Chad
+12923,Barh Koh,TCD,50,Chad
+12924,Lac Iro,TCD,50,Chad
+12925,Mandoul,TCD,50,Chad
+12926,Assongha,TCD,50,Chad
+12927,Ouaddai,TCD,50,Chad
+12928,Sila,TCD,50,Chad
+12930,Tandjile Est,TCD,50,Chad
+12931,Tandjile Ouest,TCD,50,Chad
+2620,Principe,STP,214,São Tomé and Príncipe
+2621,Sao Tome,STP,214,São Tomé and Príncipe
+1066,Bandundu,COD,68,Democratic Republic of Congo
+1067,Bas-Congo,COD,68,Democratic Republic of Congo
+1068,Equateur,COD,68,Democratic Republic of Congo
+1069,Kasai Occidental,COD,68,Democratic Republic of Congo
+1070,Kasai Oriental,COD,68,Democratic Republic of Congo
+1071,Katanga,COD,68,Democratic Republic of Congo
+1072,Kinshasa,COD,68,Democratic Republic of Congo
+1073,Maniema,COD,68,Democratic Republic of Congo
+1074,Nord-Kivu,COD,68,Democratic Republic of Congo
+1075,Orientale,COD,68,Democratic Republic of Congo
+1076,Sud-Kivu,COD,68,Democratic Republic of Congo
+815,Adamaoua,CMR,45,Cameroon
+816,Centre,CMR,45,Cameroon
+817,Est,CMR,45,Cameroon
+818,Extrême - Nord,CMR,45,Cameroon
+819,Littoral,CMR,45,Cameroon
+820,Nord,CMR,45,Cameroon
+821,Nord - Ouest,CMR,45,Cameroon
+822,Ouest,CMR,45,Cameroon
+823,Sud,CMR,45,Cameroon
+824,Sud - Ouest,CMR,45,Cameroon
+853,Bamingui-Bangoran,CAF,49,Central African Republic
+67154,Bangui,CAF,49,Central African Republic
+854,Basse-Kotto,CAF,49,Central African Republic
+855,Haut-Mbomou,CAF,49,Central African Republic
+856,Haute-Kotto,CAF,49,Central African Republic
+857,Kémo,CAF,49,Central African Republic
+858,Lobaye,CAF,49,Central African Republic
+859,Mambéré-Kadéï,CAF,49,Central African Republic
+860,Mbomou,CAF,49,Central African Republic
+861,Nana-Gribizi,CAF,49,Central African Republic
+862,Nana-Mambéré,CAF,49,Central African Republic
+863,Ombella M'Poko,CAF,49,Central African Republic
+864,Ouaka,CAF,49,Central African Republic
+865,Ouham,CAF,49,Central African Republic
+866,Ouham Pendé,CAF,49,Central African Republic
+867,Sangha-Mbaéré,CAF,49,Central African Republic
+868,Vakaga,CAF,49,Central African Republic
+398,Bengo,AGO,8,Angola
+399,Benguela,AGO,8,Angola
+400,Bie,AGO,8,Angola
+401,Cabinda,AGO,8,Angola
+402,Cuando Cubango,AGO,8,Angola
+403,Cuanza Sul,AGO,8,Angola
+404,Cunene,AGO,8,Angola
+405,Huambo,AGO,8,Angola
+406,Huila,AGO,8,Angola
+407,Kuanza Norte,AGO,8,Angola
+408,Luanda,AGO,8,Angola
+409,Lunda Norte,AGO,8,Angola
+410,Lunda Sul,AGO,8,Angola
+411,Malanje,AGO,8,Angola
+412,Moxico,AGO,8,Angola
+413,Namibe,AGO,8,Angola
+414,Uige,AGO,8,Angola
+415,Zaire,AGO,8,Angola
+2745,Al Jazeera,SDN,6,Sudan
+2749,Blue Nile,SDN,6,Sudan
+2753,Khartoum,SDN,6,Sudan
+2755,Northern,SDN,6,Sudan
+2757,Northern Darfur,SDN,6,Sudan
+2761,Nile,SDN,6,Sudan
+2762,Sennar,SDN,6,Sudan
+2764,Southern Darfur,SDN,6,Sudan
+2769,Western Darfur,SDN,6,Sudan
+2770,White Nile,SDN,6,Sudan
+4150,Southern Kordofan,SDN,6,Sudan
+40772,Red Sea,SDN,6,Sudan
+68783,Kassala,SDN,6,Sudan
+68784,Northern Kordofan,SDN,6,Sudan
+68805,Gadaref,SDN,6,Sudan
+2993,Ariana,TUN,248,Tunisia
+2994,Ben Arous,TUN,248,Tunisia
+2995,Bizerte,TUN,248,Tunisia
+2996,Beja,TUN,248,Tunisia
+2997,Gabes,TUN,248,Tunisia
+2998,Gafsa,TUN,248,Tunisia
+2999,Jendouba,TUN,248,Tunisia
+3000,Kairouan,TUN,248,Tunisia
+3001,Kasserine,TUN,248,Tunisia
+3002,Kebili,TUN,248,Tunisia
+3003,Le Kef,TUN,248,Tunisia
+3004,Mahdia,TUN,248,Tunisia
+3005,Manouba,TUN,248,Tunisia
+3006,Monastir,TUN,248,Tunisia
+3007,Medenine,TUN,248,Tunisia
+3008,Nabeul,TUN,248,Tunisia
+3009,Sfax,TUN,248,Tunisia
+3010,Sidi Bouz,TUN,248,Tunisia
+3011,Siliana,TUN,248,Tunisia
+3012,Sousse,TUN,248,Tunisia
+3013,Tataouine,TUN,248,Tunisia
+3014,Tozeur,TUN,248,Tunisia
+3015,Tunis,TUN,248,Tunisia
+3016,Zaghouan,TUN,248,Tunisia
+2107,Meknès - Tafilalet,MAR,169,Morocco
+2109,Oriental,MAR,169,Morocco
+147326,Chaouia - Ouardigha,MAR,169,Morocco
+147327,Doukkala - Abda,MAR,169,Morocco
+147328,Fès - Boulemane,MAR,169,Morocco
+147329,Gharb - Chrarda - Béni Hssen,MAR,169,Morocco
+147330,Grand Casablanca,MAR,169,Morocco
+147331,Guelmim - Es-Semara,MAR,169,Morocco
+147332,Laâyoune - Boujdour - Sakia El Hamra,MAR,169,Morocco
+147333,Marrakech - Tensift - Al Haouz,MAR,169,Morocco
+147334,Rabat - Salé - Zemmour - Zaer,MAR,169,Morocco
+147335,Souss - Massa - Draâ,MAR,169,Morocco
+147336,Tadla - Azilal,MAR,169,Morocco
+147337,Tanger - Tétouan,MAR,169,Morocco
+147338,Taza - Al Hoceima - Taounate,MAR,169,Morocco
+1829,Ajdabiya (agedabia),LBY,145,Libya
+1830,Al Aziziyah,LBY,145,Libya
+1831,Al Fatah,LBY,145,Libya
+1832,Al Jabal Al Akhdar,LBY,145,Libya
+1833,Al Jufrah,LBY,145,Libya
+1834,Al Khoms,LBY,145,Libya
+1835,Al Kufrah,LBY,145,Libya
+1836,Ash Shati,LBY,145,Libya
+1837,Awbari (ubari),LBY,145,Libya
+1838,Az Zawia (azzawiya),LBY,145,Libya
+1839,Banghazi,LBY,145,Libya
+1840,Darnah,LBY,145,Libya
+1841,Ghadamis,LBY,145,Libya
+1842,Gharyan,LBY,145,Libya
+1843,Misurata,LBY,145,Libya
+1844,Murzuq,LBY,145,Libya
+1845,Nuqat Al Khams,LBY,145,Libya
+1846,Sabha,LBY,145,Libya
+1847,Sawfajjin (sofuljeen),LBY,145,Libya
+1848,Surt (sirte),LBY,145,Libya
+1849,Tarhunah,LBY,145,Libya
+1850,Tripoli (tarabulus),LBY,145,Libya
+1851,Tubruq (tobruk),LBY,145,Libya
+1852,Yafran (yefren),LBY,145,Libya
+1853,Zeleitin (zliten),LBY,145,Libya
+61510,Alexandria,EGY,40765,Arab Republic of Egypt
+61511,Assiut,EGY,40765,Arab Republic of Egypt
+61512,Aswan,EGY,40765,Arab Republic of Egypt
+61513,Behera,EGY,40765,Arab Republic of Egypt
+61514,Beni Suef,EGY,40765,Arab Republic of Egypt
+61515,Cairo,EGY,40765,Arab Republic of Egypt
+61516,Dakahlia,EGY,40765,Arab Republic of Egypt
+61517,Damietta,EGY,40765,Arab Republic of Egypt
+61518,Fayoum,EGY,40765,Arab Republic of Egypt
+61519,Gharbia,EGY,40765,Arab Republic of Egypt
+61520,Giza,EGY,40765,Arab Republic of Egypt
+61521,Ismailia,EGY,40765,Arab Republic of Egypt
+61522,Kafr El-Shikh,EGY,40765,Arab Republic of Egypt
+61523,Kalyoubia,EGY,40765,Arab Republic of Egypt
+61524,Luxor,EGY,40765,Arab Republic of Egypt
+61525,Matrouh,EGY,40765,Arab Republic of Egypt
+61526,Menia,EGY,40765,Arab Republic of Egypt
+61527,Menoufia,EGY,40765,Arab Republic of Egypt
+61528,New Valley,EGY,40765,Arab Republic of Egypt
+61529,North Sinai,EGY,40765,Arab Republic of Egypt
+61530,Port Said,EGY,40765,Arab Republic of Egypt
+61531,Qena,EGY,40765,Arab Republic of Egypt
+61532,Red Sea,EGY,40765,Arab Republic of Egypt
+61533,Shrkia,EGY,40765,Arab Republic of Egypt
+61534,South Sinai,EGY,40765,Arab Republic of Egypt
+61535,Suez,EGY,40765,Arab Republic of Egypt
+61536,Suhag,EGY,40765,Arab Republic of Egypt
+341,Adrar,DZA,4,Algeria
+342,Ain-Defla,DZA,4,Algeria
+343,Ain-Temouchent,DZA,4,Algeria
+344,Alger,DZA,4,Algeria
+345,Annaba,DZA,4,Algeria
+346,Batna,DZA,4,Algeria
+347,Bechar,DZA,4,Algeria
+348,Bejaia,DZA,4,Algeria
+349,Biskra,DZA,4,Algeria
+350,Blida,DZA,4,Algeria
+351,Bordj Bou Arrer,DZA,4,Algeria
+352,Bouira,DZA,4,Algeria
+353,Boumerdes,DZA,4,Algeria
+354,Chlef,DZA,4,Algeria
+355,Constantine,DZA,4,Algeria
+356,Djelfa,DZA,4,Algeria
+357,El Bayadh,DZA,4,Algeria
+358,El Oued,DZA,4,Algeria
+359,El-Tarf,DZA,4,Algeria
+360,Ghardaia,DZA,4,Algeria
+361,Guelma,DZA,4,Algeria
+362,Illizi,DZA,4,Algeria
+363,Jijel,DZA,4,Algeria
+364,Khenchela,DZA,4,Algeria
+365,Laghouat,DZA,4,Algeria
+366,Mascara,DZA,4,Algeria
+367,Medea,DZA,4,Algeria
+368,Mila,DZA,4,Algeria
+369,Mostaganem,DZA,4,Algeria
+370,M'Sila,DZA,4,Algeria
+371,Naama,DZA,4,Algeria
+372,Oran,DZA,4,Algeria
+373,Ouargla,DZA,4,Algeria
+374,Oum El Bouaghi,DZA,4,Algeria
+375,Relizane,DZA,4,Algeria
+376,Saida,DZA,4,Algeria
+377,Setif,DZA,4,Algeria
+378,Sidi Bel Abbes,DZA,4,Algeria
+379,Skikda,DZA,4,Algeria
+380,Souk-Ahras,DZA,4,Algeria
+381,Tamanrasset,DZA,4,Algeria
+382,Tebessa,DZA,4,Algeria
+383,Tindouf,DZA,4,Algeria
+384,Tiaret,DZA,4,Algeria
+385,Tipaza,DZA,4,Algeria
+386,Tissemsilt,DZA,4,Algeria
+387,Tizi Ouzou,DZA,4,Algeria
+388,Tlemcen,DZA,4,Algeria
+2782,Hhohho,SWZ,235,Swaziland
+2783,Lubombo,SWZ,235,Swaziland
+2784,Manzini,SWZ,235,Swaziland
+2785,Shiselweni,SWZ,235,Swaziland
+77310,Eastern Cape,ZAF,227,South Africa
+2707,Free State,ZAF,227,South Africa
+2708,Gauteng,ZAF,227,South Africa
+77311,KwaZulu-Natal,ZAF,227,South Africa
+77313,Mpumalanga,ZAF,227,South Africa
+77314,North West,ZAF,227,South Africa
+77315,Northern Cape,ZAF,227,South Africa
+77312,Limpopo,ZAF,227,South Africa
+2714,Western Cape,ZAF,227,South Africa
+2137,Caprivi,NAM,172,Namibia
+2138,Erongo,NAM,172,Namibia
+2139,Hardap,NAM,172,Namibia
+2140,Karas,NAM,172,Namibia
+2141,Kavango,NAM,172,Namibia
+2142,Khomas,NAM,172,Namibia
+2143,Kunene,NAM,172,Namibia
+2144,Ohangwena,NAM,172,Namibia
+2145,Omaheke,NAM,172,Namibia
+2146,Omusati,NAM,172,Namibia
+2147,Oshana,NAM,172,Namibia
+2148,Oshikoto,NAM,172,Namibia
+2149,Otjozondjupa,NAM,172,Namibia
+1803,Berea,LSO,142,Lesotho
+1804,Butha Buthe,LSO,142,Lesotho
+1805,Leribe,LSO,142,Lesotho
+1806,Mafeteng,LSO,142,Lesotho
+1807,Maseru,LSO,142,Lesotho
+1808,Mohale's Hoek,LSO,142,Lesotho
+1809,Mokhotlong,LSO,142,Lesotho
+1810,Qacha's Nek,LSO,142,Lesotho
+1811,Quthing,LSO,142,Lesotho
+1812,Thaba Tseka,LSO,142,Lesotho
+654,Central,BWA,35,Botswana
+655,Chobe,BWA,35,Botswana
+656,Ghanzi,BWA,35,Botswana
+657,Kgalagadi,BWA,35,Botswana
+658,Kgatleng,BWA,35,Botswana
+659,Kweneng,BWA,35,Botswana
+660,Ngamiland,BWA,35,Botswana
+661,North East,BWA,35,Botswana
+662,South-East,BWA,35,Botswana
+663,Southern,BWA,35,Botswana
+1285,Central River,GMB,90,The Gambia
+1287,Lower River,GMB,90,The Gambia
+1288,North Bank,GMB,90,The Gambia
+1289,Upper River,GMB,90,The Gambia
+1290,West Coast,GMB,90,The Gambia
+112869,Kanifing Municipal Council,GMB,90,The Gambia
+1324,Ashanti,GHA,94,Ghana
+1325,Brong Ahafo,GHA,94,Ghana
+1326,Central,GHA,94,Ghana
+1327,Eastern,GHA,94,Ghana
+1328,Greater Accra,GHA,94,Ghana
+1329,Northern,GHA,94,Ghana
+1330,Upper East,GHA,94,Ghana
+1331,Upper West,GHA,94,Ghana
+1332,Volta,GHA,94,Ghana
+1333,Western,GHA,94,Ghana
+2004,Adrar,MRT,159,Mauritania
+2005,Assaba,MRT,159,Mauritania
+2006,Brakna,MRT,159,Mauritania
+2007,Dakhlet-Nouadhibou,MRT,159,Mauritania
+2008,Gorgol,MRT,159,Mauritania
+2009,Guidimakha,MRT,159,Mauritania
+2010,Hodh Ech Chargi,MRT,159,Mauritania
+2011,Hodh El Gharbi,MRT,159,Mauritania
+2012,Inchiri,MRT,159,Mauritania
+2013,Nouakchott,MRT,159,Mauritania
+2014,Tagant,MRT,159,Mauritania
+2015,Tiris-Zemmour,MRT,159,Mauritania
+2016,Trarza,MRT,159,Mauritania
+65698,Abia,NGA,182,Nigeria
+2221,Abuja,NGA,182,Nigeria
+2211,Adamawa,NGA,182,Nigeria
+2212,Akwa Ibom,NGA,182,Nigeria
+2213,Anambra,NGA,182,Nigeria
+65699,Bauchi,NGA,182,Nigeria
+65700,Bayelsa,NGA,182,Nigeria
+2215,Benue,NGA,182,Nigeria
+2216,Borno,NGA,182,Nigeria
+2217,Cross River,NGA,182,Nigeria
+2218,Delta,NGA,182,Nigeria
+65701,Ebonyi,NGA,182,Nigeria
+2219,Edo,NGA,182,Nigeria
+65702,Ekiti,NGA,182,Nigeria
+65703,Enugu,NGA,182,Nigeria
+65704,Gombe,NGA,182,Nigeria
+2222,Imo,NGA,182,Nigeria
+2223,Jigawa,NGA,182,Nigeria
+2224,Kaduna,NGA,182,Nigeria
+2225,Kano,NGA,182,Nigeria
+2226,Katsina,NGA,182,Nigeria
+2227,Kebbi,NGA,182,Nigeria
+2228,Kogi,NGA,182,Nigeria
+2229,Kwara,NGA,182,Nigeria
+2230,Lagos,NGA,182,Nigeria
+65705,Nassarawa,NGA,182,Nigeria
+2231,Niger,NGA,182,Nigeria
+2232,Ogun,NGA,182,Nigeria
+65706,Ondo,NGA,182,Nigeria
+2234,Osun,NGA,182,Nigeria
+2235,Oyo,NGA,182,Nigeria
+65707,Plateau,NGA,182,Nigeria
+65708,Rivers,NGA,182,Nigeria
+65709,Sokoto,NGA,182,Nigeria
+2239,Taraba,NGA,182,Nigeria
+2240,Yobe,NGA,182,Nigeria
+65710,Zamfara,NGA,182,Nigeria
+1385,Bafata,GNB,105,Guinea-Bissau
+1386,Biombo,GNB,105,Guinea-Bissau
+1387,Bolama/bijagos,GNB,105,Guinea-Bissau
+1388,Cacheu,GNB,105,Guinea-Bissau
+1389,Gabu,GNB,105,Guinea-Bissau
+1390,Oio,GNB,105,Guinea-Bissau
+1391,Quinara,GNB,105,Guinea-Bissau
+1392,Sector Autonomo De Bissau,GNB,105,Guinea-Bissau
+1393,Tombali,GNB,105,Guinea-Bissau
+68772,Ascension,SHN,207,"Saint Helena, Ascension and Tristan da Cunha (U.K.)"
+68773,Saint Helena,SHN,207,"Saint Helena, Ascension and Tristan da Cunha (U.K.)"
+68774,Tristan Da Cunha,SHN,207,"Saint Helena, Ascension and Tristan da Cunha (U.K.)"
+2970,Centrale,TGO,243,Togo
+2971,Kara,TGO,243,Togo
+2972,Maritime,TGO,243,Togo
+2973,Plateaux,TGO,243,Togo
+2974,Savanes,TGO,243,Togo
+838,Boa Vista,CPV,47,Cape Verde
+839,Brava,CPV,47,Cape Verde
+840,Cima,CPV,47,Cape Verde
+841,Fogo,CPV,47,Cape Verde
+842,Ilheu Branco,CPV,47,Cape Verde
+843,Ilheu Raso,CPV,47,Cape Verde
+844,Maio,CPV,47,Cape Verde
+845,Rombo,CPV,47,Cape Verde
+846,Sal,CPV,47,Cape Verde
+847,Santa Luzia,CPV,47,Cape Verde
+848,Santiago,CPV,47,Cape Verde
+849,Santo Antao,CPV,47,Cape Verde
+850,Sao Nicolau,CPV,47,Cape Verde
+851,Sao Vicente,CPV,47,Cape Verde
+2202,Agadez,NER,181,Niger
+2203,Diffa,NER,181,Niger
+2204,Dosso,NER,181,Niger
+2205,Maradi,NER,181,Niger
+2206,Niamey,NER,181,Niger
+2207,Tahoua,NER,181,Niger
+2208,Tillaberi,NER,181,Niger
+2209,Zinder,NER,181,Niger
+609,Alibori,BEN,29,Benin
+610,Atakora,BEN,29,Benin
+611,Atlantique,BEN,29,Benin
+612,Borgou,BEN,29,Benin
+613,Collines,BEN,29,Benin
+614,Couffo,BEN,29,Benin
+615,Donga,BEN,29,Benin
+616,Littoral,BEN,29,Benin
+617,Mono,BEN,29,Benin
+618,Oueme,BEN,29,Benin
+619,Plateau,BEN,29,Benin
+620,Zou,BEN,29,Benin
+40276,Boucle Du Mouhoun,BFA,42,Burkina Faso
+40277,Cascades,BFA,42,Burkina Faso
+40278,Centre,BFA,42,Burkina Faso
+40279,Centre-est,BFA,42,Burkina Faso
+40280,Centre-nord,BFA,42,Burkina Faso
+40281,Centre-ouest,BFA,42,Burkina Faso
+40282,Centre-sud,BFA,42,Burkina Faso
+40283,Est,BFA,42,Burkina Faso
+40284,Hauts-bassins,BFA,42,Burkina Faso
+40285,Nord,BFA,42,Burkina Faso
+40286,Plateau Central,BFA,42,Burkina Faso
+40287,Sahel,BFA,42,Burkina Faso
+40288,Sud-ouest,BFA,42,Burkina Faso
+1373,Kaolack,SEN,217,Senegal
+1374,Kedougou,SEN,217,Senegal
+1375,Kolda,SEN,217,Senegal
+1376,Sedhiou,SEN,217,Senegal
+1377,Tambacounda,SEN,217,Senegal
+1378,Kaffrine,SEN,217,Senegal
+2636,Dakar,SEN,217,Senegal
+2644,Thies,SEN,217,Senegal
+2645,Ziguinchor,SEN,217,Senegal
+47585,Diourbel,SEN,217,Senegal
+47586,Fatick,SEN,217,Senegal
+47587,Louga,SEN,217,Senegal
+47588,Matam,SEN,217,Senegal
+47589,Saint louis,SEN,217,Senegal
+40700,Boke,GIN,106,Guinea
+40701,Conakry,GIN,106,Guinea
+40702,Faranah,GIN,106,Guinea
+40703,Kankan,GIN,106,Guinea
+40704,Kindia,GIN,106,Guinea
+40706,Mamou,GIN,106,Guinea
+40707,Nzerekore,GIN,106,Guinea
+40705,Labe,GIN,106,Guinea
+1814,Bomi,LBR,144,Liberia
+1815,Bong,LBR,144,Liberia
+1816,Gbarpolu,LBR,144,Liberia
+1817,Grand Bassa,LBR,144,Liberia
+1818,Grand Cape Mount,LBR,144,Liberia
+1819,Grand Gedeh,LBR,144,Liberia
+1820,Grand Kru,LBR,144,Liberia
+1821,Lofa,LBR,144,Liberia
+1822,Margibi,LBR,144,Liberia
+1823,Maryland,LBR,144,Liberia
+1824,Montserrado,LBR,144,Liberia
+1825,Nimba,LBR,144,Liberia
+1826,Rivercess,LBR,144,Liberia
+1827,River Gee,LBR,144,Liberia
+1828,Sinoe,LBR,144,Liberia
+1927,Gao,MLI,155,Mali
+1928,Kayes,MLI,155,Mali
+1929,Kidal,MLI,155,Mali
+1930,Koulikoro,MLI,155,Mali
+1931,Mopti,MLI,155,Mali
+1932,Segou,MLI,155,Mali
+1933,Sikasso,MLI,155,Mali
+1934,Tombouctou,MLI,155,Mali
+1926,Bamako,MLI,155,Mali
+190430,Bas Sassandra,CIV,66,Côte d'Ivoire
+1041,Denguele,CIV,66,Côte d'Ivoire
+1048,Savanes,CIV,66,Côte d'Ivoire
+1051,Vallee Du Bandama,CIV,66,Côte d'Ivoire
+1053,Zanzan,CIV,66,Côte d'Ivoire
+16837,Comoe,CIV,66,Côte d'Ivoire
+16838,District autonome de Abidjan,CIV,66,Côte d'Ivoire
+16839,District autonome de Yamoussoukro,CIV,66,Côte d'Ivoire
+16840,Gôh-Djiboua,CIV,66,Côte d'Ivoire
+16841,Lacs,CIV,66,Côte d'Ivoire
+16842,Lagunes,CIV,66,Côte d'Ivoire
+16843,Montagnes,CIV,66,Côte d'Ivoire
+16844,Sassandra-Marahoue,CIV,66,Côte d'Ivoire
+16845,Woroba,CIV,66,Côte d'Ivoire
+2654,Eastern,SLE,221,Sierra Leone
+2655,Northern,SLE,221,Sierra Leone
+2656,Southern,SLE,221,Sierra Leone
+2657,Western Area,SLE,221,Sierra Leone
+61297,Fort-de-France,FRA,85,France
+61298,La Trinite,FRA,85,France
+61299,Le Marin,FRA,85,France
+61300,Saint-Pierre,FRA,85,France
+1353,St. Andrew's,GRD,99,Grenada
+1354,St. George's,GRD,99,Grenada
+1355,St. John's,GRD,99,Grenada
+1356,St. Mark's,GRD,99,Grenada
+1357,St. Patrick's,GRD,99,Grenada
+1636,Clarendon,JAM,123,Jamaica
+1637,Hanover,JAM,123,Jamaica
+1638,Manchester,JAM,123,Jamaica
+1639,Portland,JAM,123,Jamaica
+1640,Saint Andrew And Kingston,JAM,123,Jamaica
+1641,Saint Ann,JAM,123,Jamaica
+1642,Saint Catherine,JAM,123,Jamaica
+1643,Saint Elizabeth,JAM,123,Jamaica
+1644,Saint James,JAM,123,Jamaica
+1645,Saint Mary,JAM,123,Jamaica
+1646,Saint Thomas,JAM,123,Jamaica
+1647,Trelawny,JAM,123,Jamaica
+1648,Westmoreland,JAM,123,Jamaica
+2593,Christ Church Nichola Town,KNA,208,Saint Kitts and Nevis
+2594,Saint Anne Sandy Point,KNA,208,Saint Kitts and Nevis
+2595,Saint George Basseterre,KNA,208,Saint Kitts and Nevis
+2596,Saint George Gingerland,KNA,208,Saint Kitts and Nevis
+2597,Saint James Windward,KNA,208,Saint Kitts and Nevis
+2598,Saint John Capisterre,KNA,208,Saint Kitts and Nevis
+2599,Saint John Figtree,KNA,208,Saint Kitts and Nevis
+2600,Saint Mary Cayon,KNA,208,Saint Kitts and Nevis
+2601,Saint Paul Capisterre,KNA,208,Saint Kitts and Nevis
+2602,Saint Paul Charlestown,KNA,208,Saint Kitts and Nevis
+2603,Saint Peter Basseterre,KNA,208,Saint Kitts and Nevis
+2604,Saint Thomas Lowland,KNA,208,Saint Kitts and Nevis
+2605,Saint Thomas Middle Island,KNA,208,Saint Kitts and Nevis
+2606,Trinity Palmetto Point,KNA,208,Saint Kitts and Nevis
+2098,Brodericks,MSR,168,Montserrat (U.K.)
+2099,Central,MSR,168,Montserrat (U.K.)
+2100,East,MSR,168,Montserrat (U.K.)
+2101,North,MSR,168,Montserrat (U.K.)
+2102,Plymouth,MSR,168,Montserrat (U.K.)
+2103,Salem,MSR,168,Montserrat (U.K.)
+2104,South,MSR,168,Montserrat (U.K.)
+39497,Grand Turk,TCA,251,Turks and Caicos Islands (U.K.)
+39498,Middle Caicos,TCA,251,Turks and Caicos Islands (U.K.)
+39499,North Caicos,TCA,251,Turks and Caicos Islands (U.K.)
+39500,Providenciales and West Caicos,TCA,251,Turks and Caicos Islands (U.K.)
+39501,Salt City,TCA,251,Turks and Caicos Islands (U.K.)
+39502,South and East Caicos,TCA,251,Turks and Caicos Islands (U.K.)
+2977,Arima,TTO,246,Trinidad and Tobago
+2978,Chaguanas,TTO,246,Trinidad and Tobago
+2979,Couva/Tabaquite/Talparo,TTO,246,Trinidad and Tobago
+2980,Diego Martin,TTO,246,Trinidad and Tobago
+2981,Penal/Debe,TTO,246,Trinidad and Tobago
+2982,Point Fortin,TTO,246,Trinidad and Tobago
+2983,Port Of Spain,TTO,246,Trinidad and Tobago
+2984,Princes Town,TTO,246,Trinidad and Tobago
+2985,Rio Claro/Mayaro,TTO,246,Trinidad and Tobago
+2986,San Fernando,TTO,246,Trinidad and Tobago
+2987,San Juan/Laventille,TTO,246,Trinidad and Tobago
+2988,Sangre Grande,TTO,246,Trinidad and Tobago
+2989,Siparia,TTO,246,Trinidad and Tobago
+2990,Tobago,TTO,246,Trinidad and Tobago
+2991,Tunapuna/Piarco,TTO,246,Trinidad and Tobago
+1108,Azua,DOM,72,Dominican Republic
+1109,Baoruco,DOM,72,Dominican Republic
+1110,Barahona,DOM,72,Dominican Republic
+1111,Dajabon,DOM,72,Dominican Republic
+1112,Santo Domingo,DOM,72,Dominican Republic
+1113,Duarte,DOM,72,Dominican Republic
+1114,El Seibo,DOM,72,Dominican Republic
+1115,Espaillat,DOM,72,Dominican Republic
+1116,Independencia,DOM,72,Dominican Republic
+1117,La Altagracia,DOM,72,Dominican Republic
+1118,Elias Pina,DOM,72,Dominican Republic
+1119,La Romana,DOM,72,Dominican Republic
+1120,La Vega,DOM,72,Dominican Republic
+1121,Maria Trinidad Sanches,DOM,72,Dominican Republic
+1122,Monte Cristi,DOM,72,Dominican Republic
+1123,Pedernales,DOM,72,Dominican Republic
+1124,Peravia,DOM,72,Dominican Republic
+1125,Puerto Plata,DOM,72,Dominican Republic
+1126,Salcedo,DOM,72,Dominican Republic
+1127,Samana,DOM,72,Dominican Republic
+1128,San Cristobal,DOM,72,Dominican Republic
+1129,San Juan,DOM,72,Dominican Republic
+1130,San Pedro de Macoris,DOM,72,Dominican Republic
+1131,Sanchez Ramirez,DOM,72,Dominican Republic
+1132,Santiago,DOM,72,Dominican Republic
+1133,Santiago Rodriguez,DOM,72,Dominican Republic
+1134,Valverde,DOM,72,Dominican Republic
+36854,Hato Mayor,DOM,72,Dominican Republic
+36855,Monsenor Nouel,DOM,72,Dominican Republic
+36856,Monte Plata,DOM,72,Dominican Republic
+36857,San José de Ocoa,DOM,72,Dominican Republic
+36858,Distrito Nacional,DOM,72,Dominican Republic
+1098,St. Andrew,DMA,71,Dominica
+1099,St. David,DMA,71,Dominica
+1100,St. George,DMA,71,Dominica
+1101,St. John,DMA,71,Dominica
+1102,St. Joseph,DMA,71,Dominica
+1103,St. Luke,DMA,71,Dominica
+1104,St. Mark,DMA,71,Dominica
+1105,St. Patrick,DMA,71,Dominica
+1106,St. Paul,DMA,71,Dominica
+1107,St. Peter,DMA,71,Dominica
+2607,Area Under National Administra,LCA,209,Saint Lucia
+2608,Region Number 1,LCA,209,Saint Lucia
+2609,Region Number 2,LCA,209,Saint Lucia
+2610,Region Number 3,LCA,209,Saint Lucia
+2611,Region Number 4,LCA,209,Saint Lucia
+2612,Region Number 5,LCA,209,Saint Lucia
+2613,Region Number 6,LCA,209,Saint Lucia
+2614,Region Number 7,LCA,209,Saint Lucia
+2615,Region Number 8,LCA,209,Saint Lucia
+2151,Administrative unit not available,Navassa Island (U.S.),174,Navassa Island (U.S.)
+61286,Charlotte,VCT,211,Saint Vincent and the Grenadines
+61287,Saint Andrew,VCT,211,Saint Vincent and the Grenadines
+61288,Saint David,VCT,211,Saint Vincent and the Grenadines
+61289,Saint George,VCT,211,Saint Vincent and the Grenadines
+61290,Saint Patrick,VCT,211,Saint Vincent and the Grenadines
+39503,Anegada,VGB,39,British Virgin Islands (U.K.)
+39504,Jost van Dyke,VGB,39,British Virgin Islands (U.K.)
+39505,Other Islands,VGB,39,British Virgin Islands (U.K.)
+39506,Tortola,VGB,39,British Virgin Islands (U.K.)
+39507,Virgin Gorda,VGB,39,British Virgin Islands (U.K.)
+68742,Grand Cayman,CYM,48,Cayman Islands (U.K.)
+68743,Cayman Brac,CYM,48,Cayman Islands (U.K.)
+68744,Little Cayman,CYM,48,Cayman Islands (U.K.)
+1009,Camaguey,CUB,63,Cuba
+1010,Ciego De Avila,CUB,63,Cuba
+1011,Cienfuegos,CUB,63,Cuba
+1012,Ciudad De La Habana,CUB,63,Cuba
+1013,Granma,CUB,63,Cuba
+1014,Guantanamo,CUB,63,Cuba
+1015,Holguin,CUB,63,Cuba
+1016,Isla De La Juventud,CUB,63,Cuba
+1017,La Habana,CUB,63,Cuba
+1018,Las Tunas,CUB,63,Cuba
+1019,Matanzas,CUB,63,Cuba
+1020,Pinar Del Rio,CUB,63,Cuba
+1021,Sancti Spiritus,CUB,63,Cuba
+1022,Santiago De Cuba,CUB,63,Cuba
+1023,Villa Clara,CUB,63,Cuba
+1409,Artibonite,HTI,108,Haiti
+1410,Centre,HTI,108,Haiti
+1412,Nord,HTI,108,Haiti
+1413,Nord Est,HTI,108,Haiti
+1414,Nord Ouest,HTI,108,Haiti
+1415,Ouest,HTI,108,Haiti
+1416,Sud,HTI,108,Haiti
+1417,Sud Est,HTI,108,Haiti
+72911,Grande Anse,HTI,108,Haiti
+72912,Nippes,HTI,108,Haiti
+581,Christ Church,BRB,24,Barbados
+582,St. Andrew,BRB,24,Barbados
+583,St. George,BRB,24,Barbados
+584,St. James,BRB,24,Barbados
+585,St. John,BRB,24,Barbados
+586,St. Joseph,BRB,24,Barbados
+587,St. Lucy,BRB,24,Barbados
+588,St. Michael,BRB,24,Barbados
+589,St. Peter,BRB,24,Barbados
+590,St. Phillip,BRB,24,Barbados
+591,St. Tomas,BRB,24,Barbados
+2414,Aguadilla,PRI,200,Puerto Rico (U.S.)
+2415,Arecibo,PRI,200,Puerto Rico (U.S.)
+2416,Bayamon,PRI,200,Puerto Rico (U.S.)
+2417,Guayama,PRI,200,Puerto Rico (U.S.)
+2418,Humacao,PRI,200,Puerto Rico (U.S.)
+2419,Mayaguez,PRI,200,Puerto Rico (U.S.)
+2420,Ponce,PRI,200,Puerto Rico (U.S.)
+2421,San Juan,PRI,200,Puerto Rico (U.S.)
+39508,Saint Croix (County Equivalent),VIR,258,United States Virgin Islands (U.S.)
+39509,Saint John (County Equivalent),VIR,258,United States Virgin Islands (U.S.)
+39510,Saint Thomas (County Equivalent),VIR,258,United States Virgin Islands (U.S.)
+561,Administrative unit not available,BHS,20,The Bahamas
+40206,Barbuda,ATG,11,Antigua and Barbuda
+40207,Name Unknown,ATG,11,Antigua and Barbuda
+40208,St. George,ATG,11,Antigua and Barbuda
+40209,St. John,ATG,11,Antigua and Barbuda
+40210,St. Mary,ATG,11,Antigua and Barbuda
+40211,St. Paul,ATG,11,Antigua and Barbuda
+40212,St. Peter,ATG,11,Antigua and Barbuda
+40213,St. Philip,ATG,11,Antigua and Barbuda
+416,Name Unknown,AIA,9,Anguilla (U.K.)
+417,Name Unknown,AIA,9,Anguilla (U.K.)
+418,Name Unknown,AIA,9,Anguilla (U.K.)
+419,Name Unknown,AIA,9,Anguilla (U.K.)
+420,Name Unknown,AIA,9,Anguilla (U.K.)
+421,Name Unknown,AIA,9,Anguilla (U.K.)
+422,Name Unknown,AIA,9,Anguilla (U.K.)
+423,Name Unknown,AIA,9,Anguilla (U.K.)
+424,Name Unknown,AIA,9,Anguilla (U.K.)
+425,Name Unknown,AIA,9,Anguilla (U.K.)
+465,Administrative unit not available,ABW,14,Aruba (Neth.)
+2028,Aguascalientes,MEX,162,Mexico
+2029,Baja California,MEX,162,Mexico
+2030,Baja California Sur,MEX,162,Mexico
+2031,Campeche,MEX,162,Mexico
+2032,Chiapas,MEX,162,Mexico
+2033,Chihuahua,MEX,162,Mexico
+2034,Coahuila,MEX,162,Mexico
+2035,Colima,MEX,162,Mexico
+2036,Distrito Federal,MEX,162,Mexico
+2037,Durango,MEX,162,Mexico
+2038,Guanajuato,MEX,162,Mexico
+2039,Guerrero,MEX,162,Mexico
+2040,Hidalgo,MEX,162,Mexico
+2041,Jalisco,MEX,162,Mexico
+2042,Mexico,MEX,162,Mexico
+2043,Michoacan,MEX,162,Mexico
+2044,Morelos,MEX,162,Mexico
+2045,Nayarit,MEX,162,Mexico
+2046,Nuevo Leon,MEX,162,Mexico
+2047,Oaxaca,MEX,162,Mexico
+2048,Puebla,MEX,162,Mexico
+2049,Queretaro,MEX,162,Mexico
+2050,Quintana Roo,MEX,162,Mexico
+2051,San Luis Potosi,MEX,162,Mexico
+2052,Sinaloa,MEX,162,Mexico
+2053,Sonora,MEX,162,Mexico
+2054,Tabasco,MEX,162,Mexico
+2055,Tamaulipas,MEX,162,Mexico
+2056,Tlaxcala,MEX,162,Mexico
+2057,Veracruz,MEX,162,Mexico
+2058,Yucatan,MEX,162,Mexico
+2059,Zacatecas,MEX,162,Mexico
+2282,Coclé,PAN,191,Panama
+2283,Colón,PAN,191,Panama
+2284,Kuna Yala,PAN,191,Panama
+2286,Herrera,PAN,191,Panama
+2287,Los Santos,PAN,191,Panama
+2288,Panamá,PAN,191,Panama
+93668,Bocas del Toro,PAN,191,Panama
+93669,Chiriquí,PAN,191,Panama
+93670,Darién,PAN,191,Panama
+93671,Emberá,PAN,191,Panama
+93672,Ngöbe Buglé,PAN,191,Panama
+93673,Veraguas,PAN,191,Panama
+2185,Atlantico Norte,NIC,180,Nicaragua
+2186,Atlantico Sur,NIC,180,Nicaragua
+2187,Boaco,NIC,180,Nicaragua
+2188,Carazo,NIC,180,Nicaragua
+2189,Chinandega,NIC,180,Nicaragua
+2190,Chontales,NIC,180,Nicaragua
+2191,Esteli,NIC,180,Nicaragua
+2192,Granada,NIC,180,Nicaragua
+2193,Jinotega,NIC,180,Nicaragua
+2194,Leon,NIC,180,Nicaragua
+2195,Madriz,NIC,180,Nicaragua
+2196,Managua,NIC,180,Nicaragua
+2197,Masaya,NIC,180,Nicaragua
+2198,Matagalpa,NIC,180,Nicaragua
+2199,Nueva Segovia,NIC,180,Nicaragua
+2200,Rio San Juan,NIC,180,Nicaragua
+2201,Rivas,NIC,180,Nicaragua
+1184,Ahuachapan,SLV,75,El Salvador
+1185,Cabanas,SLV,75,El Salvador
+1186,Chalatenango,SLV,75,El Salvador
+1187,Cuscatlan,SLV,75,El Salvador
+1188,La Libertad,SLV,75,El Salvador
+1189,La Paz,SLV,75,El Salvador
+1190,La Union,SLV,75,El Salvador
+1191,Morazan,SLV,75,El Salvador
+1192,San Miguel,SLV,75,El Salvador
+1193,San Salvador,SLV,75,El Salvador
+1194,San Vicente,SLV,75,El Salvador
+1195,Santa Ana,SLV,75,El Salvador
+1196,Sonsonate,SLV,75,El Salvador
+1197,Usulutan,SLV,75,El Salvador
+1420,Atlantida,HND,111,Honduras
+1421,Choluteca,HND,111,Honduras
+1422,Colon,HND,111,Honduras
+1423,Comayagua,HND,111,Honduras
+1424,Copan,HND,111,Honduras
+1425,Cortes,HND,111,Honduras
+1426,Francisco Morazan,HND,111,Honduras
+1427,Gracias A Dios,HND,111,Honduras
+1428,Intibuca,HND,111,Honduras
+1429,Islas De Bahia,HND,111,Honduras
+1430,La Paz,HND,111,Honduras
+1431,Lempira,HND,111,Honduras
+1432,Name Unknown,HND,111,Honduras
+1433,Ocotepeque,HND,111,Honduras
+1434,Olancho,HND,111,Honduras
+1435,Paraiso,HND,111,Honduras
+1436,Santa Barbara,HND,111,Honduras
+1437,Valle,HND,111,Honduras
+1438,Yoro,HND,111,Honduras
+64821,Guatemala,GTM,103,Guatemala
+64822,El Progreso,GTM,103,Guatemala
+64823,Sacatepéquez,GTM,103,Guatemala
+64824,Chimaltenango,GTM,103,Guatemala
+64825,Escuintla,GTM,103,Guatemala
+64826,Santa Rosa,GTM,103,Guatemala
+64827,Sololá,GTM,103,Guatemala
+64828,Totonicapán,GTM,103,Guatemala
+64829,Quetzaltenango,GTM,103,Guatemala
+64830,Suchitepéquez,GTM,103,Guatemala
+64831,Retalhuleu,GTM,103,Guatemala
+64832,San Marcos,GTM,103,Guatemala
+64833,Huehuetenango,GTM,103,Guatemala
+64834,Quiché,GTM,103,Guatemala
+64835,Baja Verapaz,GTM,103,Guatemala
+64836,Alta Verapaz,GTM,103,Guatemala
+64837,Petén,GTM,103,Guatemala
+64838,Izabal,GTM,103,Guatemala
+64839,Zacapa,GTM,103,Guatemala
+64840,Chiquimula,GTM,103,Guatemala
+64841,Jalapa,GTM,103,Guatemala
+64842,Jutiapa,GTM,103,Guatemala
+981,Alajuela,CRI,61,Costa Rica
+982,Cartago,CRI,61,Costa Rica
+983,Guanacaste,CRI,61,Costa Rica
+984,Heredia,CRI,61,Costa Rica
+985,Limon,CRI,61,Costa Rica
+986,Puntarenas,CRI,61,Costa Rica
+987,San Jose,CRI,61,Costa Rica
+932,Administrative unit not available,Clipperton Island (Fr.),55,Clipperton Island (Fr.)
+603,Belize,BLZ,28,Belize
+604,Cayo,BLZ,28,Belize
+605,Corozal,BLZ,28,Belize
+606,Orange Walk,BLZ,28,Belize
+607,Stann Creek,BLZ,28,Belize
+608,Toledo,BLZ,28,Belize
+3214,Alabama,USA,259,United States of America
+3215,Alaska,USA,259,United States of America
+3216,Arizona,USA,259,United States of America
+3217,Arkansas,USA,259,United States of America
+3218,California,USA,259,United States of America
+3219,Colorado,USA,259,United States of America
+3220,Connecticut,USA,259,United States of America
+3221,Delaware,USA,259,United States of America
+3222,District of Columbia,USA,259,United States of America
+3223,Florida,USA,259,United States of America
+3224,Georgia,USA,259,United States of America
+3225,Hawaii,USA,259,United States of America
+3226,Idaho,USA,259,United States of America
+3227,Illinois,USA,259,United States of America
+3228,Indiana,USA,259,United States of America
+3229,Iowa,USA,259,United States of America
+3230,Kansas,USA,259,United States of America
+3231,Kentucky,USA,259,United States of America
+3232,Louisiana,USA,259,United States of America
+3233,Maine,USA,259,United States of America
+3234,Maryland,USA,259,United States of America
+3235,Massachusetts,USA,259,United States of America
+3236,Michigan,USA,259,United States of America
+3237,Minnesota,USA,259,United States of America
+3238,Mississippi,USA,259,United States of America
+3239,Missouri,USA,259,United States of America
+3240,Montana,USA,259,United States of America
+3241,Nebraska,USA,259,United States of America
+3242,Nevada,USA,259,United States of America
+3243,New Hampshire,USA,259,United States of America
+3244,New Jersey,USA,259,United States of America
+3245,New Mexico,USA,259,United States of America
+3246,New York,USA,259,United States of America
+3247,North Carolina,USA,259,United States of America
+3248,North Dakota,USA,259,United States of America
+3249,Ohio,USA,259,United States of America
+3250,Oklahoma,USA,259,United States of America
+3251,Oregon,USA,259,United States of America
+3252,Pennsylvania,USA,259,United States of America
+3253,Rhode Island,USA,259,United States of America
+3254,South Carolina,USA,259,United States of America
+3255,South Dakota,USA,259,United States of America
+3256,Tennessee,USA,259,United States of America
+3257,Texas,USA,259,United States of America
+3258,Utah,USA,259,United States of America
+3259,Vermont,USA,259,United States of America
+3260,Virginia,USA,259,United States of America
+3261,Washington,USA,259,United States of America
+3262,West Virginia,USA,259,United States of America
+3263,Wisconsin,USA,259,United States of America
+3264,Wyoming,USA,259,United States of America
+39511,Miquelon-Langlade,SPM,210,Saint-Pierre-et-Miquelon (Fr.)
+39512,Saint-Pierre,SPM,210,Saint-Pierre-et-Miquelon (Fr.)
+2279,Administrative unit not available,Palmyra Atoll (U.S.),190,Palmyra Atoll (U.S.)
+2061,Administrative unit not available,Midway Island (U.S.),164,Midway Island (U.S.)
+1738,Administrative unit not available,Kingman Reef (U.S.),134,Kingman Reef (U.S.)
+1698,Administrative unit not available,Jarvis Island (U.S.),127,Jarvis Island (U.S.)
+1700,Administrative unit not available,Johnston Atoll (U.S.),129,Johnston Atoll (U.S.)
+1439,Administrative unit not available,Howland Island (U.S.),112,Howland Island (U.S.)
+1349,Nordgronland,GRL,98,Greenland (Den.)
+1350,Ostgronland,GRL,98,Greenland (Den.)
+1351,Vestgronland,GRL,98,Greenland (Den.)
+825,Alberta,CAN,46,Canada
+826,British Columbia / Colombie-Britannique,CAN,46,Canada
+827,Manitoba,CAN,46,Canada
+828,New Brunswick / Nouveau-Brunswick,CAN,46,Canada
+829,Newfoundland and Labrador / Terre-Neuve-et-Labrador,CAN,46,Canada
+830,Northwest Territories / Territoires du Nord-Ouest,CAN,46,Canada
+831,Nova Scotia / Nouvelle-Écosse,CAN,46,Canada
+832,Nunavut,CAN,46,Canada
+833,Ontario,CAN,46,Canada
+834,Prince Edward Island / Île-du-Prince-Édouard,CAN,46,Canada
+835,Quebec / Québec,CAN,46,Canada
+836,Saskatchewan,CAN,46,Canada
+837,Yukon,CAN,46,Canada
+621,Administrative unit not available,BMU,30,Bermuda (U.K.)
+574,Administrative unit not available,Baker Island (U.S.),22,Baker Island (U.S.)
+1271,Cayenne,FRA,85,France
+1272,Saint-laurent-du-maroni,FRA,85,France
+1398,Barima Waini (region N°1),GUY,107,Guyana
+1399,Cuyuni/mazaruni (region N°7),GUY,107,Guyana
+1400,Demerara Mahaica (region N°4),GUY,107,Guyana
+1401,East Berbice/corentyne (region N°6),GUY,107,Guyana
+1402,Essequibo Islands/west Demerara (region N°3),GUY,107,Guyana
+1403,Mahaica Berbice (region N°5),GUY,107,Guyana
+1404,Pomeroon/supenaam (region N°2,GUY,107,Guyana
+1405,Potaro/siparuni (region N°8),GUY,107,Guyana
+1406,Upper Demerara/berbice (region N°10),GUY,107,Guyana
+1407,Upper Takutu/upper Essequibo (region N°9),GUY,107,Guyana
+3265,Artigas,URY,260,Uruguay
+3266,Canelones,URY,260,Uruguay
+3267,Cerro Largo,URY,260,Uruguay
+3268,Colonia,URY,260,Uruguay
+3269,Durazno,URY,260,Uruguay
+3270,Flores,URY,260,Uruguay
+3271,Florida,URY,260,Uruguay
+3272,Lavalleja,URY,260,Uruguay
+3273,Maldonado,URY,260,Uruguay
+3274,Montevideo,URY,260,Uruguay
+3275,Paysandu,URY,260,Uruguay
+3276,Rio Negro,URY,260,Uruguay
+3277,Rivera,URY,260,Uruguay
+3278,Rocha,URY,260,Uruguay
+3279,Salto,URY,260,Uruguay
+3280,San Jose,URY,260,Uruguay
+3281,Soriano,URY,260,Uruguay
+3282,Tacuarembo,URY,260,Uruguay
+3283,Treinta Y Tres,URY,260,Uruguay
+3302,Amazonas,VEN,263,R. B. de Venezuela
+3303,Anzoategui,VEN,263,R. B. de Venezuela
+3304,Apure,VEN,263,R. B. de Venezuela
+3305,Aragua,VEN,263,R. B. de Venezuela
+3306,Barinas,VEN,263,R. B. de Venezuela
+3307,Bolivar,VEN,263,R. B. de Venezuela
+3308,Carabobo,VEN,263,R. B. de Venezuela
+3309,Cojedes,VEN,263,R. B. de Venezuela
+3310,Delta Amacuro,VEN,263,R. B. de Venezuela
+3311,Dependencias Federales,VEN,263,R. B. de Venezuela
+3313,Falcon,VEN,263,R. B. de Venezuela
+3314,Guarico,VEN,263,R. B. de Venezuela
+3315,Lara,VEN,263,R. B. de Venezuela
+3316,Merida,VEN,263,R. B. de Venezuela
+3317,Miranda,VEN,263,R. B. de Venezuela
+3318,Monagas,VEN,263,R. B. de Venezuela
+3319,Nueva Esparta,VEN,263,R. B. de Venezuela
+3320,Portuguesa,VEN,263,R. B. de Venezuela
+3321,Sucre,VEN,263,R. B. de Venezuela
+3322,Tachira,VEN,263,R. B. de Venezuela
+3323,Trujillo,VEN,263,R. B. de Venezuela
+3324,Yaracuy,VEN,263,R. B. de Venezuela
+3325,Zulia,VEN,263,R. B. de Venezuela
+67152,Vargas,VEN,263,R. B. de Venezuela
+67153,Distrito Capital,VEN,263,R. B. de Venezuela
+2328,Amazonas,PER,195,Peru
+2329,Ancash,PER,195,Peru
+2330,Apurímac,PER,195,Peru
+2331,Arequipa,PER,195,Peru
+2332,Ayacucho,PER,195,Peru
+2333,Cajamarca,PER,195,Peru
+2334,Callao,PER,195,Peru
+2335,Cusco,PER,195,Peru
+2336,Huancavelica,PER,195,Peru
+2337,Huánuco,PER,195,Peru
+2338,Ica,PER,195,Peru
+2339,Junín,PER,195,Peru
+2340,La Libertad,PER,195,Peru
+2341,Lambayeque,PER,195,Peru
+2342,Lima,PER,195,Peru
+2343,Loreto,PER,195,Peru
+2344,Madre de Dios,PER,195,Peru
+2345,Moquegua,PER,195,Peru
+2346,Pasco,PER,195,Peru
+2347,Piura,PER,195,Peru
+2348,Puno,PER,195,Peru
+2349,San Martín,PER,195,Peru
+2350,Tacna,PER,195,Peru
+2351,Tumbes,PER,195,Peru
+2352,Ucayali,PER,195,Peru
+2311,Alto Paraguay,PRY,194,Paraguay
+2312,Alto Parana,PRY,194,Paraguay
+2313,Amambay,PRY,194,Paraguay
+2314,Boqueron,PRY,194,Paraguay
+2315,Caaguazu,PRY,194,Paraguay
+2316,Caazapa,PRY,194,Paraguay
+2317,Canindeyu,PRY,194,Paraguay
+2318,Central,PRY,194,Paraguay
+2319,Concepcion,PRY,194,Paraguay
+2320,Cordillera,PRY,194,Paraguay
+2321,Guaira,PRY,194,Paraguay
+2322,Itapua,PRY,194,Paraguay
+2323,Misiones,PRY,194,Paraguay
+2324,Neembucu,PRY,194,Paraguay
+2325,Paraguari,PRY,194,Paraguay
+2326,Presidente Hayes,PRY,194,Paraguay
+2327,San Pedro,PRY,194,Paraguay
+2715,Administrative unit not available,SGS,228,South Georgia and the South Sandwich Islands (U.K.)
+2771,Brokopondo,SUR,233,Suriname
+2772,Commewijne,SUR,233,Suriname
+2773,Coronie,SUR,233,Suriname
+2774,Marowijne,SUR,233,Suriname
+2775,Nickerie,SUR,233,Suriname
+2776,Para,SUR,233,Suriname
+2777,Paramaribo,SUR,233,Suriname
+2778,Saramacca,SUR,233,Suriname
+2779,Sipaliwini,SUR,233,Suriname
+2780,Wanica,SUR,233,Suriname
+1135,Azuay,ECU,73,Ecuador
+1136,Bolivar,ECU,73,Ecuador
+1137,Canar,ECU,73,Ecuador
+1138,Carchi,ECU,73,Ecuador
+1139,Chimborazo,ECU,73,Ecuador
+1140,Cotopaxi,ECU,73,Ecuador
+1141,El Oro,ECU,73,Ecuador
+1142,Esmeraldas,ECU,73,Ecuador
+1143,Galapagos,ECU,73,Ecuador
+1145,Imbabura,ECU,73,Ecuador
+1146,Loja,ECU,73,Ecuador
+1147,Los Rios,ECU,73,Ecuador
+1148,Manabi,ECU,73,Ecuador
+1149,Morona Santiago,ECU,73,Ecuador
+1150,Napo,ECU,73,Ecuador
+1151,Orellana,ECU,73,Ecuador
+1152,Pastaza,ECU,73,Ecuador
+1154,Sucumbios,ECU,73,Ecuador
+1155,Tungurahua,ECU,73,Ecuador
+1156,Zamora Chinchipe,ECU,73,Ecuador
+1157,Zona No Delimitada,ECU,73,Ecuador
+22005,Guayas,ECU,73,Ecuador
+22006,Pichincha,ECU,73,Ecuador
+22007,Santa Elena,ECU,73,Ecuador
+22008,Santo Domingo de los Tsachilas,ECU,73,Ecuador
+934,Amazonas,COL,57,Colombia
+935,Antioquia,COL,57,Colombia
+936,Arauca,COL,57,Colombia
+937,Atlantico,COL,57,Colombia
+938,Bolivar,COL,57,Colombia
+939,Boyaca,COL,57,Colombia
+940,Buenaventura,COL,57,Colombia
+941,Caldas,COL,57,Colombia
+942,Caqueta,COL,57,Colombia
+943,Casanare,COL,57,Colombia
+944,Cauca,COL,57,Colombia
+945,Cesar,COL,57,Colombia
+946,Choco,COL,57,Colombia
+947,Cordoba,COL,57,Colombia
+948,Cundinamarca,COL,57,Colombia
+949,Guainia,COL,57,Colombia
+950,Guajira,COL,57,Colombia
+951,Guaviare,COL,57,Colombia
+952,Huila,COL,57,Colombia
+953,Magdalena,COL,57,Colombia
+954,Meta,COL,57,Colombia
+955,Narino,COL,57,Colombia
+956,Norte De Santander,COL,57,Colombia
+957,Putumayo,COL,57,Colombia
+958,Quindio,COL,57,Colombia
+959,Risaralda,COL,57,Colombia
+960,San Andres Y Providencia,COL,57,Colombia
+961,Santander,COL,57,Colombia
+962,Sucre,COL,57,Colombia
+963,Tolima,COL,57,Colombia
+964,Valle Del Cauca,COL,57,Colombia
+965,Vaupes,COL,57,Colombia
+966,Vichada,COL,57,Colombia
+91504,Los Rios,CHL,51,Chile
+886,Aisen del Gral. Carlos Ibañez del Campo,CHL,51,Chile
+883,Antofagasta,CHL,51,Chile
+884,Araucania,CHL,51,Chile
+91503,Arica y Painacota,CHL,51,Chile
+885,Atacama,CHL,51,Chile
+887,Biobio,CHL,51,Chile
+888,Coquimbo,CHL,51,Chile
+889,Libertador Gral. Bernardo O'Higgins,CHL,51,Chile
+91501,Los Lagos,CHL,51,Chile
+891,Magallanes y Antartica chilena,CHL,51,Chile
+892,Maule,CHL,51,Chile
+893,Metropolitana,CHL,51,Chile
+91502,Tarapaca,CHL,51,Chile
+149630,Valparaiso,CHL,51,Chile
+665,Acre,BRA,37,Brazil
+666,Alagoas,BRA,37,Brazil
+667,Amapa,BRA,37,Brazil
+668,Amazonas,BRA,37,Brazil
+669,Bahia,BRA,37,Brazil
+670,Ceara,BRA,37,Brazil
+671,Distrito Federal,BRA,37,Brazil
+672,Espirito Santo,BRA,37,Brazil
+673,Goias,BRA,37,Brazil
+674,Maranhao,BRA,37,Brazil
+675,Mato Grosso,BRA,37,Brazil
+676,Mato Grosso Do Sul,BRA,37,Brazil
+677,Minas Gerais,BRA,37,Brazil
+678,Para,BRA,37,Brazil
+679,Paraiba,BRA,37,Brazil
+680,Parana,BRA,37,Brazil
+681,Pernambuco,BRA,37,Brazil
+682,Piaui,BRA,37,Brazil
+683,Rio De Janeiro,BRA,37,Brazil
+684,Rio Grande Do Norte,BRA,37,Brazil
+685,Rio Grande Do Sul,BRA,37,Brazil
+686,Rondonia,BRA,37,Brazil
+687,Roraima,BRA,37,Brazil
+688,Santa Catarina,BRA,37,Brazil
+689,Sao Paulo,BRA,37,Brazil
+690,Sergipe,BRA,37,Brazil
+691,Tocantins,BRA,37,Brazil
+692,Name Unknown,BRA,37,Brazil
+693,Name Unknown,BRA,37,Brazil
+694,Name Unknown,BRA,37,Brazil
+695,Name Unknown,BRA,37,Brazil
+648,Pando,BOL,33,Bolivia
+40443,Beni,BOL,33,Bolivia
+40444,Chuquisaca,BOL,33,Bolivia
+40445,Cochabamba,BOL,33,Bolivia
+40446,La Paz,BOL,33,Bolivia
+40447,Oruro,BOL,33,Bolivia
+40448,Potosi,BOL,33,Bolivia
+40449,Santa Cruz,BOL,33,Bolivia
+40450,Tarija,BOL,33,Bolivia
+429,Buenos Aires,ARG,12,Argentina
+430,Buenos Aires D.f.,ARG,12,Argentina
+431,Catamarca,ARG,12,Argentina
+432,Chaco,ARG,12,Argentina
+433,Chubut,ARG,12,Argentina
+434,Cordoba,ARG,12,Argentina
+435,Corrientes,ARG,12,Argentina
+436,Entre Rios,ARG,12,Argentina
+437,Formosa,ARG,12,Argentina
+438,Jujuy,ARG,12,Argentina
+439,La Pampa,ARG,12,Argentina
+440,La Rioja,ARG,12,Argentina
+441,Mendoza,ARG,12,Argentina
+442,Misiones,ARG,12,Argentina
+443,Neuquen,ARG,12,Argentina
+444,Rio Negro,ARG,12,Argentina
+445,Salta,ARG,12,Argentina
+446,San Juan,ARG,12,Argentina
+447,San Luis,ARG,12,Argentina
+448,Santa Cruz,ARG,12,Argentina
+449,Santa Fe,ARG,12,Argentina
+450,Santiago Del Estero,ARG,12,Argentina
+451,Tierra Del Fuego,ARG,12,Argentina
+452,Tucuman,ARG,12,Argentina
+1418,Administrative unit not available,HMD,109,Heard Island and McDonald Islands (Aus.)
+1274,Administrative unit not available,ATF,88,French Southern and Antarctic Lands (Fr.)
+664,Administrative unit not available,BVT,36,Bouvet Island (Nor.)
+3097,Chardzhou,TKM,250,Turkmenistan
+3098,Administrative unit not available,TKM,250,Turkmenistan
+3099,Mary,TKM,250,Turkmenistan
+3100,Tashauz,TKM,250,Turkmenistan
+147322,Balkan,TKM,250,Turkmenistan
+147323,Ahal,TKM,250,Turkmenistan
+3284,Andijan,UZB,261,Uzbekistan
+3285,Bukhara,UZB,261,Uzbekistan
+3286,Fergana,UZB,261,Uzbekistan
+3287,Karakalpakstan,UZB,261,Uzbekistan
+3288,Kashkadarya,UZB,261,Uzbekistan
+3289,Khorezm,UZB,261,Uzbekistan
+3291,Namangan,UZB,261,Uzbekistan
+3292,Samarkand,UZB,261,Uzbekistan
+3293,Surkhandarya,UZB,261,Uzbekistan
+3294,Sirdarya,UZB,261,Uzbekistan
+3295,Tashkent,UZB,261,Uzbekistan
+39696,Jizzakh,UZB,261,Uzbekistan
+39697,Navoiy,UZB,261,Uzbekistan
+39698,Tashkent city,UZB,261,Uzbekistan
+2847,Badakhshoni Kuni,TJK,239,Tajikistan
+2848,Khatlon,TJK,239,Tajikistan
+2849,Sogd,TJK,239,Tajikistan
+2850,Tadzhikistan Territories,TJK,239,Tajikistan
+1746,Batken,KGZ,138,Kyrgyz Republic
+147294,Chuy,KGZ,138,Kyrgyz Republic
+1748,Jalal-Abad,KGZ,138,Kyrgyz Republic
+1749,Naryn,KGZ,138,Kyrgyz Republic
+1750,Osh,KGZ,138,Kyrgyz Republic
+1751,Talas,KGZ,138,Kyrgyz Republic
+1752,Ysyk-Kol,KGZ,138,Kyrgyz Republic
+147293,Bishkek,KGZ,138,Kyrgyz Republic
+1714,Akmolinskaya,KAZ,132,Kazakhstan
+1715,Aktyubinskaya,KAZ,132,Kazakhstan
+1716,Almatinskaya,KAZ,132,Kazakhstan
+1717,Atyrauskaya,KAZ,132,Kazakhstan
+1718,Jambylslkaya,KAZ,132,Kazakhstan
+1719,Karagandinskaya,KAZ,132,Kazakhstan
+1720,Kustanayskaya,KAZ,132,Kazakhstan
+1721,Kyzylordinskaya,KAZ,132,Kazakhstan
+1723,Administrative unit not available,KAZ,132,Kazakhstan
+1724,Mangistauskaya,KAZ,132,Kazakhstan
+1725,Pavlodarskaya,KAZ,132,Kazakhstan
+1726,Severo-kazachstanskaya,KAZ,132,Kazakhstan
+1727,Vostochno-kazachstanskaya,KAZ,132,Kazakhstan
+1728,Yujno-kazachstanskaya,KAZ,132,Kazakhstan
+1729,Zapadno-kazachstanskaya,KAZ,132,Kazakhstan
+37157,Almaty City area,KAZ,132,Kazakhstan
+925,Taiwan Sheng,TWN,147296,Taiwan
+2075,Arxangai,MNG,167,Mongolia
+2076,Bayan-O'lgii,MNG,167,Mongolia
+2077,Bayanxongor,MNG,167,Mongolia
+2078,Bulgan,MNG,167,Mongolia
+2079,Darxan-Uul,MNG,167,Mongolia
+2081,Dornod,MNG,167,Mongolia
+2082,Dornogovi,MNG,167,Mongolia
+2083,Dundgovi,MNG,167,Mongolia
+2085,Govi-Altai,MNG,167,Mongolia
+2084,Govisu'mber,MNG,167,Mongolia
+2089,O'mnogovi,MNG,167,Mongolia
+2091,O'vorxangai,MNG,167,Mongolia
+2090,Orxon,MNG,167,Mongolia
+2092,Selenge,MNG,167,Mongolia
+2093,Su'xbaatar,MNG,167,Mongolia
+2094,To'v,MNG,167,Mongolia
+2095,Ulaanbaatar,MNG,167,Mongolia
+2096,Uvs,MNG,167,Mongolia
+2086,Xentii,MNG,167,Mongolia
+2088,Xo'vsgol,MNG,167,Mongolia
+2087,Xovd,MNG,167,Mongolia
+2097,Zavxan,MNG,167,Mongolia
+1054,Chagang-do,PRK,67,D. P. R. of Korea
+1055,Kaesong-si,PRK,67,D. P. R. of Korea
+1056,Kangwon-do,PRK,67,D. P. R. of Korea
+1058,Hamgyong-bukto,PRK,67,D. P. R. of Korea
+1059,Hwanghae-bukto,PRK,67,D. P. R. of Korea
+1060,P'yongan-bukto,PRK,67,D. P. R. of Korea
+1061,P'yongyang-si,PRK,67,D. P. R. of Korea
+1062,Hamgyong-namdo,PRK,67,D. P. R. of Korea
+1063,Hwanghae-namdo,PRK,67,D. P. R. of Korea
+1064,P'yongan-namdo,PRK,67,D. P. R. of Korea
+1065,Yanggang-do,PRK,67,D. P. R. of Korea
+1879,Administrative unit not available,MAC,149,"Macau, SAR"
+2431,Cheju-do,KOR,202,Republic of Korea
+2432,Chollabuk-do,KOR,202,Republic of Korea
+2433,Chollanam-do,KOR,202,Republic of Korea
+2434,Chungchongbuk-do,KOR,202,Republic of Korea
+2435,Chungchongnam-do,KOR,202,Republic of Korea
+2436,Inchon,KOR,202,Republic of Korea
+2437,Kang-won-do,KOR,202,Republic of Korea
+2438,Kwangju,KOR,202,Republic of Korea
+2439,Kyonggi-do,KOR,202,Republic of Korea
+2440,Kyongsangbuk-do,KOR,202,Republic of Korea
+2441,Kyongsangnam-do,KOR,202,Republic of Korea
+2442,Pusan,KOR,202,Republic of Korea
+2443,Seoul,KOR,202,Republic of Korea
+2444,Taegu,KOR,202,Republic of Korea
+2445,Taejon,KOR,202,Republic of Korea
+1651,Aiti,JPN,126,Japan
+1652,Akita,JPN,126,Japan
+1653,Aomori,JPN,126,Japan
+1654,Ehime,JPN,126,Japan
+1655,Hukui,JPN,126,Japan
+1656,Hukuoka,JPN,126,Japan
+1657,Hukusima,JPN,126,Japan
+1658,Gifu,JPN,126,Japan
+1659,Gunma,JPN,126,Japan
+1660,Hirosima,JPN,126,Japan
+1661,Hokkaidoo,JPN,126,Japan
+1662,Hyoogo,JPN,126,Japan
+1663,Ibaraki,JPN,126,Japan
+1664,Isikawa,JPN,126,Japan
+1665,Iwate,JPN,126,Japan
+1666,Kagawa,JPN,126,Japan
+1667,Kagosima,JPN,126,Japan
+1668,Kanagawa,JPN,126,Japan
+1669,Kooti,JPN,126,Japan
+1670,Kumamoto,JPN,126,Japan
+1671,Kyooto,JPN,126,Japan
+1672,Mie,JPN,126,Japan
+1673,Miyagi,JPN,126,Japan
+1674,Miyazaki,JPN,126,Japan
+1675,Nagano,JPN,126,Japan
+1676,Nagasaki,JPN,126,Japan
+1677,Nara,JPN,126,Japan
+1678,Niigata,JPN,126,Japan
+1679,Ooita,JPN,126,Japan
+1680,Okayama,JPN,126,Japan
+1681,Okinawa,JPN,126,Japan
+1682,Oosaka,JPN,126,Japan
+1683,Saga,JPN,126,Japan
+1684,Saitama,JPN,126,Japan
+1685,Siga,JPN,126,Japan
+1686,Simane,JPN,126,Japan
+1687,Sizuoka,JPN,126,Japan
+1688,Totigi,JPN,126,Japan
+1689,Tokusima,JPN,126,Japan
+1690,Tookyoo,JPN,126,Japan
+1691,Tottori,JPN,126,Japan
+1692,Toyama,JPN,126,Japan
+1693,Tiba,JPN,126,Japan
+1694,Wakayama,JPN,126,Japan
+1695,Yamagata,JPN,126,Japan
+1696,Yamaguti,JPN,126,Japan
+1697,Yamanasi,JPN,126,Japan
+910,Administrative unit not available,HKG,33364,"Hong Kong, SAR"
+898,Anhui Sheng,CHN,147295,China
+899,Beijing Shi,CHN,147295,China
+900,Chongqing Shi,CHN,147295,China
+901,Fujian Sheng,CHN,147295,China
+902,Gansu Sheng,CHN,147295,China
+903,Guangdong Sheng,CHN,147295,China
+904,Guangxi Zhuangzu Zizhiqu,CHN,147295,China
+905,Guizhou Sheng,CHN,147295,China
+906,Hainan Sheng,CHN,147295,China
+907,Hebei Sheng,CHN,147295,China
+908,Heilongjiang Sheng,CHN,147295,China
+909,Henan Sheng,CHN,147295,China
+911,Hubei Sheng,CHN,147295,China
+912,Hunan Sheng,CHN,147295,China
+913,Jiangsu Sheng,CHN,147295,China
+914,Jiangxi Sheng,CHN,147295,China
+915,Jilin Sheng,CHN,147295,China
+916,Liaoning Sheng,CHN,147295,China
+917,Nei Mongol Zizhiqu,CHN,147295,China
+918,Ningxia Huizu Zizhiqu,CHN,147295,China
+919,Qinghai Sheng,CHN,147295,China
+920,Shaanxi Sheng,CHN,147295,China
+921,Shandong Sheng,CHN,147295,China
+922,Shanghai Shi,CHN,147295,China
+923,Shanxi Sheng,CHN,147295,China
+924,Sichuan Sheng,CHN,147295,China
+926,Tianjin Shi,CHN,147295,China
+927,Xinjiang Uygur Zizhiqu,CHN,147295,China
+928,Xizang Zizhiqu,CHN,147295,China
+929,Yunnan Sheng,CHN,147295,China
+930,Zhejiang Sheng,CHN,147295,China
+2123,Rakhine,MMR,171,Myanmar
+2125,Chin,MMR,171,Myanmar
+2126,Ayeyawaddy,MMR,171,Myanmar
+2127,Kachin,MMR,171,Myanmar
+2128,Kayin,MMR,171,Myanmar
+2129,Kayar,MMR,171,Myanmar
+2130,Magway,MMR,171,Myanmar
+2131,Mandalay,MMR,171,Myanmar
+2132,Mon,MMR,171,Myanmar
+2133,Sagaing,MMR,171,Myanmar
+2135,Taninthayi,MMR,171,Myanmar
+2136,Yangon,MMR,171,Myanmar
+41772,Bago (E),MMR,171,Myanmar
+41773,Bago (W),MMR,171,Myanmar
+41774,Shan (E),MMR,171,Myanmar
+41775,Shan (N),MMR,171,Myanmar
+41776,Shan (S),MMR,171,Myanmar
+65290,Area under National Administration 1,KHM,44,Cambodia
+65289,Area under National Administration 2,KHM,44,Cambodia
+791,Banteay Meanchey,KHM,44,Cambodia
+792,Battambang,KHM,44,Cambodia
+793,Kampong Cham,KHM,44,Cambodia
+794,Kampong Chhnang,KHM,44,Cambodia
+795,Kampong Speu,KHM,44,Cambodia
+796,Kampong Thom,KHM,44,Cambodia
+797,Kampot,KHM,44,Cambodia
+798,Kandal,KHM,44,Cambodia
+800,Kep,KHM,44,Cambodia
+799,Koh Kong,KHM,44,Cambodia
+801,Kratie,KHM,44,Cambodia
+803,Mondul Kiri,KHM,44,Cambodia
+804,Otdar Meanchey,KHM,44,Cambodia
+805,Pailin,KHM,44,Cambodia
+806,Phnom Penh,KHM,44,Cambodia
+802,Preah Sihanouk,KHM,44,Cambodia
+807,Preah Vihear,KHM,44,Cambodia
+808,Prey Veng,KHM,44,Cambodia
+809,Pursat,KHM,44,Cambodia
+810,Ratanak Kiri,KHM,44,Cambodia
+811,Siem Reap,KHM,44,Cambodia
+812,Stung Treng,KHM,44,Cambodia
+813,Svay Rieng,KHM,44,Cambodia
+814,Takeo,KHM,44,Cambodia
+3326,An Giang,VNM,264,Vietnam
+3332,Ben Tre,VNM,264,Vietnam
+3343,Dong Thap,VNM,264,Vietnam
+3351,Hai Phong City,VNM,264,Vietnam
+3352,Ho Chi Minh City,VNM,264,Vietnam
+3356,Kien Giang,VNM,264,Vietnam
+3359,Lam Dong,VNM,264,Vietnam
+3362,Long An,VNM,264,Vietnam
+3375,Quang Ninh,VNM,264,Vietnam
+3378,Son La,VNM,264,Vietnam
+3379,Tay Ninh,VNM,264,Vietnam
+3380,Thai Binh,VNM,264,Vietnam
+3382,Thanh Hoa,VNM,264,Vietnam
+3384,Tien Giang,VNM,264,Vietnam
+3333,Binh Dinh,VNM,264,Vietnam
+3338,Cao Bang,VNM,264,Vietnam
+3355,Khanh Hoa,VNM,264,Vietnam
+3360,Lang Son,VNM,264,Vietnam
+3370,Phu Yen,VNM,264,Vietnam
+3371,Quang Binh,VNM,264,Vietnam
+3374,Quang Ngai,VNM,264,Vietnam
+3376,Quang Tri,VNM,264,Vietnam
+3383,Thua Thien - Hue,VNM,264,Vietnam
+3327,Ba Ria-Vung Tau,VNM,264,Vietnam
+3336,Binh Thuan,VNM,264,Vietnam
+3342,Dong Nai,VNM,264,Vietnam
+3344,Gia Lai,VNM,264,Vietnam
+3345,Ha Giang,VNM,264,Vietnam
+3347,Ha Noi City,VNM,264,Vietnam
+3348,Ha Tay,VNM,264,Vietnam
+3349,Ha Tinh,VNM,264,Vietnam
+3353,Hoa Binh,VNM,264,Vietnam
+3357,Kon Tum,VNM,264,Vietnam
+3366,Nghe An,VNM,264,Vietnam
+3367,Ninh Binh,VNM,264,Vietnam
+3368,Ninh Thuan,VNM,264,Vietnam
+3377,Soc Trang,VNM,264,Vietnam
+3386,Tra Vinh,VNM,264,Vietnam
+3387,Tuyen Quang,VNM,264,Vietnam
+3388,Vinh Long,VNM,264,Vietnam
+3390,Yen Bai,VNM,264,Vietnam
+3328,Bac Kan,VNM,264,Vietnam
+3329,Bac Giang,VNM,264,Vietnam
+3330,Bac Lieu,VNM,264,Vietnam
+3331,Bac Ninh,VNM,264,Vietnam
+3334,Binh Duong,VNM,264,Vietnam
+3335,Binh Phuoc,VNM,264,Vietnam
+3339,Ca Mau,VNM,264,Vietnam
+3340,Da Nang City,VNM,264,Vietnam
+3346,Ha Nam,VNM,264,Vietnam
+3350,Hai Duong,VNM,264,Vietnam
+3354,Hung Yen,VNM,264,Vietnam
+3364,Nam Dinh,VNM,264,Vietnam
+3369,Phu Tho,VNM,264,Vietnam
+3372,Quang Nam,VNM,264,Vietnam
+3381,Thai Nguyen,VNM,264,Vietnam
+3389,Vinh Phuc,VNM,264,Vietnam
+73933,Can Tho city,VNM,264,Vietnam
+73934,Dak Lak,VNM,264,Vietnam
+73935,Dak Nong,VNM,264,Vietnam
+73936,Dien Bien,VNM,264,Vietnam
+73937,Hau Giang,VNM,264,Vietnam
+73938,Lai Chau,VNM,264,Vietnam
+73939,Lao Cai,VNM,264,Vietnam
+1753,Attapu,LAO,139,Lao People's Democratic Republic
+1754,Bokeo,LAO,139,Lao People's Democratic Republic
+1756,Champasak,LAO,139,Lao People's Democratic Republic
+1757,Houaphan,LAO,139,Lao People's Democratic Republic
+1758,Khammouan,LAO,139,Lao People's Democratic Republic
+1759,Louangphabang,LAO,139,Lao People's Democratic Republic
+1760,Louang-Namtha,LAO,139,Lao People's Democratic Republic
+1761,Oudomxai,LAO,139,Lao People's Democratic Republic
+1762,Phongsali,LAO,139,Lao People's Democratic Republic
+1763,Salavan,LAO,139,Lao People's Democratic Republic
+1764,Savannakhet,LAO,139,Lao People's Democratic Republic
+1765,Xaignabouli,LAO,139,Lao People's Democratic Republic
+1766,Xekong,LAO,139,Lao People's Democratic Republic
+1768,Vientiane capital,LAO,139,Lao People's Democratic Republic
+1755,Bolikhamxai,LAO,139,Lao People's Democratic Republic
+74346,Vientiane,LAO,139,Lao People's Democratic Republic
+74347,Xiangkhouang,LAO,139,Lao People's Democratic Republic
+1891,Johor,MYS,153,Malaysia
+1892,Kedah,MYS,153,Malaysia
+1893,Kelantan,MYS,153,Malaysia
+1894,Kuala Lumpur,MYS,153,Malaysia
+1895,Melaka,MYS,153,Malaysia
+1896,Negeri Sembilan,MYS,153,Malaysia
+1897,Pahang,MYS,153,Malaysia
+1898,Perak,MYS,153,Malaysia
+1899,Perlis,MYS,153,Malaysia
+1900,Pulau Pinang,MYS,153,Malaysia
+1901,Sabah,MYS,153,Malaysia
+1902,Sarawak,MYS,153,Malaysia
+1903,Selangor,MYS,153,Malaysia
+1904,Terengganu,MYS,153,Malaysia
+37336,Labuan,MYS,153,Malaysia
+2354,Cordillera Administrative region (CAR),PHL,196,Philippines
+2355,National Capital region (NCR),PHL,196,Philippines
+2356,Region I (Ilocos region),PHL,196,Philippines
+2357,Region II (Cagayan Valley),PHL,196,Philippines
+2361,Region V (Bicol region),PHL,196,Philippines
+2362,Region VI (Western Visayas),PHL,196,Philippines
+2363,Region VII (Central Visayas),PHL,196,Philippines
+2364,Region VIII (Eastern Visayas),PHL,196,Philippines
+2368,Region XIII (Caraga),PHL,196,Philippines
+67156,Autonomous region in Muslim Mindanao (ARMM),PHL,196,Philippines
+67159,Region IX (Zamboanga Peninsula),PHL,196,Philippines
+67160,Region X (Northern Mindanao),PHL,196,Philippines
+67161,Region XI (Davao Region),PHL,196,Philippines
+67162,Region XII (Soccsksargen),PHL,196,Philippines
+67165,Region III (Central Luzon),PHL,196,Philippines
+67166,Region IV-A (Calabarzon),PHL,196,Philippines
+67167,Region IV (Southern Tagalog),PHL,196,Philippines
+2852,Ang Thong,THA,240,Thailand
+2853,Bangkok,THA,240,Thailand
+2854,Buriram,THA,240,Thailand
+2855,Chachoengsao,THA,240,Thailand
+2856,Chainat,THA,240,Thailand
+2857,Chaiyaphum,THA,240,Thailand
+2858,Chanthaburi,THA,240,Thailand
+2859,Chiang Mai,THA,240,Thailand
+2860,Chiang Rai,THA,240,Thailand
+2861,Chonburi,THA,240,Thailand
+2862,Chumphon,THA,240,Thailand
+2863,Kalasin,THA,240,Thailand
+2864,Kampaeng Phet,THA,240,Thailand
+2865,Kanchanaburi,THA,240,Thailand
+2866,Khon Kaen,THA,240,Thailand
+2867,Krabi,THA,240,Thailand
+2868,Lampang,THA,240,Thailand
+2869,Lamphun,THA,240,Thailand
+2870,Loei,THA,240,Thailand
+2871,Lopburi,THA,240,Thailand
+2872,Mae Hong Son,THA,240,Thailand
+2873,Maha Sarakham,THA,240,Thailand
+2874,Mukdahan,THA,240,Thailand
+2875,Nakhon Nayok,THA,240,Thailand
+2876,Nakhon Pathom,THA,240,Thailand
+2877,Nakhon Phanom,THA,240,Thailand
+2878,Nakhon Ratchasima,THA,240,Thailand
+2879,Nakhon Sawan,THA,240,Thailand
+2880,Nakhon Si Thammarat,THA,240,Thailand
+2881,Nan,THA,240,Thailand
+2882,Narathiwat,THA,240,Thailand
+2884,Nong Khai,THA,240,Thailand
+2885,Nonthaburi,THA,240,Thailand
+2886,Pathum Thani,THA,240,Thailand
+2887,Pattani,THA,240,Thailand
+2889,Phangnga,THA,240,Thailand
+2890,Phatthalung,THA,240,Thailand
+2891,Phayao,THA,240,Thailand
+2892,Phetchabun,THA,240,Thailand
+2893,Phetchaburi,THA,240,Thailand
+2894,Phichit,THA,240,Thailand
+2895,Phitsanulok,THA,240,Thailand
+2896,Phra Nakhon Si Ayudhya,THA,240,Thailand
+2897,Phrae,THA,240,Thailand
+2898,Phuket,THA,240,Thailand
+2899,Prachuap Khilikhan,THA,240,Thailand
+2900,Ranong,THA,240,Thailand
+2901,Ratchaburi,THA,240,Thailand
+2902,Rayong,THA,240,Thailand
+2903,Roi Et,THA,240,Thailand
+2905,Sakon Nakhon,THA,240,Thailand
+2906,Samut Prakarn,THA,240,Thailand
+2907,Samut Sakhon,THA,240,Thailand
+2908,Samut Songkham,THA,240,Thailand
+2909,Saraburi,THA,240,Thailand
+2910,Satun,THA,240,Thailand
+2911,Si Saket,THA,240,Thailand
+2912,Singburi,THA,240,Thailand
+2913,Songkhla,THA,240,Thailand
+2914,Sukhothai,THA,240,Thailand
+2915,Suphanburi,THA,240,Thailand
+2916,Surat Thani,THA,240,Thailand
+2917,Surin,THA,240,Thailand
+2918,Tak,THA,240,Thailand
+2919,Trad,THA,240,Thailand
+2920,Trang,THA,240,Thailand
+2923,Uthai Thani,THA,240,Thailand
+2924,Uttaradit,THA,240,Thailand
+2925,Yala,THA,240,Thailand
+2926,Yasothon,THA,240,Thailand
+2851,Amnat Charoen,THA,240,Thailand
+2883,Nong Bua Lamphu,THA,240,Thailand
+2888,Phachinburi,THA,240,Thailand
+2904,Sa Kaeo,THA,240,Thailand
+2921,Ubon Ratchathani,THA,240,Thailand
+2922,Udon Thani,THA,240,Thailand
+2658,Ang Mo Kio-cheng San,SGP,222,Singapore
+2659,Bukit Timah,SGP,222,Singapore
+2660,Central Singapore,SGP,222,Singapore
+2661,Hougang,SGP,222,Singapore
+2662,Marine Parade,SGP,222,Singapore
+2663,Northeast,SGP,222,Singapore
+2664,Potong Pasir,SGP,222,Singapore
+2665,Sembawang-hong Kah,SGP,222,Singapore
+2666,Tanjong Pagar,SGP,222,Singapore
+1512,Nangroe Aceh Darussalam,IDN,116,Indonesia
+1513,Bali,IDN,116,Indonesia
+1514,Bengkulu,IDN,116,Indonesia
+1515,Daerah Istimewa Yogyakarta,IDN,116,Indonesia
+1516,Dki Jakarta,IDN,116,Indonesia
+1518,Jambi,IDN,116,Indonesia
+1520,Jawa Tengah,IDN,116,Indonesia
+1521,Jawa Timur,IDN,116,Indonesia
+1522,Kalimantan Barat,IDN,116,Indonesia
+1523,Kalimantan Selatan,IDN,116,Indonesia
+1524,Kalimantan Tengah,IDN,116,Indonesia
+1525,Kalimantan Timur,IDN,116,Indonesia
+1526,Lampung,IDN,116,Indonesia
+1528,Nusatenggara Barat,IDN,116,Indonesia
+1529,Nusatenggara Timur,IDN,116,Indonesia
+1532,Sulawesi Tengah,IDN,116,Indonesia
+1533,Sulawesi Tenggara,IDN,116,Indonesia
+1535,Sumatera Barat,IDN,116,Indonesia
+1537,Sumatera Utara,IDN,116,Indonesia
+73615,Maluku,IDN,116,Indonesia
+73616,Maluku Utara,IDN,116,Indonesia
+73609,Bangka Belitung,IDN,116,Indonesia
+73610,Banten,IDN,116,Indonesia
+73611,Gorontalo,IDN,116,Indonesia
+73612,Papua Barat,IDN,116,Indonesia
+73613,Jawa Barat,IDN,116,Indonesia
+73617,Papua,IDN,116,Indonesia
+73621,Sulawesi Utara,IDN,116,Indonesia
+73622,Sumatera Selatan,IDN,116,Indonesia
+73614,Kepulauan-riau,IDN,116,Indonesia
+73618,Riau,IDN,116,Indonesia
+73619,Sulawesi Barat,IDN,116,Indonesia
+73620,Sulawesi Selatan,IDN,116,Indonesia
+2957,Aileu,TLS,242,Timor-Leste
+2958,Ainaro,TLS,242,Timor-Leste
+2959,Baucau,TLS,242,Timor-Leste
+2960,Bobonaro,TLS,242,Timor-Leste
+2961,Covalima,TLS,242,Timor-Leste
+2962,Dili,TLS,242,Timor-Leste
+2963,Ermera,TLS,242,Timor-Leste
+2964,Lautem,TLS,242,Timor-Leste
+2965,Liquica,TLS,242,Timor-Leste
+2966,Manatuto,TLS,242,Timor-Leste
+2967,Manufahi,TLS,242,Timor-Leste
+2968,Oecussi,TLS,242,Timor-Leste
+2969,Viqueque,TLS,242,Timor-Leste
+698,Belait,BRN,40,Brunei Darussalam
+699,Brunei and Muara,BRN,40,Brunei Darussalam
+700,Temburong,BRN,40,Brunei Darussalam
+701,Tutong,BRN,40,Brunei Darussalam
+1905,Alifu Alifu,MDV,154,Maldives
+1906,Alifu Dhaalu,MDV,154,Maldives
+1907,Baa,MDV,154,Maldives
+1908,Dhaalu,MDV,154,Maldives
+1909,Faafu,MDV,154,Maldives
+1910,Gaafu Alifu,MDV,154,Maldives
+1911,Gaafu Dhaalu,MDV,154,Maldives
+1913,Haa Alifu,MDV,154,Maldives
+1914,Haa Dhaalu,MDV,154,Maldives
+1915,Kaafu,MDV,154,Maldives
+1916,Laamu,MDV,154,Maldives
+1917,Lhaviyani,MDV,154,Maldives
+1918,Male',MDV,154,Maldives
+1919,Meemu,MDV,154,Maldives
+1920,Noonu,MDV,154,Maldives
+1921,Raa,MDV,154,Maldives
+1922,Seenu,MDV,154,Maldives
+1923,Shaviyani,MDV,154,Maldives
+1924,Thaa,MDV,154,Maldives
+1925,Vaavu,MDV,154,Maldives
+2152,Central,NPL,175,Nepal
+2153,Eastern,NPL,175,Nepal
+2154,Far Western,NPL,175,Nepal
+2155,Mid Western,NPL,175,Nepal
+2156,Western,NPL,175,Nepal
+2272,Balochistan,PAK,188,Pakistan
+2273,Federally Administered Tribal Areas,PAK,188,Pakistan
+2274,Islamabad,PAK,188,Pakistan
+2275,North-West Frontier,PAK,188,Pakistan
+2276,Punjab,PAK,188,Pakistan
+2277,Sindh,PAK,188,Pakistan
+1484,Andaman and Nicobar,IND,115,India
+1485,Andhra Pradesh,IND,115,India
+1487,Assam,IND,115,India
+1489,Delhi,IND,115,India
+1490,Goa,IND,115,India
+1491,Gujarat,IND,115,India
+1492,Haryana,IND,115,India
+1493,Himachal Pradesh,IND,115,India
+1494,Karnataka,IND,115,India
+1495,Kerala,IND,115,India
+1496,Lakshadweep,IND,115,India
+1498,Maharashtra,IND,115,India
+1500,Manipur,IND,115,India
+1501,Meghalaya,IND,115,India
+1502,Mizoram,IND,115,India
+1503,Nagaland,IND,115,India
+1504,Orissa,IND,115,India
+1505,Punjab,IND,115,India
+1506,Rajasthan,IND,115,India
+1507,Sikkim,IND,115,India
+1508,Tamil Nadu,IND,115,India
+1509,Tripura,IND,115,India
+1511,West Bengal,IND,115,India
+70072,Arunachal Pradesh,IND,115,India
+70073,Bihar,IND,115,India
+70074,Chandigarh,IND,115,India
+70075,Chhattisgarh,IND,115,India
+70076,Dadra and Nagar Haveli,IND,115,India
+70077,Daman and Diu,IND,115,India
+70078,Jharkhand,IND,115,India
+70079,Madhya Pradesh,IND,115,India
+70080,Puducherry,IND,115,India
+70081,Uttar Pradesh,IND,115,India
+70082,Uttarakhand,IND,115,India
+1539,Kermanshah,IRN,117,Islamic Republic of Iran
+1540,Bushehr,IRN,117,Islamic Republic of Iran
+1541,Chaharmahal-o bakhtiyar,IRN,117,Islamic Republic of Iran
+1542,East Azarbayejan,IRN,117,Islamic Republic of Iran
+1543,Esfahan,IRN,117,Islamic Republic of Iran
+1544,Fars,IRN,117,Islamic Republic of Iran
+1545,Gilan,IRN,117,Islamic Republic of Iran
+1546,Hamedan,IRN,117,Islamic Republic of Iran
+1547,Khorasan,IRN,117,Islamic Republic of Iran
+1548,Hormozgan,IRN,117,Islamic Republic of Iran
+1549,Ilam,IRN,117,Islamic Republic of Iran
+1550,Kerman,IRN,117,Islamic Republic of Iran
+1551,Khuzestan,IRN,117,Islamic Republic of Iran
+1552,Kohgiluyeh va boyerahma,IRN,117,Islamic Republic of Iran
+1553,Kordestan,IRN,117,Islamic Republic of Iran
+1554,Administrative unit not available,IRN,117,Islamic Republic of Iran
+1555,Lorestan,IRN,117,Islamic Republic of Iran
+1556,Markazi,IRN,117,Islamic Republic of Iran
+1557,Mazandaran,IRN,117,Islamic Republic of Iran
+1558,Semnan,IRN,117,Islamic Republic of Iran
+1559,Sistan-o baluchestan,IRN,117,Islamic Republic of Iran
+1560,Tehran,IRN,117,Islamic Republic of Iran
+1561,West Azarbayejan,IRN,117,Islamic Republic of Iran
+1562,Yazd,IRN,117,Islamic Republic of Iran
+1563,Zanjan,IRN,117,Islamic Republic of Iran
+33110,Ardebil,IRN,117,Islamic Republic of Iran
+33111,Golestan,IRN,117,Islamic Republic of Iran
+33112,Ghazvin,IRN,117,Islamic Republic of Iran
+33113,Ghom,IRN,117,Islamic Republic of Iran
+40408,Administrative unit not available,PAK,188,Pakistan
+40409,Administrative unit not available,PAK,188,Pakistan
+40422,Administrative unit not available,IND,115,India
+40423,Administrative unit not available,IND,115,India
+40424,Administrative unit not available,IND,115,India
+40425,Administrative unit not available,IND,115,India
+40426,Administrative unit not available,IND,115,India
+40427,Administrative unit not available,IND,115,India
+40428,Administrative unit not available,IND,115,India
+40429,Administrative unit not available,IND,115,India
+40430,Administrative unit not available,IND,115,India
+40431,Administrative unit not available,IND,115,India
+2736,Central,LKA,231,Sri Lanka
+2737,Eastern,LKA,231,Sri Lanka
+2738,North Central,LKA,231,Sri Lanka
+2739,North Western,LKA,231,Sri Lanka
+2740,Northern,LKA,231,Sri Lanka
+2741,Sabaragamuwa,LKA,231,Sri Lanka
+2742,Southern,LKA,231,Sri Lanka
+2743,Uva,LKA,231,Sri Lanka
+2744,Western,LKA,231,Sri Lanka
+622,Bumthang,BTN,31,Bhutan
+623,Chhukha,BTN,31,Bhutan
+41308,Dagana,BTN,31,Bhutan
+625,Gasa,BTN,31,Bhutan
+41309,Haa,BTN,31,Bhutan
+627,Lhuentse,BTN,31,Bhutan
+628,Monggar,BTN,31,Bhutan
+629,Paro,BTN,31,Bhutan
+41310,Pemagatshel,BTN,31,Bhutan
+631,Punakha,BTN,31,Bhutan
+41311,Samdrupjongkhar,BTN,31,Bhutan
+41312,Samtse,BTN,31,Bhutan
+41313,Sarpang,BTN,31,Bhutan
+635,Thimphu,BTN,31,Bhutan
+637,Trashigang,BTN,31,Bhutan
+636,Trashiyangtse,BTN,31,Bhutan
+638,Trongsa,BTN,31,Bhutan
+639,Tsirang,BTN,31,Bhutan
+640,Wangduephodrang,BTN,31,Bhutan
+41314,Zhemgang,BTN,31,Bhutan
+575,Barisal,BGD,23,Bangladesh
+576,Chittagong,BGD,23,Bangladesh
+577,Dhaka,BGD,23,Bangladesh
+578,Khulna,BGD,23,Bangladesh
+580,Sylhet,BGD,23,Bangladesh
+61362,Rajshahi,BGD,23,Bangladesh
+61363,Rangpur,BGD,23,Bangladesh
+272,Badakhshan,AFG,1,Afghanistan
+273,Badghis,AFG,1,Afghanistan
+274,Baghlan,AFG,1,Afghanistan
+275,Balkh,AFG,1,Afghanistan
+276,Bamyan,AFG,1,Afghanistan
+277,Farah,AFG,1,Afghanistan
+278,Faryab,AFG,1,Afghanistan
+279,Ghazni,AFG,1,Afghanistan
+280,Ghor,AFG,1,Afghanistan
+281,Hilmand,AFG,1,Afghanistan
+282,Hirat,AFG,1,Afghanistan
+283,Jawzjan,AFG,1,Afghanistan
+284,Kabul,AFG,1,Afghanistan
+285,Kandahar,AFG,1,Afghanistan
+286,Kapisa,AFG,1,Afghanistan
+287,Khost,AFG,1,Afghanistan
+288,Kunar,AFG,1,Afghanistan
+289,Kunduz,AFG,1,Afghanistan
+290,Laghman,AFG,1,Afghanistan
+291,Logar,AFG,1,Afghanistan
+292,Nangarhar,AFG,1,Afghanistan
+293,Nimroz,AFG,1,Afghanistan
+294,Nuristan,AFG,1,Afghanistan
+295,Paktika,AFG,1,Afghanistan
+296,Paktya,AFG,1,Afghanistan
+298,Samangan,AFG,1,Afghanistan
+299,Sar-e-Pul,AFG,1,Afghanistan
+300,Takhar,AFG,1,Afghanistan
+302,Wardak,AFG,1,Afghanistan
+303,Zabul,AFG,1,Afghanistan
+99878,Daykundi,AFG,1,Afghanistan
+99879,Panjsher,AFG,1,Afghanistan
+99880,Parwan,AFG,1,Afghanistan
+99881,Uruzgan,AFG,1,Afghanistan
+2263,A Dakhliya,OMN,187,Oman
+2264,A Sharqiya,OMN,187,Oman
+2265,Al Batnah,OMN,187,Oman
+2266,Al Dhahira,OMN,187,Oman
+2267,Al Wusta,OMN,187,Oman
+2268,Dhofar,OMN,187,Oman
+2269,Musandam,OMN,187,Oman
+2270,Muscat,OMN,187,Oman
+2271,Name Unknown,OMN,187,Oman
+1741,Al Farwaniyah,KWT,137,Kuwait
+1742,Al Ahmadi,KWT,137,Kuwait
+1743,Al Jahrah,KWT,137,Kuwait
+1744,Al Kuwayt,KWT,137,Kuwait
+1745,Hawalli,KWT,137,Kuwait
+3394,Al Khalil (Hebron),PSE,91,West Bank and Gaza
+3395,Al Quds (Jerusalem),PSE,91,West Bank and Gaza
+3396,Ariha (Jericho),PSE,91,West Bank and Gaza
+3397,Bethlehem,PSE,91,West Bank and Gaza
+3398,Jenin,PSE,91,West Bank and Gaza
+3399,Nablus,PSE,91,West Bank and Gaza
+3400,Qalqiliya,PSE,91,West Bank and Gaza
+3401,Ramallah,PSE,91,West Bank and Gaza
+3402,Salfit,PSE,91,West Bank and Gaza
+3403,Tubas,PSE,91,West Bank and Gaza
+3404,Tulkarm,PSE,91,West Bank and Gaza
+68766,Administrative unit not available,PSE,91,West Bank and Gaza
+1296,Abkhazia Aut. Rep.,GEO,92,Georgia
+1297,Adjara Aut. Rep.,GEO,92,Georgia
+1298,Guria,GEO,92,Georgia
+1299,Imereti,GEO,92,Georgia
+1300,Kakheti,GEO,92,Georgia
+1301,Kvemo Kartli,GEO,92,Georgia
+1302,Mtskheta-Mtianeti,GEO,92,Georgia
+1303,Racha-Lechkhumi and Kvemo (lower) Svaneti,GEO,92,Georgia
+1304,Samergelo and Zemo (upper) Svaneti,GEO,92,Georgia
+1305,Samtskhe-Javakheti,GEO,92,Georgia
+1306,Shida Kartli,GEO,92,Georgia
+1307,Tbilisi,GEO,92,Georgia
+2422,Ad Dawhah,QAT,201,Qatar
+2423,Al Ghuwayriyah,QAT,201,Qatar
+2424,Al Jumayliyah,QAT,201,Qatar
+2425,Al Khawr,QAT,201,Qatar
+2426,Al-wakrah,QAT,201,Qatar
+2427,Ar Rayyan,QAT,201,Qatar
+2428,Ash Shamal,QAT,201,Qatar
+2430,Umm Salal,QAT,201,Qatar
+2429,Jarayan Al Batnah,QAT,201,Qatar
+144969,Amanat Al Asimah,YEM,269,Republic of Yemen
+144970,Hadramaut,YEM,269,Republic of Yemen
+144971,Raymah,YEM,269,Republic of Yemen
+144972,Sana'a,YEM,269,Republic of Yemen
+144973,Aden,YEM,269,Republic of Yemen
+3407,Abyan,YEM,269,Republic of Yemen
+3410,Al Bayda,YEM,269,Republic of Yemen
+3408,Al Dhale'e,YEM,269,Republic of Yemen
+3411,Al Hudaydah,YEM,269,Republic of Yemen
+3412,Al Jawf,YEM,269,Republic of Yemen
+3413,Al Maharah,YEM,269,Republic of Yemen
+3414,Al Mahwit,YEM,269,Republic of Yemen
+3415,Amran,YEM,269,Republic of Yemen
+3416,Dhamar,YEM,269,Republic of Yemen
+3418,Hajjah,YEM,269,Republic of Yemen
+3419,Ibb,YEM,269,Republic of Yemen
+3420,Lahj,YEM,269,Republic of Yemen
+3421,Marib,YEM,269,Republic of Yemen
+3422,Sa'ada,YEM,269,Republic of Yemen
+3424,Shabwah,YEM,269,Republic of Yemen
+3425,Taizz,YEM,269,Republic of Yemen
+562,Central Region,BHR,21,Bahrain
+563,Hamad Town,BHR,21,Bahrain
+564,Hawar Island,BHR,21,Bahrain
+565,Hidd,BHR,21,Bahrain
+566,Isa Town,BHR,21,Bahrain
+567,Jidhafs,BHR,21,Bahrain
+568,Manama,BHR,21,Bahrain
+569,Muharraq,BHR,21,Bahrain
+570,Northern Region,BHR,21,Bahrain
+571,Riffa,BHR,21,Bahrain
+572,Sitra,BHR,21,Bahrain
+573,Western Region,BHR,21,Bahrain
+75403,Famagusta,CYP,64,Cyprus
+75401,Girne (Kyrenia),CYP,64,Cyprus
+75404,Larnaca,CYP,64,Cyprus
+75406,Nicosia,CYP,64,Cyprus
+75407,Paphos,CYP,64,Cyprus
+1291,Deir al Balah,PSE,91,West Bank and Gaza
+1292,Gaza,PSE,91,West Bank and Gaza
+1293,Jabalya,PSE,91,West Bank and Gaza
+1294,Khan Yunis,PSE,91,West Bank and Gaza
+1295,Rafah,PSE,91,West Bank and Gaza
+1798,Beirut,LBN,141,Lebanon
+1797,Bekaa,LBN,141,Lebanon
+1801,Mount Lebanon,LBN,141,Lebanon
+1802,Nabatiye,LBN,141,Lebanon
+1799,North,LBN,141,Lebanon
+1800,South,LBN,141,Lebanon
+2622,Asir,SAU,215,Saudi Arabia
+2623,Baha,SAU,215,Saudi Arabia
+2624,Eastern Province,SAU,215,Saudi Arabia
+2625,Hail,SAU,215,Saudi Arabia
+2626,Jawf,SAU,215,Saudi Arabia
+2627,Jizan,SAU,215,Saudi Arabia
+2628,Madinah,SAU,215,Saudi Arabia
+2629,Makkah,SAU,215,Saudi Arabia
+2630,Najran,SAU,215,Saudi Arabia
+2631,Northern Frontier,SAU,215,Saudi Arabia
+2632,Quassim,SAU,215,Saudi Arabia
+2633,Riyad,SAU,215,Saudi Arabia
+2634,Tabuk,SAU,215,Saudi Arabia
+3017,Adana,TUR,249,Turkey
+3018,Adiyaman,TUR,249,Turkey
+3019,Afyon,TUR,249,Turkey
+3020,Agri,TUR,249,Turkey
+3021,Aksaray,TUR,249,Turkey
+3022,Amasya,TUR,249,Turkey
+3023,Ankara,TUR,249,Turkey
+3024,Antalya,TUR,249,Turkey
+3025,Ardahan,TUR,249,Turkey
+3026,Artvin,TUR,249,Turkey
+3027,Aydin,TUR,249,Turkey
+3028,Balikesir,TUR,249,Turkey
+3029,Bartin,TUR,249,Turkey
+3030,Batman,TUR,249,Turkey
+3031,Bayburt,TUR,249,Turkey
+3032,Bilecik,TUR,249,Turkey
+3033,Bingol,TUR,249,Turkey
+3034,Bitlis,TUR,249,Turkey
+3035,Bolu,TUR,249,Turkey
+3036,Burdur,TUR,249,Turkey
+3037,Bursa,TUR,249,Turkey
+3038,Canakkale,TUR,249,Turkey
+3039,Cankiri,TUR,249,Turkey
+3040,Corum,TUR,249,Turkey
+3041,Denizli,TUR,249,Turkey
+3042,Diyarbakir,TUR,249,Turkey
+3043,Edirne,TUR,249,Turkey
+3044,Elazig,TUR,249,Turkey
+3045,Erzincan,TUR,249,Turkey
+3046,Erzurum,TUR,249,Turkey
+3047,Eskisehir,TUR,249,Turkey
+3048,Gaziantep,TUR,249,Turkey
+3049,Giresun,TUR,249,Turkey
+3050,Gumushane,TUR,249,Turkey
+3051,Hakkari,TUR,249,Turkey
+3052,Hatay,TUR,249,Turkey
+3053,Icel,TUR,249,Turkey
+3054,Igdir,TUR,249,Turkey
+3055,Isparta,TUR,249,Turkey
+3056,Istanbul,TUR,249,Turkey
+3057,Izmir,TUR,249,Turkey
+3058,K.maras,TUR,249,Turkey
+3059,Karabuk,TUR,249,Turkey
+3060,Karaman,TUR,249,Turkey
+3061,Kars,TUR,249,Turkey
+3062,Kastamonu,TUR,249,Turkey
+3063,Kayseri,TUR,249,Turkey
+3064,Kilis,TUR,249,Turkey
+3065,Kirikkale,TUR,249,Turkey
+3066,Kirklareli,TUR,249,Turkey
+3067,Kirsehir,TUR,249,Turkey
+3068,Kocaeli,TUR,249,Turkey
+3069,Konya,TUR,249,Turkey
+3070,Kutahya,TUR,249,Turkey
+3071,Malatya,TUR,249,Turkey
+3072,Manisa,TUR,249,Turkey
+3073,Mardin,TUR,249,Turkey
+3074,Mugla,TUR,249,Turkey
+3075,Mus,TUR,249,Turkey
+3076,Nevsehir,TUR,249,Turkey
+3077,Nigde,TUR,249,Turkey
+3078,Ordu,TUR,249,Turkey
+3079,Osmaniye,TUR,249,Turkey
+3080,Rize,TUR,249,Turkey
+3081,Sakarya,TUR,249,Turkey
+3082,Samsun,TUR,249,Turkey
+3083,Sanliurfa,TUR,249,Turkey
+3084,Siirt,TUR,249,Turkey
+3085,Sinop,TUR,249,Turkey
+3086,Sirnak,TUR,249,Turkey
+3087,Sivas,TUR,249,Turkey
+3088,Tekirdag,TUR,249,Turkey
+3089,Tokat,TUR,249,Turkey
+3090,Trabzon,TUR,249,Turkey
+3091,Tunceli,TUR,249,Turkey
+3092,Usak,TUR,249,Turkey
+3093,Van,TUR,249,Turkey
+3094,Yalova,TUR,249,Turkey
+3095,Yozgat,TUR,249,Turkey
+3096,Zonguldak,TUR,249,Turkey
+1564,Anbar,IRQ,118,Iraq
+1565,Basrah,IRQ,118,Iraq
+1566,Muthanna,IRQ,118,Iraq
+1567,Qadissiya,IRQ,118,Iraq
+1568,Najaf,IRQ,118,Iraq
+1569,Erbil,IRQ,118,Iraq
+1570,Kirkuk,IRQ,118,Iraq
+1571,Babil,IRQ,118,Iraq
+1572,Baghdad,IRQ,118,Iraq
+1573,Thi-Qar,IRQ,118,Iraq
+1574,Dahuk,IRQ,118,Iraq
+1575,Diyala,IRQ,118,Iraq
+1576,Kerbala,IRQ,118,Iraq
+1577,Missan,IRQ,118,Iraq
+1578,Ninewa,IRQ,118,Iraq
+1579,Salah al-Din,IRQ,118,Iraq
+1580,Sulaymaniyah,IRQ,118,Iraq
+1581,Wassit,IRQ,118,Iraq
+1712,Zarqa,JOR,130,Jordan
+1701,Ajloon,JOR,130,Jordan
+1705,Amman,JOR,130,Jordan
+1703,Aqaba,JOR,130,Jordan
+1707,Irbid,JOR,130,Jordan
+1708,Jarash,JOR,130,Jordan
+1704,Karak,JOR,130,Jordan
+1709,Ma'an,JOR,130,Jordan
+1710,Madaba,JOR,130,Jordan
+1711,Mafraq,JOR,130,Jordan
+1706,Tafiela,JOR,130,Jordan
+1702,Balqa,JOR,130,Jordan
+2833,Al_Qunaytirah,SYR,238,Syrian Arab Republic
+2834,Aleppo,SYR,238,Syrian Arab Republic
+2835,As_Suweida,SYR,238,Syrian Arab Republic
+2836,City_Damascus,SYR,238,Syrian Arab Republic
+2837,Damascus,SYR,238,Syrian Arab Republic
+2838,Dara,SYR,238,Syrian Arab Republic
+2839,Dayr_Az_Zor,SYR,238,Syrian Arab Republic
+2840,Hama,SYR,238,Syrian Arab Republic
+2841,Hassakeh,SYR,238,Syrian Arab Republic
+2842,Homs,SYR,238,Syrian Arab Republic
+2843,Idleb,SYR,238,Syrian Arab Republic
+2844,Lattakia,SYR,238,Syrian Arab Republic
+2845,Raqqa,SYR,238,Syrian Arab Republic
+2846,Tartous,SYR,238,Syrian Arab Republic
+1610,Central District,ISR,121,Israel
+1611,Haifa,ISR,121,Israel
+1612,Jerusalem,ISR,121,Israel
+1613,Northern,ISR,121,Israel
+1614,Southern District,ISR,121,Israel
+1615,Tel Aviv,ISR,121,Israel
+147297,Absheron,AZE,19,Azerbaijan
+147298,Aran,AZE,19,Azerbaijan
+147299,Daghlig Shirvan,AZE,19,Azerbaijan
+147300,Ganja-Gazakh,AZE,19,Azerbaijan
+147301,Guba-Khachmaz,AZE,19,Azerbaijan
+147302,Kalbajar-Lachin,AZE,19,Azerbaijan
+147303,Lankaran,AZE,19,Azerbaijan
+147304,Nakhchivan,AZE,19,Azerbaijan
+147305,Shaki-Zaqatala,AZE,19,Azerbaijan
+147306,Yukhari Garabakh,AZE,19,Azerbaijan
+147307,Administrative unit not available,AZE,19,Azerbaijan
+453,Aragatsotn,ARM,13,Armenia
+454,Ararat,ARM,13,Armenia
+455,Armavir,ARM,13,Armenia
+456,Gergharkunik,ARM,13,Armenia
+457,Kotayk,ARM,13,Armenia
+458,Lori,ARM,13,Armenia
+460,Shirak,ARM,13,Armenia
+461,Syunik,ARM,13,Armenia
+462,Tavush,ARM,13,Armenia
+463,Vayots Dzor,ARM,13,Armenia
+464,Yerevan,ARM,13,Armenia
+3173,Abu Dhabi,ARE,255,United Arab Emirates
+3177,Dubai,ARE,255,United Arab Emirates
+3179,Ras Al Khaimah,ARE,255,United Arab Emirates
+3180,Sharjah,ARE,255,United Arab Emirates
+3181,Umm AL Quwain,ARE,255,United Arab Emirates
+149626,Ajman,ARE,255,United Arab Emirates
+149627,Fujairah,ARE,255,United Arab Emirates
+2062,Balti,MDA,165,Moldova
+2063,Cahul,MDA,165,Moldova
+2064,Chisinau,MDA,165,Moldova
+2066,Dubasari,MDA,165,Moldova
+2067,Edinet,MDA,165,Moldova
+2068,Gagauzia,MDA,165,Moldova
+2069,Lapusna,MDA,165,Moldova
+2070,Orhei,MDA,165,Moldova
+2071,Soroca,MDA,165,Moldova
+2072,Tighina,MDA,165,Moldova
+2073,Ungheni,MDA,165,Moldova
+1440,Bacs-kiskun,HUN,113,Hungary
+1441,Baranya,HUN,113,Hungary
+1442,Bekes,HUN,113,Hungary
+1443,Borsod-abauj-zemplen,HUN,113,Hungary
+1444,Budapest,HUN,113,Hungary
+1445,Csongrad,HUN,113,Hungary
+1446,Fejer,HUN,113,Hungary
+1447,Gyor-moson-sopron,HUN,113,Hungary
+1448,Hajdu-bihar,HUN,113,Hungary
+1449,Heves,HUN,113,Hungary
+1450,Jasz-nagykun-szolnok,HUN,113,Hungary
+1451,Komarom-esztergom,HUN,113,Hungary
+1452,Nograd,HUN,113,Hungary
+1453,Pest,HUN,113,Hungary
+1454,Somogy,HUN,113,Hungary
+1455,Szabolcs-szatmar-bereg,HUN,113,Hungary
+1456,Tolna,HUN,113,Hungary
+1457,Vas,HUN,113,Hungary
+1458,Veszprem,HUN,113,Hungary
+1459,Zala,HUN,113,Hungary
+2446,Alba,ROU,203,Romania
+2447,Arad,ROU,203,Romania
+2448,Arges,ROU,203,Romania
+2449,Bacau,ROU,203,Romania
+2450,Bihor,ROU,203,Romania
+2451,Bistrita-nasaud,ROU,203,Romania
+2452,Botosani,ROU,203,Romania
+2453,Braila,ROU,203,Romania
+2454,Brasov,ROU,203,Romania
+2455,Bucuresti,ROU,203,Romania
+2456,Buzau,ROU,203,Romania
+2457,Calarasi,ROU,203,Romania
+2458,Caras-severin,ROU,203,Romania
+2459,Cluj,ROU,203,Romania
+2460,Constanta,ROU,203,Romania
+2461,Covasna,ROU,203,Romania
+2462,Dimbovita,ROU,203,Romania
+2463,Dolj,ROU,203,Romania
+2464,Galati,ROU,203,Romania
+2465,Giurgiu,ROU,203,Romania
+2466,Gorj,ROU,203,Romania
+2467,Harghita,ROU,203,Romania
+2468,Hunedoara,ROU,203,Romania
+2469,Ialomita,ROU,203,Romania
+2470,Iasi,ROU,203,Romania
+2471,Maramures,ROU,203,Romania
+2472,Mehedinti,ROU,203,Romania
+2473,Mures,ROU,203,Romania
+2474,Neamt,ROU,203,Romania
+2475,Olt,ROU,203,Romania
+2476,Prahova,ROU,203,Romania
+2477,Salaj,ROU,203,Romania
+2478,Satu Mare,ROU,203,Romania
+2479,Sibiu,ROU,203,Romania
+2480,Suceava,ROU,203,Romania
+2481,Teleorman,ROU,203,Romania
+2482,Timis,ROU,203,Romania
+2483,Tulcea,ROU,203,Romania
+2484,Vaslui,ROU,203,Romania
+2485,Vilcea,ROU,203,Romania
+2486,Vrancea,ROU,203,Romania
+2370,Dolnoslaskie,POL,198,Poland
+2371,Kujawsko-Pomorskie,POL,198,Poland
+2372,Lodzkie,POL,198,Poland
+2373,Lubeiskie,POL,198,Poland
+2374,Lubuskie,POL,198,Poland
+2375,Malopolske,POL,198,Poland
+2376,Mazowieckie,POL,198,Poland
+2377,Opolskie,POL,198,Poland
+2378,Podkarpackie,POL,198,Poland
+2379,Podlaskie,POL,198,Poland
+2380,Pomorskie,POL,198,Poland
+2381,Slaskie,POL,198,Poland
+2382,Swietokrzyskie,POL,198,Poland
+2383,Warminsko-Mazurskie,POL,198,Poland
+2384,Wielkopolskie,POL,198,Poland
+2385,Zachodnio-Pomorskie,POL,198,Poland
+3148,Cherkas'ka,UKR,254,Ukraine
+3149,Chernihivs'ka,UKR,254,Ukraine
+3150,Chernivets'ka,UKR,254,Ukraine
+3151,Dnipropetrovs'ka,UKR,254,Ukraine
+3152,Donets'ka,UKR,254,Ukraine
+3153,Ivano-frankivs'ka,UKR,254,Ukraine
+3154,Kharkivs'ka,UKR,254,Ukraine
+3155,Khersons'ka,UKR,254,Ukraine
+3156,Khmel'nyts'ka,UKR,254,Ukraine
+3157,Kirovohrads'ka,UKR,254,Ukraine
+3158,Krym,UKR,254,Ukraine
+3159,Kyyivs'ka,UKR,254,Ukraine
+3160,L'vivs'ka,UKR,254,Ukraine
+3161,Luhans'ka,UKR,254,Ukraine
+3162,Mykolayivs'ka,UKR,254,Ukraine
+3163,Odes'ka,UKR,254,Ukraine
+3164,Poltavs'ka,UKR,254,Ukraine
+3165,Rivnens'ka,UKR,254,Ukraine
+3166,Sums'ka,UKR,254,Ukraine
+3167,Ternopil's'ka,UKR,254,Ukraine
+3168,Vinnyts'ka,UKR,254,Ukraine
+3169,Volyns'ka,UKR,254,Ukraine
+3170,Zakarpats'ka,UKR,254,Ukraine
+3171,Zaporiz'ka,UKR,254,Ukraine
+3172,Zhytomyrs'ka,UKR,254,Ukraine
+1030,Jihocesky,CZE,65,Czech Republic
+1031,Jihomoravsky,CZE,65,Czech Republic
+1032,Praha,CZE,65,Czech Republic
+1033,Severocesky,CZE,65,Czech Republic
+1034,Severomoravsky,CZE,65,Czech Republic
+1035,Stredocesky,CZE,65,Czech Republic
+1036,Vychodocesky,CZE,65,Czech Republic
+1037,Zapadocesky,CZE,65,Czech Republic
+2487,Adygeya Rep.,RUS,204,Russian Federation
+2488,Aginskiy Buryatskiy A. Okrug,RUS,204,Russian Federation
+2489,Altay Rep.,RUS,204,Russian Federation
+2490,Altayskiy Kray,RUS,204,Russian Federation
+2491,Amurskaya Oblast,RUS,204,Russian Federation
+2492,Arkhangelskaya Oblast,RUS,204,Russian Federation
+2493,Astrakhanskaya Oblast,RUS,204,Russian Federation
+2494,Bashkortostan Rep.,RUS,204,Russian Federation
+2495,Belgorodskaya Oblast,RUS,204,Russian Federation
+2496,Bryanskaya Oblast,RUS,204,Russian Federation
+2497,Buryatiya Rep.,RUS,204,Russian Federation
+2498,Chechnya Rep.,RUS,204,Russian Federation
+2499,Chelyabinskaya Oblast,RUS,204,Russian Federation
+2500,Chitinskaya Oblast,RUS,204,Russian Federation
+2501,Chukotskiy Okrug,RUS,204,Russian Federation
+2502,Chuvashiya Rep.,RUS,204,Russian Federation
+2503,Dagestan Rep.,RUS,204,Russian Federation
+2504,Evenkiyskiy Okrug,RUS,204,Russian Federation
+2505,Ingushetiya Rep.,RUS,204,Russian Federation
+2506,Irkutskaya Oblast,RUS,204,Russian Federation
+2507,Ivanovskaya Oblast,RUS,204,Russian Federation
+2508,Kabardino-balkariya Rep.,RUS,204,Russian Federation
+2509,Kaliningradskaya Oblast,RUS,204,Russian Federation
+2510,Kalmykiya Rep.,RUS,204,Russian Federation
+2511,Kaluzhskaya Oblast,RUS,204,Russian Federation
+2512,Kamchatskaya Oblast,RUS,204,Russian Federation
+2513,Karatchayevo-cherkesiya Rep.,RUS,204,Russian Federation
+2514,Karelya Rep.,RUS,204,Russian Federation
+2515,Kemerovskaya Oblast,RUS,204,Russian Federation
+2516,Khabarovskiy Kray,RUS,204,Russian Federation
+2517,Khakasiya Rep.,RUS,204,Russian Federation
+2518,Khanty-mansyiskiy Okrug,RUS,204,Russian Federation
+2519,Kirovskaya Oblast,RUS,204,Russian Federation
+2520,Komi Rep.,RUS,204,Russian Federation
+2521,Komi-permyatskiy Okrug,RUS,204,Russian Federation
+2522,Koryakskiy Okrug,RUS,204,Russian Federation
+2523,Kostromskaya Oblast,RUS,204,Russian Federation
+2524,Krasnodarskiy Kray,RUS,204,Russian Federation
+2525,Krasnoyarskiy Kray,RUS,204,Russian Federation
+2526,Kurganskaya Oblast,RUS,204,Russian Federation
+2527,Kurskaya Oblast,RUS,204,Russian Federation
+2528,Administrative unit not available,RUS,204,Russian Federation
+2529,Leningradskaya Oblast,RUS,204,Russian Federation
+2530,Lipetskaya Oblast,RUS,204,Russian Federation
+2531,Magadanskaya Oblast,RUS,204,Russian Federation
+2532,Mariy-el Rep.,RUS,204,Russian Federation
+2533,Mordoviya Rep.,RUS,204,Russian Federation
+2534,Moskovskaya Oblast,RUS,204,Russian Federation
+2535,Moskva,RUS,204,Russian Federation
+2536,Murmanskaya Oblast,RUS,204,Russian Federation
+2537,Name Unknown,RUS,204,Russian Federation
+2538,Nenetskiy Okrug,RUS,204,Russian Federation
+2539,Nizhegorodskaya Oblast,RUS,204,Russian Federation
+2540,Novgorodskaya Oblast,RUS,204,Russian Federation
+2541,Novosibirskaya Oblast,RUS,204,Russian Federation
+2542,Omskaya Oblast,RUS,204,Russian Federation
+2543,Orenburgskaya Oblast,RUS,204,Russian Federation
+2544,Orlovskaya Oblast,RUS,204,Russian Federation
+2545,Penzenskaya Oblast,RUS,204,Russian Federation
+2546,Permskaya Oblast,RUS,204,Russian Federation
+2547,Primorskiy Kray,RUS,204,Russian Federation
+2548,Pskovskaya Oblast,RUS,204,Russian Federation
+2549,Rostovskaya Oblast,RUS,204,Russian Federation
+2550,Ryazanskaya Oblast,RUS,204,Russian Federation
+2551,Sakha Rep.,RUS,204,Russian Federation
+2552,Sakhalinskaya Oblast,RUS,204,Russian Federation
+2553,Samarskaya Oblast,RUS,204,Russian Federation
+2554,Sankt-peterburg,RUS,204,Russian Federation
+2555,Saratovskaya Oblast,RUS,204,Russian Federation
+2556,Severnaya Osetiya-alaniya Rep.,RUS,204,Russian Federation
+2557,Smolenskaya Oblast,RUS,204,Russian Federation
+2558,Stavropolskiy Kray,RUS,204,Russian Federation
+2559,Sverdlovskaya Oblast,RUS,204,Russian Federation
+2560,Tambovskaya Oblast,RUS,204,Russian Federation
+2561,Tatarstan Rep.,RUS,204,Russian Federation
+2562,Taymyrskiy Okrug,RUS,204,Russian Federation
+2563,Tomskaya Oblast,RUS,204,Russian Federation
+2564,Tulskaya Oblast,RUS,204,Russian Federation
+2565,Tverskaya Oblast,RUS,204,Russian Federation
+2566,Tyumenskaya Oblast,RUS,204,Russian Federation
+2567,Tyva Rep.,RUS,204,Russian Federation
+2568,Udmurtiya Rep.,RUS,204,Russian Federation
+2569,Ulyanovskaya Oblast,RUS,204,Russian Federation
+2570,Ustordynskiy Buryatskiy Okrug,RUS,204,Russian Federation
+2571,Vladimirskaya Oblast,RUS,204,Russian Federation
+2572,Volgogradskaya Oblast,RUS,204,Russian Federation
+2573,Vologodskaya Oblast,RUS,204,Russian Federation
+2574,Voronezhskaya Oblast,RUS,204,Russian Federation
+2575,Yamalo-nenetskiy Okrug,RUS,204,Russian Federation
+2576,Yaroslavskaya Oblast,RUS,204,Russian Federation
+2577,Yevreyskaya A. Oblast,RUS,204,Russian Federation
+2667,Banska Bystrica,SVK,223,Slovak Republic
+2668,Bratislava,SVK,223,Slovak Republic
+2669,Kosice,SVK,223,Slovak Republic
+2670,Nitra,SVK,223,Slovak Republic
+2671,Presov,SVK,223,Slovak Republic
+2672,Trencin,SVK,223,Slovak Republic
+2673,Trnava,SVK,223,Slovak Republic
+2674,Zilna,SVK,223,Slovak Republic
+593,Brest,BLR,26,Belarus
+594,Gomel,BLR,26,Belarus
+595,Grodno,BLR,26,Belarus
+596,Minsk,BLR,26,Belarus
+597,Minsk City,BLR,26,Belarus
+598,Mogilev,BLR,26,Belarus
+599,Vitebsk,BLR,26,Belarus
+702,Blagoevgrad,BGR,41,Bulgaria
+703,Burgas,BGR,41,Bulgaria
+704,Dobrich,BGR,41,Bulgaria
+705,Gabrovo,BGR,41,Bulgaria
+706,Haskovo,BGR,41,Bulgaria
+707,Jambol,BGR,41,Bulgaria
+708,Kardzhali,BGR,41,Bulgaria
+709,Kustendil,BGR,41,Bulgaria
+710,Lovech,BGR,41,Bulgaria
+711,Montana,BGR,41,Bulgaria
+712,Pazardzhik,BGR,41,Bulgaria
+713,Pernik,BGR,41,Bulgaria
+714,Pleven,BGR,41,Bulgaria
+715,Plovdiv,BGR,41,Bulgaria
+716,Razgrad,BGR,41,Bulgaria
+717,Ruse,BGR,41,Bulgaria
+718,Shumen,BGR,41,Bulgaria
+719,Silistra,BGR,41,Bulgaria
+720,Sliven,BGR,41,Bulgaria
+721,Smoljan,BGR,41,Bulgaria
+722,Sofia,BGR,41,Bulgaria
+723,Sofia-city,BGR,41,Bulgaria
+724,Stara Zagora,BGR,41,Bulgaria
+725,Targovishte,BGR,41,Bulgaria
+726,Varna,BGR,41,Bulgaria
+727,Veliko Tarnovo,BGR,41,Bulgaria
+728,Vidin,BGR,41,Bulgaria
+729,Vratca,BGR,41,Bulgaria
+2244,Akershus,NOR,186,Norway
+2245,Aust-agder,NOR,186,Norway
+2246,Buskerud,NOR,186,Norway
+2247,Finnmark,NOR,186,Norway
+2248,Hedmark,NOR,186,Norway
+2249,Hordaland,NOR,186,Norway
+2250,Moere Og Romsdal,NOR,186,Norway
+2251,Nord-troendelag,NOR,186,Norway
+2252,Nordland,NOR,186,Norway
+2253,Oestfold,NOR,186,Norway
+2254,Oppland,NOR,186,Norway
+2255,Oslo,NOR,186,Norway
+2256,Rogaland,NOR,186,Norway
+2257,Soer-Troendelag,NOR,186,Norway
+2258,Sogn og Fjordane,NOR,186,Norway
+2259,Telemark,NOR,186,Norway
+2260,Troms,NOR,186,Norway
+2261,Vest-Agder,NOR,186,Norway
+2262,Vestfold,NOR,186,Norway
+1866,Alytaus,LTU,147,Lithuania
+1867,Kauno,LTU,147,Lithuania
+1868,Klaipedos,LTU,147,Lithuania
+1869,Marijampoles,LTU,147,Lithuania
+1870,Panevezio,LTU,147,Lithuania
+1871,Siauliu,LTU,147,Lithuania
+1872,Taurages,LTU,147,Lithuania
+1873,Telsiu,LTU,147,Lithuania
+1874,Utenos,LTU,147,Lithuania
+1875,Vilniaus,LTU,147,Lithuania
+1771,Aizkraukles,LVA,140,Latvia
+1772,Aluksnes,LVA,140,Latvia
+1773,Balvu,LVA,140,Latvia
+1774,Bauskas,LVA,140,Latvia
+1775,Cesu,LVA,140,Latvia
+1776,Daugavpils,LVA,140,Latvia
+1777,Dobeles,LVA,140,Latvia
+1778,Gulbenes,LVA,140,Latvia
+1779,Jekabpils,LVA,140,Latvia
+1780,Jelgavas,LVA,140,Latvia
+1781,Kraslavas,LVA,140,Latvia
+1782,Kuldigas,LVA,140,Latvia
+1783,Liepajas,LVA,140,Latvia
+1784,Limbazu,LVA,140,Latvia
+1785,Ludzas,LVA,140,Latvia
+1786,Madonas,LVA,140,Latvia
+1787,Ogres,LVA,140,Latvia
+1788,Preilu,LVA,140,Latvia
+1789,Rezeknes,LVA,140,Latvia
+1790,Rigas,LVA,140,Latvia
+1791,Saldus,LVA,140,Latvia
+1792,Talsu,LVA,140,Latvia
+1793,Tukuma,LVA,140,Latvia
+1794,Valkas,LVA,140,Latvia
+1795,Valmieras,LVA,140,Latvia
+1796,Ventspils,LVA,140,Latvia
+2781,Administrative unit not available,SJM,234,Svalbard and Jan Mayen (Nor.)
+2786,Blekinge Laen,SWE,236,Sweden
+2787,Dalarnas Laen,SWE,236,Sweden
+2788,Gaevleborgs Laen,SWE,236,Sweden
+2789,Gotlands Laen,SWE,236,Sweden
+2790,Hallands Laen,SWE,236,Sweden
+2791,Jaemtlands Laen,SWE,236,Sweden
+2792,Joenkoepings Laen,SWE,236,Sweden
+2793,Kalmar Laen,SWE,236,Sweden
+2794,Kronobergs Laen,SWE,236,Sweden
+2795,Norrbottens Laen,SWE,236,Sweden
+2796,Oerebro Laen,SWE,236,Sweden
+2797,Oestergoetlands Laen,SWE,236,Sweden
+2798,Skaane Laen,SWE,236,Sweden
+2799,Soedermanlands Laen,SWE,236,Sweden
+2800,Stockholms Laen,SWE,236,Sweden
+2801,Uppsala Laen,SWE,236,Sweden
+2802,Vaermlands Laen,SWE,236,Sweden
+2803,Vaesterbottens Laen,SWE,236,Sweden
+2804,Vaesternorrlands Laen,SWE,236,Sweden
+2805,Vaestmanlands Laen,SWE,236,Sweden
+2806,Vaestra Goetalands Laen,SWE,236,Sweden
+1460,Arnes,ISL,114,Iceland
+1461,Austur-baroastrandar,ISL,114,Iceland
+1462,Austur-hunavatns,ISL,114,Iceland
+1463,Austur-skaftafells,ISL,114,Iceland
+1464,Borgarfjaroar,ISL,114,Iceland
+1465,Dala,ISL,114,Iceland
+1466,Eyjafjaroar,ISL,114,Iceland
+1467,Gullbringu,ISL,114,Iceland
+1468,Kjosar,ISL,114,Iceland
+1469,Myra,ISL,114,Iceland
+1470,Nordhurland Eystra,ISL,114,Iceland
+1471,Norour-isafjaroar,ISL,114,Iceland
+1472,Norour-mùla,ISL,114,Iceland
+1473,Norour-pingeyjar,ISL,114,Iceland
+1474,Rangárvalla,ISL,114,Iceland
+1475,Skagafjaroar,ISL,114,Iceland
+1476,Snaefellsnes- Og Hna,ISL,114,Iceland
+1477,Stranda,ISL,114,Iceland
+1478,Suour-mùla,ISL,114,Iceland
+1479,Suour-pingeyjar,ISL,114,Iceland
+1480,Vestur-baroastrandar,ISL,114,Iceland
+1481,Vestur-hunavatns,ISL,114,Iceland
+1482,Vestur-isafjaroar,ISL,114,Iceland
+1483,Vestur-skaftafells,ISL,114,Iceland
+40235,Brelade,JEY,128,Jersey (U.K.)
+40236,Grouville,JEY,128,Jersey (U.K.)
+40237,Saint Helier,JEY,128,Jersey (U.K.)
+40238,Saint John,JEY,128,Jersey (U.K.)
+40239,Saint Lawrence,JEY,128,Jersey (U.K.)
+40240,Saint Martin,JEY,128,Jersey (U.K.)
+40241,Saint Mary,JEY,128,Jersey (U.K.)
+40242,Saint Ouen,JEY,128,Jersey (U.K.)
+40243,Saint Peter,JEY,128,Jersey (U.K.)
+40244,Saint Saviour,JEY,128,Jersey (U.K.)
+40245,Trinity,JEY,128,Jersey (U.K.)
+40274,Saint Clement,JEY,128,Jersey (U.K.)
+1582,Carlow,IRL,119,Ireland
+1583,Cavan,IRL,119,Ireland
+1584,Clare,IRL,119,Ireland
+1585,Cork,IRL,119,Ireland
+1586,Donegal,IRL,119,Ireland
+1587,Dublin,IRL,119,Ireland
+1588,Galway,IRL,119,Ireland
+1589,Kerry,IRL,119,Ireland
+1590,Kildare,IRL,119,Ireland
+1591,Kilkenny,IRL,119,Ireland
+1592,Laois,IRL,119,Ireland
+1593,Leitrim,IRL,119,Ireland
+1594,Limerick,IRL,119,Ireland
+1595,Longford,IRL,119,Ireland
+1596,Louth,IRL,119,Ireland
+1597,Mayo,IRL,119,Ireland
+1598,Meath,IRL,119,Ireland
+1599,Monaghan,IRL,119,Ireland
+1600,Munster,IRL,119,Ireland
+1601,Offaly,IRL,119,Ireland
+1602,Roscommon,IRL,119,Ireland
+1603,Sligo,IRL,119,Ireland
+1604,Tipperary,IRL,119,Ireland
+1605,Waterford,IRL,119,Ireland
+1606,Westmeath,IRL,119,Ireland
+1607,Wexford,IRL,119,Ireland
+1608,Wicklow,IRL,119,Ireland
+61305,Andreas,IMN,120,Isle of Man (U.K.)
+61306,Arbory,IMN,120,Isle of Man (U.K.)
+61307,Ballaugh,IMN,120,Isle of Man (U.K.)
+61308,Braddan,IMN,120,Isle of Man (U.K.)
+61309,Bride,IMN,120,Isle of Man (U.K.)
+61310,Castletown,IMN,120,Isle of Man (U.K.)
+61311,Douglas,IMN,120,Isle of Man (U.K.)
+61312,German,IMN,120,Isle of Man (U.K.)
+61313,Jurby,IMN,120,Isle of Man (U.K.)
+61314,Laxey,IMN,120,Isle of Man (U.K.)
+61315,Lezayre,IMN,120,Isle of Man (U.K.)
+61316,Lonan,IMN,120,Isle of Man (U.K.)
+61317,Malew,IMN,120,Isle of Man (U.K.)
+61318,Marown,IMN,120,Isle of Man (U.K.)
+61319,Maughold,IMN,120,Isle of Man (U.K.)
+61320,Michael,IMN,120,Isle of Man (U.K.)
+61321,Onchan,IMN,120,Isle of Man (U.K.)
+61322,Patrick,IMN,120,Isle of Man (U.K.)
+61323,Peel,IMN,120,Isle of Man (U.K.)
+61324,Port Erin,IMN,120,Isle of Man (U.K.)
+61325,Port St.Mary,IMN,120,Isle of Man (U.K.)
+61326,Ramsey,IMN,120,Isle of Man (U.K.)
+61327,Rushen,IMN,120,Isle of Man (U.K.)
+61328,Santan,IMN,120,Isle of Man (U.K.)
+40222,Alderney,GGY,104,Guernsey (U.K.)
+40223,Castel,GGY,104,Guernsey (U.K.)
+40224,Forest,GGY,104,Guernsey (U.K.)
+40225,Herm,GGY,104,Guernsey (U.K.)
+40226,Saint Andrew,GGY,104,Guernsey (U.K.)
+40227,Saint Martin,GGY,104,Guernsey (U.K.)
+40228,Saint Peter,GGY,104,Guernsey (U.K.)
+40229,Saint Peter Port,GGY,104,Guernsey (U.K.)
+40230,Saint Sampson,GGY,104,Guernsey (U.K.)
+40231,Saint Saviour,GGY,104,Guernsey (U.K.)
+40232,Sark,GGY,104,Guernsey (U.K.)
+40233,Torteval,GGY,104,Guernsey (U.K.)
+40234,Vale,GGY,104,Guernsey (U.K.)
+3182,England,GBR,256,United Kingdom
+3183,Northern Ireland,GBR,256,United Kingdom
+3184,Scotland,GBR,256,United Kingdom
+3186,Wales,GBR,256,United Kingdom
+1240,Administrative unit not available,FRO,82,Faroe Islands (Den.)
+1242,Aaland,FIN,84,Finland
+1243,Eastern Finland,FIN,84,Finland
+1244,Lapland,FIN,84,Finland
+1245,Oulu,FIN,84,Finland
+1246,Southern Finland,FIN,84,Finland
+1247,Western Finland,FIN,84,Finland
+149727,Administrative unit not available,EST,78,Estonia
+1212,Harju maakond,EST,78,Estonia
+1213,Hiiu maakond,EST,78,Estonia
+1214,Ida-Viru maakond,EST,78,Estonia
+1215,Järva maakond,EST,78,Estonia
+1216,Jõgeva maakond,EST,78,Estonia
+1217,Lääne-Viru maakond,EST,78,Estonia
+1218,Lääne maakond,EST,78,Estonia
+1219,Pärnu maakond,EST,78,Estonia
+1220,Põlva maakond,EST,78,Estonia
+1221,Rapla maakond,EST,78,Estonia
+1222,Saare maakond,EST,78,Estonia
+1223,Tartu maakond,EST,78,Estonia
+1224,Valga maakond,EST,78,Estonia
+1225,Viljandi maakond,EST,78,Estonia
+1226,Võru maakond,EST,78,Estonia
+1077,Aarhus,DNK,69,Denmark
+1078,Bornholm,DNK,69,Denmark
+1079,Frederiksberg,DNK,69,Denmark
+1081,Fyn,DNK,69,Denmark
+1083,Nordjylland,DNK,69,Denmark
+1084,Ribe,DNK,69,Denmark
+1085,Ringkoebing,DNK,69,Denmark
+1087,Soenderjylland,DNK,69,Denmark
+1088,Storstroem,DNK,69,Denmark
+1090,Vejle,DNK,69,Denmark
+1091,Vestsjaelland,DNK,69,Denmark
+1092,Viborg,DNK,69,Denmark
+40856,Frederiksborg,DNK,69,Denmark
+40857,Koebenhavn,DNK,69,Denmark
+40858,Roskilde,DNK,69,Denmark
+1886,Ilha Da Madeira (madeira),Madeira Islands (Por.),151,Madeira Islands (Por.)
+1887,Ilha De Porto Santo (madeira),Madeira Islands (Por.),151,Madeira Islands (Por.)
+2927,Berovo,MKD,241,FYR of Macedonia
+2928,Bitola,MKD,241,FYR of Macedonia
+2929,Brod,MKD,241,FYR of Macedonia
+2930,Debar,MKD,241,FYR of Macedonia
+2931,Delcevo,MKD,241,FYR of Macedonia
+2932,Demir Hisar,MKD,241,FYR of Macedonia
+2933,Gevgelija,MKD,241,FYR of Macedonia
+2934,Gostivar,MKD,241,FYR of Macedonia
+2935,Kavadarci,MKD,241,FYR of Macedonia
+2936,Kicevo,MKD,241,FYR of Macedonia
+2937,Kocani,MKD,241,FYR of Macedonia
+2938,Kratovo,MKD,241,FYR of Macedonia
+2939,Kriva Palanka,MKD,241,FYR of Macedonia
+2940,Krusevo,MKD,241,FYR of Macedonia
+2941,Kumanovo,MKD,241,FYR of Macedonia
+2942,Negotino,MKD,241,FYR of Macedonia
+2943,Ohrid,MKD,241,FYR of Macedonia
+2944,Prilep,MKD,241,FYR of Macedonia
+2945,Probistip,MKD,241,FYR of Macedonia
+2946,Radovic,MKD,241,FYR of Macedonia
+2947,Resen,MKD,241,FYR of Macedonia
+2948,Skopje,MKD,241,FYR of Macedonia
+2949,Stip,MKD,241,FYR of Macedonia
+2950,Struga,MKD,241,FYR of Macedonia
+2951,Strumica,MKD,241,FYR of Macedonia
+2952,Sveti Nikole,MKD,241,FYR of Macedonia
+2953,Tetovo,MKD,241,FYR of Macedonia
+2954,Valandovo,MKD,241,FYR of Macedonia
+2955,Veles,MKD,241,FYR of Macedonia
+2956,Vinica,MKD,241,FYR of Macedonia
+25350,Andrijevica,MNE,2647,Montenegro
+25351,Bar,MNE,2647,Montenegro
+25352,Berane,MNE,2647,Montenegro
+25353,Bijelo Polje,MNE,2647,Montenegro
+25354,Budva,MNE,2647,Montenegro
+25355,Cetinje,MNE,2647,Montenegro
+25356,Danilovgrad,MNE,2647,Montenegro
+25357,Herceg Novi,MNE,2647,Montenegro
+25358,Kolasin,MNE,2647,Montenegro
+25359,Kotor,MNE,2647,Montenegro
+25360,Mojkovac,MNE,2647,Montenegro
+25361,Niksic,MNE,2647,Montenegro
+25362,Plav,MNE,2647,Montenegro
+25363,Pljevlja,MNE,2647,Montenegro
+25364,Pluzine,MNE,2647,Montenegro
+25365,Podgorica,MNE,2647,Montenegro
+25366,Rozaj,MNE,2647,Montenegro
+25367,Savnik,MNE,2647,Montenegro
+25368,Tivat,MNE,2647,Montenegro
+25369,Ulcinj,MNE,2647,Montenegro
+25370,Zabljak,MNE,2647,Montenegro
+2395,Ilha Da Graciosa (acores),Azores Islands (Por.),74578,Azores Islands (Por.)
+2397,Ilha Das Flores (acores),Azores Islands (Por.),74578,Azores Islands (Por.)
+2398,Ilha De Santa Maria (acores),Azores Islands (Por.),74578,Azores Islands (Por.)
+2399,Ilha De Sao Jorge (acores),Azores Islands (Por.),74578,Azores Islands (Por.)
+2400,Ilha De Sao Miguel (acores),Azores Islands (Por.),74578,Azores Islands (Por.)
+2401,Ilha Do Corvo (acores),Azores Islands (Por.),74578,Azores Islands (Por.)
+2402,Ilha Do Faial (acores),Azores Islands (Por.),74578,Azores Islands (Por.)
+2403,Ilha Do Pico (acores),Azores Islands (Por.),74578,Azores Islands (Por.)
+2404,Ilha Terceira (acores),Azores Islands (Por.),74578,Azores Islands (Por.)
+1419,Administrative unit not available,VAT,110,Vatican City
+988,Bjelovar-bilogora,HRV,62,Croatia
+989,Dubrovnik-neretva,HRV,62,Croatia
+990,Grad Zagreb,HRV,62,Croatia
+991,Istra,HRV,62,Croatia
+992,Karlovac,HRV,62,Croatia
+993,Koprivnica-krizevci,HRV,62,Croatia
+994,Krapina-zagorje,HRV,62,Croatia
+995,Lika-senj,HRV,62,Croatia
+996,Medimurje,HRV,62,Croatia
+997,Osijek-baranja,HRV,62,Croatia
+998,Pozega-slavonija,HRV,62,Croatia
+999,Primorje-gorski Kota,HRV,62,Croatia
+1000,Sibenik,HRV,62,Croatia
+1001,Sisak-moslavina,HRV,62,Croatia
+1002,Slavonski Brod-posav,HRV,62,Croatia
+1003,Split-dalmatija,HRV,62,Croatia
+1004,Varazdin,HRV,62,Croatia
+1005,Virovitica-podravina,HRV,62,Croatia
+1006,Vukovar-srijem,HRV,62,Croatia
+1007,Zadar-knin,HRV,62,Croatia
+1008,Zagreb,HRV,62,Croatia
+1935,Attard,MLT,156,Malta
+1936,Balzan,MLT,156,Malta
+1937,Birgu,MLT,156,Malta
+1938,Birkirkara,MLT,156,Malta
+1939,Birzebbugia,MLT,156,Malta
+1940,Bormla,MLT,156,Malta
+1941,Dingli,MLT,156,Malta
+1942,Fgura,MLT,156,Malta
+1943,Floriana,MLT,156,Malta
+1944,Fontana,MLT,156,Malta
+1945,Ghajnsielem,MLT,156,Malta
+1946,Gharb,MLT,156,Malta
+1947,Gharghur,MLT,156,Malta
+1948,Ghasri,MLT,156,Malta
+1949,Ghaxaq,MLT,156,Malta
+1950,Gudja,MLT,156,Malta
+1951,Gzira,MLT,156,Malta
+1952,Hamrun,MLT,156,Malta
+1953,Iklin,MLT,156,Malta
+1954,Isla,MLT,156,Malta
+1955,Kalkara,MLT,156,Malta
+1956,Kercem,MLT,156,Malta
+1957,Kirkop,MLT,156,Malta
+1958,Lija,MLT,156,Malta
+1959,Luqa,MLT,156,Malta
+1960,Marsa,MLT,156,Malta
+1961,Marsascala,MLT,156,Malta
+1962,Marsaxlokk,MLT,156,Malta
+1963,Mdina,MLT,156,Malta
+1964,Mellieha,MLT,156,Malta
+1965,Mgarr,MLT,156,Malta
+1966,Mosta,MLT,156,Malta
+1967,Mqabba,MLT,156,Malta
+1968,Msida,MLT,156,Malta
+1969,Munxar,MLT,156,Malta
+1970,Nadur,MLT,156,Malta
+1971,Naxxar,MLT,156,Malta
+1972,Paola,MLT,156,Malta
+1973,Pembroke,MLT,156,Malta
+1974,Pieta,MLT,156,Malta
+1975,Qala,MLT,156,Malta
+1976,Qormi,MLT,156,Malta
+1977,Qrendi,MLT,156,Malta
+1978,Rabat (malta),MLT,156,Malta
+1979,Rabat (victoria),MLT,156,Malta
+1980,Safi,MLT,156,Malta
+1981,San Giljan,MLT,156,Malta
+1982,San Gwann,MLT,156,Malta
+1983,San Lawrenz,MLT,156,Malta
+1984,San Pawl Ii-bahar,MLT,156,Malta
+1985,Sannat,MLT,156,Malta
+1986,Santa Lucija,MLT,156,Malta
+1987,Santa Venera,MLT,156,Malta
+1988,Siggiewi,MLT,156,Malta
+1989,Sliema,MLT,156,Malta
+1990,Swieqi,MLT,156,Malta
+1991,Ta' Xbiex,MLT,156,Malta
+1992,Tarxien,MLT,156,Malta
+1993,Valletta,MLT,156,Malta
+1994,Xaghra,MLT,156,Malta
+1995,Xewkija,MLT,156,Malta
+1996,Xghajra,MLT,156,Malta
+1997,Zabbar,MLT,156,Malta
+1998,Zebbug (gozo),MLT,156,Malta
+1999,Zebbug (malta),MLT,156,Malta
+2000,Zejtun,MLT,156,Malta
+2001,Zurrieq,MLT,156,Malta
+2619,Administrative unit not available,SMR,213,San Marino
+2675,Gorenjska,SVN,224,Slovenia
+2676,Goriska,SVN,224,Slovenia
+2677,Jugovzodna Slovenija,SVN,224,Slovenia
+2678,Koroska,SVN,224,Slovenia
+2679,Notranjsko-kraska,SVN,224,Slovenia
+2680,Obalno-kraska,SVN,224,Slovenia
+2681,Osrednjeslovenska,SVN,224,Slovenia
+2682,Podravska,SVN,224,Slovenia
+2683,Pomurska,SVN,224,Slovenia
+2684,Savinjska,SVN,224,Slovenia
+2685,Spodnjeposavska,SVN,224,Slovenia
+2686,Zasavska,SVN,224,Slovenia
+1336,Anatoliki Makedonia Kai Thraki,GRC,97,Greece
+1337,Attiki,GRC,97,Greece
+1338,Dytiki Ellada,GRC,97,Greece
+1339,Dytiki Makedonia,GRC,97,Greece
+1340,Ionioi Nisoi,GRC,97,Greece
+1341,Ipeiros,GRC,97,Greece
+1342,Kentriki Makedonia,GRC,97,Greece
+1343,Kriti,GRC,97,Greece
+1345,Peloponnisos,GRC,97,Greece
+1346,Sterea Ellada,GRC,97,Greece
+1347,Thessalia,GRC,97,Greece
+1348,Voreio Aigaio,GRC,97,Greece
+40766,Notio Aigaio,GRC,97,Greece
+2386,Aveiro,PRT,199,Portugal
+2387,Beja,PRT,199,Portugal
+2388,Braga,PRT,199,Portugal
+2389,Braganca,PRT,199,Portugal
+2390,Castelo Branco,PRT,199,Portugal
+2391,Coimbra,PRT,199,Portugal
+2392,Evora,PRT,199,Portugal
+2393,Faro,PRT,199,Portugal
+2394,Guarda,PRT,199,Portugal
+2405,Leiria,PRT,199,Portugal
+2406,Lisboa,PRT,199,Portugal
+2407,Portalegre,PRT,199,Portugal
+2408,Porto,PRT,199,Portugal
+2409,Santarem,PRT,199,Portugal
+2410,Setubal,PRT,199,Portugal
+2411,Viana Do Castelo,PRT,199,Portugal
+2412,Vila Real,PRT,199,Portugal
+2413,Viseu,PRT,199,Portugal
+652,Federacija Bosne I Hercegovine,BIH,34,Bosnia and Herzegovina
+653,Republika Srpska,BIH,34,Bosnia and Herzegovina
+2716,Andalucía,ESP,229,Spain
+2717,Aragón,ESP,229,Spain
+2720,Canarias,ESP,229,Spain
+2721,Cantabria,ESP,229,Spain
+2723,Castilla-La Mancha,ESP,229,Spain
+2722,Castilla y León,ESP,229,Spain
+2724,Cataluña/Catalunya,ESP,229,Spain
+2725,Ciudad Autónoma de Ceuta,ESP,229,Spain
+2730,Ciudad Autónoma de Melilla,ESP,229,Spain
+2729,Comunidad de Madrid,ESP,229,Spain
+2732,Comunidad Foral de Navarra,ESP,229,Spain
+2726,Comunitat Valenciana,ESP,229,Spain
+2727,Extremadura,ESP,229,Spain
+2728,Galicia,ESP,229,Spain
+2719,Illes Balears,ESP,229,Spain
+2734,La Rioja,ESP,229,Spain
+2733,País Vasco/Euskadi,ESP,229,Spain
+2718,Principado de Asturias,ESP,229,Spain
+2731,Región de Murcia,ESP,229,Spain
+25371,Borski,SRB,2648,Serbia
+25372,Branicevski,SRB,2648,Serbia
+25373,Grad Beograd,SRB,2648,Serbia
+25374,Jablanicki,SRB,2648,Serbia
+25375,Juzno-backi,SRB,2648,Serbia
+25376,Juzno-banatski,SRB,2648,Serbia
+25377,Kolubarski,SRB,2648,Serbia
+75108,Kosovski,KSV,75008,Kosovo
+75109,Kosovsko-mitrovatski,KSV,75008,Kosovo
+75110,Kosovsko-pomoravski,KSV,75008,Kosovo
+25381,Macvanski,SRB,2648,Serbia
+25382,Moravicki,SRB,2648,Serbia
+25383,Nisavski,SRB,2648,Serbia
+25384,Pcinjski,SRB,2648,Serbia
+75111,Pecki,KSV,75008,Kosovo
+25386,Pirotski,SRB,2648,Serbia
+25387,Podunavski,SRB,2648,Serbia
+25388,Pomoravski,SRB,2648,Serbia
+75112,Prizremski,KSV,75008,Kosovo
+25390,Rasinski,SRB,2648,Serbia
+25391,Raski,SRB,2648,Serbia
+25392,Severno-backi,SRB,2648,Serbia
+25393,Severno-banatski,SRB,2648,Serbia
+25394,Srednje-banatski,SRB,2648,Serbia
+25395,Sremski,SRB,2648,Serbia
+25396,Sumadijski,SRB,2648,Serbia
+25397,Toplicki,SRB,2648,Serbia
+25398,Zajecarski,SRB,2648,Serbia
+25399,Zapadno-backi,SRB,2648,Serbia
+25400,Zlatiborski,SRB,2648,Serbia
+1334,Administrative unit not available,GIB,95,Gibraltar (U.K.)
+1616,Abruzzi,ITA,122,Italy
+1617,Basilicata,ITA,122,Italy
+1618,Calabria,ITA,122,Italy
+1619,Campania,ITA,122,Italy
+1620,Emilia-romagna,ITA,122,Italy
+1621,Friuli-venezia Giulia,ITA,122,Italy
+1622,Lazio,ITA,122,Italy
+1623,Liguria,ITA,122,Italy
+1624,Lombardia,ITA,122,Italy
+1625,Marche,ITA,122,Italy
+1626,Molise,ITA,122,Italy
+1627,Piemonte,ITA,122,Italy
+1628,Puglia,ITA,122,Italy
+1629,Sardegna,ITA,122,Italy
+1630,Sicilia,ITA,122,Italy
+1631,Toscana,ITA,122,Italy
+1632,Trentino-alto Adige,ITA,122,Italy
+1633,Umbria,ITA,122,Italy
+1634,Valle D'aosta,ITA,122,Italy
+1635,Veneto,ITA,122,Italy
+391,Andorra La Vella,AND,7,Andorra
+392,Canillo,AND,7,Andorra
+393,Encamp,AND,7,Andorra
+394,Escaldes-engordany,AND,7,Andorra
+395,La Massana,AND,7,Andorra
+396,Ordino,AND,7,Andorra
+397,Sant Julia De Loria,AND,7,Andorra
+305,Berat,ALB,3,Albania
+306,Bulqize,ALB,3,Albania
+307,Delvine,ALB,3,Albania
+308,Devoll,ALB,3,Albania
+309,Diber,ALB,3,Albania
+310,Durres,ALB,3,Albania
+311,Elbasan,ALB,3,Albania
+312,Fier,ALB,3,Albania
+313,Gjirokaster,ALB,3,Albania
+314,Gramsh,ALB,3,Albania
+315,Has,ALB,3,Albania
+316,Kavaje,ALB,3,Albania
+317,Kolonje,ALB,3,Albania
+318,Korce,ALB,3,Albania
+319,Kruje,ALB,3,Albania
+320,Kucove,ALB,3,Albania
+321,Kukes,ALB,3,Albania
+322,Kurbin,ALB,3,Albania
+323,Lezhe,ALB,3,Albania
+324,Librazhd,ALB,3,Albania
+325,Lushnje,ALB,3,Albania
+326,Malesi E Madhe,ALB,3,Albania
+327,Mallakaster,ALB,3,Albania
+328,Mat,ALB,3,Albania
+329,Mirdite,ALB,3,Albania
+330,Peqin,ALB,3,Albania
+331,Permet,ALB,3,Albania
+332,Pogradec,ALB,3,Albania
+333,Puke,ALB,3,Albania
+334,Sarande,ALB,3,Albania
+335,Shkoder,ALB,3,Albania
+336,Skrapar,ALB,3,Albania
+337,Tepelene,ALB,3,Albania
+338,Tirane,ALB,3,Albania
+339,Tropoje,ALB,3,Albania
+340,Vlore,ALB,3,Albania
+2074,Administrative unit not available,MCO,166,Monaco
+2158,Drenthe,NLD,177,Netherlands
+2159,Flevoland,NLD,177,Netherlands
+2160,Friesland,NLD,177,Netherlands
+2161,Gelderland,NLD,177,Netherlands
+2162,Groningen,NLD,177,Netherlands
+2163,Limburg,NLD,177,Netherlands
+2164,Noord-brabant,NLD,177,Netherlands
+2165,Noord-holland,NLD,177,Netherlands
+2166,Overijssel,NLD,177,Netherlands
+2167,Utrecht,NLD,177,Netherlands
+2168,Zeeland,NLD,177,Netherlands
+2169,Zuid-holland,NLD,177,Netherlands
+1876,Diekirch,LUX,148,Luxembourg
+1877,Grevenmacher,LUX,148,Luxembourg
+1878,Luxembourg,LUX,148,Luxembourg
+1854,Balzers,LIE,146,Liechtenstein
+1855,Eschen,LIE,146,Liechtenstein
+1856,Gamprin,LIE,146,Liechtenstein
+1857,Mauren,LIE,146,Liechtenstein
+1859,Planken,LIE,146,Liechtenstein
+1860,Ruggell,LIE,146,Liechtenstein
+1861,Schaan,LIE,146,Liechtenstein
+1862,Schellenberg,LIE,146,Liechtenstein
+1863,Triesen,LIE,146,Liechtenstein
+1864,Triesenberg,LIE,146,Liechtenstein
+1865,Vaduz,LIE,146,Liechtenstein
+1248,Alsace,FRA,85,France
+1249,Aquitaine,FRA,85,France
+1250,Auvergne,FRA,85,France
+1251,Basse-Normandie,FRA,85,France
+1252,Bourgogne,FRA,85,France
+1253,Bretagne,FRA,85,France
+1254,Centre,FRA,85,France
+1255,Champagne-Ardenne,FRA,85,France
+1256,Corse,FRA,85,France
+1257,Franche-Comte,FRA,85,France
+1258,Haute-Normandie,FRA,85,France
+1259,Ile-de-France,FRA,85,France
+1260,Languedoc-Rousillon,FRA,85,France
+1262,Limousin,FRA,85,France
+1263,Lorraine,FRA,85,France
+1264,Midi-Pyrenees,FRA,85,France
+1265,Nord-Pas-de-Calais,FRA,85,France
+1266,Pays-de-la-Loire,FRA,85,France
+1267,Picardie,FRA,85,France
+1268,Poitou-Charentes,FRA,85,France
+1269,Provence-Alpes-Cote-d'Azur,FRA,85,France
+1270,Rhone-Alpes,FRA,85,France
+1308,Baden-Wuerttemberg,DEU,93,Germany
+1309,Bayern,DEU,93,Germany
+1310,Berlin,DEU,93,Germany
+1311,Brandenburg,DEU,93,Germany
+1312,Bremen,DEU,93,Germany
+1313,Hamburg,DEU,93,Germany
+1314,Hessen,DEU,93,Germany
+1315,Mecklenburg-Vorpommern,DEU,93,Germany
+1316,Niedersachsen,DEU,93,Germany
+1317,Nordrhein-Westfalen,DEU,93,Germany
+1318,Rheinland-Pfalz,DEU,93,Germany
+1319,Saarland,DEU,93,Germany
+1320,Sachsen,DEU,93,Germany
+1321,Sachsen-Anhalt,DEU,93,Germany
+1322,Schleswig-Holstein,DEU,93,Germany
+1323,Thueringen,DEU,93,Germany
+2807,Aargau,CHE,237,Switzerland
+2808,Appenzell Ausser-rhoden,CHE,237,Switzerland
+2809,Appenzell Inner-rhoden,CHE,237,Switzerland
+2810,Basel-landschaft,CHE,237,Switzerland
+2811,Basel-stadt,CHE,237,Switzerland
+2812,Bern,CHE,237,Switzerland
+2813,Fribourg,CHE,237,Switzerland
+2814,Geneve,CHE,237,Switzerland
+2815,Glarus,CHE,237,Switzerland
+2816,Graubunden,CHE,237,Switzerland
+2817,Jura,CHE,237,Switzerland
+2818,Luzern,CHE,237,Switzerland
+2819,Neuchatel,CHE,237,Switzerland
+2820,Nidwalden,CHE,237,Switzerland
+2821,Obwalden,CHE,237,Switzerland
+2822,Sankt Gallen,CHE,237,Switzerland
+2823,Schaffhausen,CHE,237,Switzerland
+2824,Schwyz,CHE,237,Switzerland
+2825,Solothurn,CHE,237,Switzerland
+2826,Thurgau,CHE,237,Switzerland
+2827,Ticino,CHE,237,Switzerland
+2828,Uri,CHE,237,Switzerland
+2829,Valais,CHE,237,Switzerland
+2830,Vaud,CHE,237,Switzerland
+2831,Zug,CHE,237,Switzerland
+2832,Zurich,CHE,237,Switzerland
+600,Region de Bruxelles-Capitale / Brussels Hoofdstedelijk Gewes,BEL,27,Belgium
+601,Vlaams Gewest,BEL,27,Belgium
+602,Region wallonne,BEL,27,Belgium
+478,Burgenland,AUT,18,Austria
+479,Karnten,AUT,18,Austria
+480,Niederosterreich,AUT,18,Austria
+481,Oberosterreich,AUT,18,Austria
+482,Salzburg,AUT,18,Austria
+483,Steiermark,AUT,18,Austria
+484,Tirol,AUT,18,Austria
+485,Vorarlberg,AUT,18,Austria
+486,Wien,AUT,18,Austria
+2242,Administrative unit not available,NFK,184,Norfolk Island (Aus.)
+2171,Auckland,NZL,179,New Zealand
+2172,Bay Of Plenty,NZL,179,New Zealand
+2173,Canterbury,NZL,179,New Zealand
+2174,East Cape,NZL,179,New Zealand
+2175,Hawke's Bay,NZL,179,New Zealand
+2176,Nelson-marlborough,NZL,179,New Zealand
+2177,Northland,NZL,179,New Zealand
+2178,Otago,NZL,179,New Zealand
+2179,Southland,NZL,179,New Zealand
+2180,Taranaki,NZL,179,New Zealand
+2181,Waikato,NZL,179,New Zealand
+2182,Wanganui-manawatu,NZL,179,New Zealand
+2183,Wellington,NZL,179,New Zealand
+2184,Westland,NZL,179,New Zealand
+933,Administrative unit not available,CCK,56,Cocos (Keeling) Islands (Aus.)
+931,Administrative unit not available,CXR,54,Christmas Island (Aus.)
+468,Australian Capital Territory,AUS,17,Australia
+469,Coral Sea Islands Territory,AUS,17,Australia
+470,New South Wales,AUS,17,Australia
+471,Northern Territory,AUS,17,Australia
+472,Other Territories,AUS,17,Australia
+473,Queensland,AUS,17,Australia
+474,South Australia,AUS,17,Australia
+475,Tasmania,AUS,17,Australia
+476,Victoria,AUS,17,Australia
+477,Western Australia,AUS,17,Australia
+467,Administrative unit not available,Ashmore and Cartier Islands (Aus.),16,Ashmore and Cartier Islands (Aus.)
+2290,Central,PNG,192,Papua New Guinea
+2291,Chimbu,PNG,192,Papua New Guinea
+2292,East New Britain,PNG,192,Papua New Guinea
+2293,East Sepik,PNG,192,Papua New Guinea
+2294,Eastern Highlands,PNG,192,Papua New Guinea
+2295,Enga,PNG,192,Papua New Guinea
+2296,Gulf,PNG,192,Papua New Guinea
+2297,Madang,PNG,192,Papua New Guinea
+2298,Manus,PNG,192,Papua New Guinea
+2299,Milne Bay,PNG,192,Papua New Guinea
+2300,Morobe,PNG,192,Papua New Guinea
+2301,National Capital District,PNG,192,Papua New Guinea
+2302,New Ireland,PNG,192,Papua New Guinea
+2303,Northern,PNG,192,Papua New Guinea
+2304,Northern Solomons,PNG,192,Papua New Guinea
+2305,Southern Highlands,PNG,192,Papua New Guinea
+2306,West New Britain,PNG,192,Papua New Guinea
+2307,West Sepik,PNG,192,Papua New Guinea
+2308,Western,PNG,192,Papua New Guinea
+2309,Western Highlands,PNG,192,Papua New Guinea
+3296,Malampa,VUT,262,Vanuatu
+3297,Penama,VUT,262,Vanuatu
+3298,Sanma,VUT,262,Vanuatu
+3299,Shefa,VUT,262,Vanuatu
+3300,Tafea,VUT,262,Vanuatu
+3301,Torba,VUT,262,Vanuatu
+2687,Administrative unit not available,SLB,225,Solomon Islands
+2170,Administrative unit not available,NCL,178,New Caledonia (Fr.)
+40187,Central,FJI,83,Fiji
+40188,Eastern,FJI,83,Fiji
+40189,Northern,FJI,83,Fiji
+40190,Western,FJI,83,Fiji
+2243,Administrative unit not available,MNP,185,Northern Mariana Islands (U.S.)
+2002,Administrative unit not available,MHL,157,Marshall Islands
+2150,Administrative unit not available,NRU,173,Nauru
+2278,Administrative unit not available,PLW,189,Palau
+1739,Administrative unit not available,KIR,135,Kiribati
+1359,Administrative unit not available,GUM,101,Guam (U.S.)
+2060,Administrative unit not available,FSM,163,Federated States of Micronesia
+2976,Administrative unit not available,TON,245,Tonga
+2618,Administrative unit not available,WSM,212,Samoa
+3103,Administrative unit not available,TUV,252,Tuvalu
+3391,Administrative unit not available,Wake Island (U.S.),265,Wake Island (U.S.)
+3392,Administrative unit not available,WLF,266,Wallis and Futuna (Fr.)
+2975,Administrative unit not available,TKL,244,Tokelau (N.Z.)
+1273,Administrative unit not available,PYF,87,French Polynesia (Fr.)
+2369,Administrative unit not available,PCN,197,Pitcairn Islands (U.K.)
+2241,Administrative unit not available,NIU,183,Niue (N.Z.)
+980,Administrative unit not available,COK,60,Cook Islands (N.Z.)
+389,Administrative unit not available,ASM,5,American Samoa (U.S.)
+61285,Grenadines,VCT,211,Saint Vincent and the Grenadines
+1352,Name Unknown,GRD,99,Grenada
+75500,Carriacou and Petite Martinique,GRD,99,Grenada
+75102,Administrative unit not available,CUW,75002,Curaçao (Neth.)
+75101,Administrative unit not available,Bonaire (Neth.),75001,Bonaire (Neth.)
+75104,Administrative unit not available,Sint Eustatius (Neth.),75004,Sint Eustatius (Neth.)
+75103,Administrative unit not available,Saba (Neth.),75003,Saba (Neth.)
+75105,Administrative unit not available,SXM,75005,Sint Maarten (Neth.)
+1358,Administrative unit not available,FRA,85,France
+75106,Administrative unit not available,Saint-Barthélemy (Fr.),75006,Saint-Barthélemy (Fr.)
+75107,Administrative unit not available,MAF,75007,Saint-Martin (Fr.)
+75408,Sovereign Base Areas of Akrotiri and Dhekelia (U.K.),CYP,64,Cyprus
+75405,Limassol,CYP,64,Cyprus

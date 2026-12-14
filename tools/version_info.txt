@@ -1,0 +1,29 @@
+# Windows version resource for CCKP_Extractor.exe (used by build_exe.bat via PyInstaller --version-file).
+# Shown in the exe's Properties > Details. Keep the numbers in step with APP_VERSION in cckp_gui.py.
+VSVersionInfo(
+  ffi=FixedFileInfo(
+    filevers=(5, 0, 0, 0),
+    prodvers=(5, 0, 0, 0),
+    mask=0x3f,
+    flags=0x0,
+    OS=0x40004,
+    fileType=0x1,
+    subtype=0x0,
+    date=(0, 0)
+  ),
+  kids=[
+    StringFileInfo([
+      StringTable('040904B0', [
+        StringStruct('CompanyName', 'Nippon Koei Co.,Ltd.'),
+        StringStruct('FileDescription', 'CCKP Extreme Precipitation Data Extractor'),
+        StringStruct('FileVersion', '5.0.0.0'),
+        StringStruct('InternalName', 'CCKP_Extractor'),
+        StringStruct('OriginalFilename', 'CCKP_Extractor.exe'),
+        StringStruct('ProductName', 'CCKP Extreme Precipitation Data Extractor'),
+        StringStruct('ProductVersion', '5.0'),
+        StringStruct('Comments', 'Developed by Nguyen Xuan Tinh (PhD), Nippon Koei Co.,Ltd. Water Resources & Energy Dept. E-Mail: xuantinhsea@gmail.com')
+      ])
+    ]),
+    VarFileInfo([VarStruct('Translation', [1033, 1200])])
+  ]
+)

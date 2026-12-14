@@ -1,0 +1,8 @@
+tkinter PyQt5 PySide2 PySide6
+numba llvmlite pyarrow scipy torch
+netCDF4 cftime h5py tables xarray dask distributed zarr numcodecs fsspec partd toolz
+cryptography lxml zmq tornado psutil yaml google_crc32c tqdm rich
+requests urllib3 certifi charset_normalizer jinja2 markupsafe
+bottleneck numexpr openpyxl xlrd xlsxwriter sqlalchemy botocore boto3 s3fs gcsfs
+IPython ipykernel jupyter_client notebook pytest sphinx
+setuptools pkg_resources

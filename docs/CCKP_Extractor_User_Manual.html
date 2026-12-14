@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CCKP Extreme Precipitation Data Extractor – User Manual</title>
+<style>
+  :root {
+    --ink: #0f172a; --body: #334155; --muted: #64748b; --line: #e2e8f0;
+    --soft: #f1f5f9; --primary: #2563eb; --primary-soft: #eff6ff; --accent: #f97316;
+    --warn-bg: #fffbeb; --warn-line: #fcd34d; --ok: #15803d;
+  }
+  * { box-sizing: border-box; }
+  html { font-size: 15px; }
+  body {
+    margin: 0; color: var(--body); background: #fff;
+    font-family: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+    line-height: 1.6;
+  }
+  main { max-width: 900px; margin: 0 auto; padding: 32px 40px 64px; }
+  h1, h2, h3, h4 { color: var(--ink); line-height: 1.25; }
+  h2 { font-size: 1.6rem; margin: 2.6rem 0 0.8rem; padding-top: 0.6rem; border-top: 3px solid var(--primary); }
+  h3 { font-size: 1.2rem; margin: 1.8rem 0 0.5rem; }
+  h4 { font-size: 1rem; margin: 1.2rem 0 0.3rem; }
+  h2 .num, h3 .num { color: var(--primary); margin-right: 0.4em; }
+  p { margin: 0.5rem 0 0.8rem; }
+  a { color: var(--primary); }
+  code, kbd, .mono { font-family: Consolas, "Cascadia Mono", monospace; font-size: 0.9em; }
+  code { background: var(--soft); padding: 1px 5px; border-radius: 4px; color: #0b3b8c; }
+  kbd {
+    display: inline-block; padding: 1px 7px; border: 1px solid #cbd5e1; border-bottom-width: 2px;
+    border-radius: 5px; background: #fff; color: var(--ink); font-size: 0.85em;
+  }
+  .ui { font-weight: 600; color: var(--ink); }
+  ul, ol { padding-left: 1.4rem; margin: 0.4rem 0 0.9rem; }
+  li { margin: 0.25rem 0; }
+
+  /* cover */
+  .cover { display: flex; gap: 28px; align-items: center; padding: 28px 0 24px; border-bottom: 1px solid var(--line); }
+  .cover img { width: 112px; height: 112px; }
+  .cover h1 { font-size: 2.1rem; margin: 0 0 4px; }
+  .cover .subtitle { font-size: 1.15rem; color: var(--muted); margin: 0 0 12px; }
+  .cover .meta { font-size: 0.95rem; margin: 0; }
+  .cover .meta b { color: var(--ink); }
+
+  /* contents */
+  nav.toc { margin: 24px 0 8px; padding: 18px 24px; background: var(--soft); border-radius: 10px; }
+  nav.toc h2 { border: 0; margin: 0 0 8px; padding: 0; font-size: 1.15rem; }
+  nav.toc ol { columns: 2; column-gap: 36px; margin: 0; padding-left: 1.3rem; }
+  nav.toc li { margin: 0.15rem 0; break-inside: avoid; }
+  nav.toc a { text-decoration: none; }
+
+  /* figures and tables */
+  figure { margin: 1rem 0 1.4rem; break-inside: avoid; }
+  figure img { display: block; max-width: 100%; border: 1px solid var(--line); border-radius: 8px; }
+  figure.narrow img { max-width: 360px; }
+  figure.medium img { max-width: 620px; }
+  figcaption { font-size: 0.88rem; color: var(--muted); margin-top: 6px; }
+  .side-by-side { display: flex; gap: 20px; align-items: flex-start; }
+  .side-by-side > figure { flex: 0 0 auto; margin-top: 0.3rem; }
+  .side-by-side > div { flex: 1 1 auto; }
+  table { width: 100%; border-collapse: collapse; margin: 0.6rem 0 1.2rem; font-size: 0.92rem; break-inside: auto; }
+  th, td { text-align: left; vertical-align: top; padding: 7px 10px; border-bottom: 1px solid var(--line); }
+  th { background: var(--soft); color: var(--ink); font-weight: 600; }
+  tr { break-inside: avoid; }
+  td.letter { width: 38px; }
+  .badge {
+    display: inline-flex; align-items: center; justify-content: center; width: 24px; height: 24px;
+    border-radius: 50%; background: var(--accent); color: #fff; font-weight: 700; font-size: 0.85rem;
+  }
+  .step {
+    display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px;
+    border-radius: 50%; background: var(--primary); color: #fff; font-weight: 700; font-size: 0.8rem;
+    vertical-align: 1px;
+  }
+  .tag { display: inline-block; padding: 0 7px; border-radius: 9px; font-size: 0.8rem; background: var(--soft); color: var(--muted); }
+
+  /* call-out boxes */
+  .note, .tip, .warn { padding: 10px 14px; border-radius: 8px; margin: 0.8rem 0 1.1rem; break-inside: avoid; }
+  .note { background: var(--primary-soft); border-left: 4px solid var(--primary); }
+  .tip { background: #f0fdf4; border-left: 4px solid var(--ok); }
+  .warn { background: var(--warn-bg); border-left: 4px solid var(--warn-line); }
+  .note b:first-child, .tip b:first-child, .warn b:first-child { color: var(--ink); }
+
+  pre {
+    background: #0f172a; color: #e2e8f0; padding: 12px 16px; border-radius: 8px; overflow-x: auto;
+    font-size: 0.86rem; line-height: 1.5; break-inside: avoid;
+  }
+  pre .c { color: #94a3b8; }
+  ol.steps { counter-reset: s; list-style: none; padding-left: 0; }
+  ol.steps > li { counter-increment: s; position: relative; padding-left: 38px; margin: 0.6rem 0; }
+  ol.steps > li::before {
+    content: counter(s); position: absolute; left: 0; top: 1px; width: 26px; height: 26px; border-radius: 50%;
+    background: var(--primary); color: #fff; font-weight: 700; font-size: 0.85rem;
+    display: flex; align-items: center; justify-content: center;
+  }
+  dl.glossary dt { font-weight: 700; color: var(--ink); margin-top: 0.8rem; }
+  dl.glossary dd { margin: 0.15rem 0 0 1.2rem; }
+  footer { margin-top: 48px; padding-top: 14px; border-top: 1px solid var(--line); font-size: 0.85rem; color: var(--muted); }
+
+  @page { size: A4; margin: 16mm 15mm 18mm; }
+  @page { @bottom-center { content: counter(page); font-size: 9pt; color: #64748b; } }
+  @media print {
+    html { font-size: 10.5pt; }
+    main { max-width: none; padding: 0; }
+    h2.page { break-before: page; }
+    h2, h3, h4, dl.glossary dt { break-after: avoid; }
+    dl.glossary dd { break-inside: avoid; }
+    .cover { padding-top: 40mm; border-bottom: 0; }
+    nav.toc { margin-top: 18mm; }
+    a { color: inherit; text-decoration: none; }
+    figure img { border-color: #cbd5e1; }
+    figure:not(.full):not(.narrow) img { max-height: 108mm; width: auto; }
+    .side-by-side { break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+<main>
+
+<header class="cover">
+  <img src="images/app_icon.png" alt="Application icon: a raindrop with rising bars">
+  <div>
+    <h1>CCKP Extreme Precipitation Data Extractor</h1>
+    <p class="subtitle">User manual · version 5.0</p>
+    <p class="meta">Developed by <b>Nguyen Xuan Tinh (PhD)</b><br>
+      Nippon Koei Co.,Ltd. Water Resources &amp; Energy Dept.<br>
+      〒102-8539: 5-4 Kojimachi, Chiyoda-ku, Tokyo, JAPAN<br>
+      E-Mail: <a href="mailto:xuantinhsea@gmail.com">xuantinhsea@gmail.com</a><br>
+      URL: <a href="https://www.n-koei.co.jp/consulting/english/">https://www.n-koei.co.jp/consulting/english/</a></p>
+  </div>
+</header>
+
+<nav class="toc">
+  <h2>Contents</h2>
+  <ol>
+    <li><a href="#intro">What the application does</a></li>
+    <li><a href="#setup">Installation and data folder</a></li>
+    <li><a href="#quick">Quick start</a></li>
+    <li><a href="#window">The main window</a></li>
+    <li><a href="#step1">Step 1 – Region</a></li>
+    <li><a href="#step2">Step 2 – Data</a></li>
+    <li><a href="#step3">Step 3 – Variables</a></li>
+    <li><a href="#results">Working with results</a></li>
+    <li><a href="#examples">Worked examples and example files</a></li>
+    <li><a href="#formats">Output file formats</a></li>
+    <li><a href="#trouble">Troubleshooting and FAQ</a></li>
+    <li><a href="#keys">Keyboard shortcuts</a></li>
+    <li><a href="#glossary">Glossary</a></li>
+  </ol>
+</nav>
+
+<!-- ======================================================================= -->
+<h2 id="intro" class="page"><span class="num">1</span>What the application does</h2>
+
+<p>The CCKP Extractor reads a local copy of the <b>CCKP (Climate Change Knowledge Portal) CMIP6
+extremes dataset</b> and turns it into tables and charts. You choose a place and the
+data you need, and the application collects the values from the thousands of CSV files in the
+dataset. The result is a single table that you can chart, filter and export.</p>
+
+<table>
+  <tr><th style="width:26%">What</th><th>Choices</th></tr>
+  <tr><td>Indicators</td><td><b>rx1day</b> – largest 1-day precipitation of the year;
+      <b>rx5day</b> – largest consecutive 5-day total; <b>rxmonth</b> – largest monthly total (all in mm)</td></tr>
+  <tr><td>Places</td><td>A whole country, one subnational region (province, state, …), or all regions of a country at once</td></tr>
+  <tr><td>Scenarios</td><td>Historical, SSP1-1.9, SSP1-2.6, SSP2-4.5, SSP3-7.0 and SSP5-8.5 – always all of them</td></tr>
+  <tr><td>Outputs</td><td><b>Climatology</b> – statistics for multi-decade periods (return levels, return periods, exceedance
+      probabilities, change factors, means, trends …);<br><b>Time series</b> – one value per year, 1995–2100</td></tr>
+  <tr><td>Percentiles</td><td>Median, 10th and 90th percentile of the climate-model ensemble</td></tr>
+  <tr><td>Exports</td><td>Tables as CSV; charts as PNG, PDF or SVG</td></tr>
+</table>
+
+<p>The application works offline. It never changes the dataset; it only reads it.</p>
+
+<!-- ======================================================================= -->
+<h2 id="setup"><span class="num">2</span>Installation and data folder</h2>
+
+<h3><span class="num">2.1</span>What you need</h3>
+<ul>
+  <li>Windows 10 or 11.</li>
+  <li>The CCKP extremes dataset, unpacked: the file <code>extremesdata.tar</code> unpacks to a folder named
+      <code>extremesdata</code> (about 1 GB, 14 000 files).</li>
+  <li>Either the packaged program (<code>CCKP_Extractor.exe</code>) or Python 3.10 or newer.</li>
+</ul>
+
+<h3><span class="num">2.2</span>Option A – packaged program (recommended)</h3>
+<ol>
+  <li>Copy the <code>CCKP_Extractor</code> folder to your computer, for example to <code>D:\Tools\CCKP_Extractor</code>.</li>
+  <li>Put the unpacked <code>extremesdata</code> folder <b>inside</b> it, next to the program:</li>
+</ol>
+<pre>CCKP_Extractor\
+  CCKP_Extractor.exe        <span class="c">← start the application with this</span>
+  extremesdata\             <span class="c">← the unpacked dataset goes here</span>
+  docs\                     <span class="c">← this manual</span>
+  examples\                 <span class="c">← example output files</span>
+  _internal\                <span class="c">← program files, do not change</span></pre>
+<ol start="3">
+  <li>Double-click <code>CCKP_Extractor.exe</code>. No installation and no Python are needed.</li>
+</ol>
+<p>If the dataset is somewhere else (a shared or external drive, for example), leave it there and point the
+application to it once. See <a href="#datafolder">2.4</a>.</p>
+
+<h3><span class="num">2.3</span>Option B – run from Python</h3>
+<pre><span class="c"># once</span>
+python -m pip install -r requirements.txt
+<span class="c"># every time</span>
+python cckp_gui.py</pre>
+<p>The required packages are pandas, numpy, PyQt6 and matplotlib. Version 5.0 was tested with Python 3.13,
+pandas 3.0, PyQt6 6.11 and matplotlib 3.11.</p>
+
+<h3 id="datafolder"><span class="num">2.4</span>Telling the application where the data is</h3>
+<p>At start-up the application looks for an <code>extremesdata</code> folder next to the program, then in the
+folder above it, then in the current folder. The status bar at the bottom right shows the result:</p>
+<ul>
+  <li><span class="ui" style="color:var(--ok)">Data: ready</span> – the dataset was found; you can extract.</li>
+  <li><span class="ui" style="color:#b91c1c">Data: not found</span> – a yellow banner appears above the results:</li>
+</ul>
+<figure>
+  <img src="images/data_missing.png" alt="Yellow banner: Data folder not found, with a Choose data folder button">
+  <figcaption>Figure 1 – Banner shown when the dataset cannot be found.</figcaption>
+</figure>
+<p>Click <span class="ui">Choose data folder…</span> (also in the <span class="ui">File</span> menu) and select the
+folder that <i>contains</i> <code>extremesdata</code>, or the <code>extremesdata</code> folder itself.
+The choice is remembered for the next start. While no data is available you can still open
+CSV files exported earlier.</p>
+
+<h3><span class="num">2.5</span>Building the program yourself (maintainers)</h3>
+<p>The source folder contains <code>build_exe.bat</code>, which builds the packaged program with
+PyInstaller:</p>
+<pre><span class="c"># folder build (about 170 MB, starts fast) → dist\CCKP_Extractor\CCKP_Extractor.exe</span>
+build_exe.bat
+<span class="c"># single file (about 75 MB, starts slower) → dist\CCKP_Extractor_onefile\CCKP_Extractor.exe</span>
+build_exe.bat onefile</pre>
+<p>The build needs PyInstaller (<code>python -m pip install pyinstaller</code>). It copies <code>docs</code>,
+<code>examples</code> and a short <code>README.txt</code> next to the program. The dataset is <b>not</b> included;
+copy <code>extremesdata</code> next to the program or use <span class="ui">Choose data folder…</span>.
+The script uses the <code>py</code> launcher or <code>python</code> on the PATH. To use another interpreter, run
+<code>set PYTHON=C:\path\to\python.exe</code> before <code>build_exe.bat</code>.</p>
+
+<!-- ======================================================================= -->
+<h2 id="quick"><span class="num">3</span>Quick start</h2>
+
+<p>This example extracts return-period information for Region II (Cagayan Valley), Philippines. It takes
+less than a minute.</p>
+<ol class="steps">
+  <li><b>Region.</b> In <span class="ui">Country</span>, type <code>phil</code> and pick <i>Philippines (PHL)</i>.
+      Click <span class="ui">One region</span> and pick <i>Region II (Cagayan Valley)</i>.</li>
+  <li><b>Data.</b> Indicator <i>Max 1-day precipitation (rx1day)</i>, Output <span class="ui">Climatology</span>,
+      Resolution <i>Period statistics</i>. Leave all three percentiles on.</li>
+  <li><b>Variables.</b> Type <code>100-year</code> in the filter box and tick the 100-year event under
+      <i>Return levels</i>, <i>Future return periods</i> and <i>AEP change factors</i>. Clear the filter and tick
+      <i>Mean climatology</i> as well.</li>
+  <li>Check the summary above the button, then click <span class="ui">Extract data</span>
+      (or press <kbd>Ctrl</kbd>+<kbd>Enter</kbd>).</li>
+  <li>Look at the <span class="ui">Table</span>, then switch to <span class="ui">Chart</span> and pick a variable.</li>
+  <li>Click <span class="ui">Export table…</span> to save the CSV and <span class="ui">Save chart…</span> to save the figure.</li>
+</ol>
+<p>The files this produces are included in the <code>examples</code> folder. See <a href="#examples">section 9</a>.</p>
+
+<!-- ======================================================================= -->
+<h2 id="window" class="page"><span class="num">4</span>The main window</h2>
+
+<p>The window has two parts. On the <b>left</b> you make the request in three numbered steps. On the
+<b>right</b> you look at the results.</p>
+<figure class="full">
+  <img src="images/window_tour.png" alt="Main window with the areas A to G marked">
+  <figcaption>Figure 2 – The main window after an extraction.</figcaption>
+</figure>
+<table>
+  <tr><th class="letter"></th><th style="width:24%">Area</th><th>What it is for</th></tr>
+  <tr><td><span class="badge">A</span></td><td>Step 1 – Region</td><td>Country, and whether you want the whole country, one region or all regions. See <a href="#step1">section 5</a>.</td></tr>
+  <tr><td><span class="badge">B</span></td><td>Step 2 – Data</td><td>Indicator, climatology or time series, temporal resolution and percentiles. See <a href="#step2">section 6</a>.</td></tr>
+  <tr><td><span class="badge">C</span></td><td>Step 3 – Variables</td><td>The quantities to extract (climatology only). See <a href="#step3">section 7</a>.</td></tr>
+  <tr><td><span class="badge">D</span></td><td>Summary and Extract</td><td>A one-line summary of the request and the <span class="ui">Extract data</span> button. If something is missing, the summary says what (in red) and the button is disabled.</td></tr>
+  <tr><td><span class="badge">E</span></td><td>Result bar</td><td>Every extraction is kept in the <span class="ui">Result</span> list. You can switch between results, remove one, open a CSV exported earlier, export the table or save the chart.</td></tr>
+  <tr><td><span class="badge">F</span></td><td>Table and Chart</td><td>The selected result as a sortable, filterable table and as a chart.</td></tr>
+  <tr><td><span class="badge">G</span></td><td>Status bar</td><td>Messages (rows extracted, files saved) and, on the right, whether the dataset was found.</td></tr>
+</table>
+<p>The divider between left and right can be dragged. The window remembers its size and your last choices.</p>
+
+<!-- ======================================================================= -->
+<h2 id="step1"><span class="num">5</span>Step 1 – Region</h2>
+
+<div class="side-by-side">
+  <figure class="narrow"><img src="images/sidebar_example1.png" alt="Sidebar with steps 1 to 3 filled in for the quick-start example" style="max-width:300px"></figure>
+  <div>
+    <h4>Country</h4>
+    <p>Click the box and type part of the country name or its three-letter ISO code (<code>PHL</code>,
+    <code>VNM</code>, <code>UGA</code> …). The list narrows as you type. 255 countries and territories
+    are available.</p>
+    <h4>Level</h4>
+    <ul>
+      <li><span class="ui">Country</span> – national values for the whole country.</li>
+      <li><span class="ui">One region</span> – one subnational region (province, state, region …).
+          A <span class="ui">Region</span> box appears. Type to search it in the same way.</li>
+      <li><span class="ui">All regions</span> – every subnational region of the country in one table, for
+          example all 17 regions of the Philippines or all 112 districts of Uganda. The note under
+          the buttons shows how many regions will be extracted.</li>
+    </ul>
+    <p>Region names and codes come from the file <code>national-subnational-relation.csv</code>, which is
+    included with the application.</p>
+  </div>
+</div>
+
+<!-- ======================================================================= -->
+<h2 id="step2"><span class="num">6</span>Step 2 – Data</h2>
+
+<h4>Indicator</h4>
+<p><b>rx1day</b>, <b>rx5day</b> or <b>rxmonth</b>. Each is the largest precipitation total of the year over
+1 day, 5 consecutive days or one month.</p>
+
+<h4>Output</h4>
+<ul>
+  <li><span class="ui">Climatology</span> – one value per scenario and <i>period</i> (for example 2035–2064).
+      This is where return levels, return periods, AEP, change factors, means, anomalies and trends are.
+      You choose the variables in step 3.</li>
+  <li><span class="ui">Time series</span> – one value per <i>year</i> for every scenario: historical 1995–2014 and
+      projections 2015–2100. Step 3 is hidden because there is only one variable.</li>
+</ul>
+
+<h4>Resolution (climatology only)</h4>
+<p>The resolution decides which variables and periods exist. Every period found in the dataset is
+extracted automatically; you do not choose periods.</p>
+<table>
+  <tr><th style="width:19%">Resolution</th><th style="width:27%">Variables</th><th style="width:20%">Historical periods</th><th>Projection periods (SSPs)</th></tr>
+  <tr><td>Period statistics</td><td>Return levels, return periods, AEP, future return periods, future AEP, change factors, mean and anomaly</td>
+      <td>1985–2014</td><td>2010–2039, 2035–2064, 2060–2089, 2070–2099</td></tr>
+  <tr><td>Annual</td><td>Mean and anomaly, natural variability, trend</td><td>1985–2014, 1995–2014</td>
+      <td>Mean: 2010–2039, 2020–2039, 2035–2064, 2040–2059, 2060–2079, 2060–2089, 2080–2099.<br>
+          Trend: 1971–2020, 2001–2050, 2051–2100; year of change: 1971–2100</td></tr>
+  <tr><td>Seasonal</td><td>As annual, one value per season (DJF, MAM, JJA, SON)</td><td>1995–2014</td>
+      <td>Mean: 2020–2039, 2040–2059, 2060–2079, 2080–2099; trend as annual</td></tr>
+  <tr><td>Monthly</td><td>Mean and anomaly, one value per month (JAN–DEC)</td><td>1995–2014</td>
+      <td>2020–2039, 2040–2059, 2060–2079, 2080–2099</td></tr>
+</table>
+<p>Seasonal and monthly tables get an extra <code>Season</code> or <code>Month</code> column.</p>
+
+<h4>Percentiles</h4>
+<p>The dataset gives each value as the <b>median</b>, <b>10th</b> and <b>90th percentile</b> across the
+climate models. Click a chip to switch it on or off. Keep all three if you want the charts to show the
+model range. At least one must be on.</p>
+
+<div class="side-by-side">
+  <figure class="narrow"><img src="images/sidebar_timeseries.png" alt="Sidebar set up for a time series" style="max-width:280px"></figure>
+  <div>
+    <p>With <span class="ui">Time series</span> selected, the <i>Resolution</i> box and step 3 disappear: the
+    sidebar only needs the region, indicator and percentiles. All scenarios are always extracted.</p>
+    <div class="note"><b>Note.</b> Climatology and time series are separate products in the dataset and are
+    computed differently. Their values are not directly comparable. For example, for Region II (Cagayan Valley),
+    the rx1day time series averages about 68 mm over 1995–2014, while the annual climatology for
+    1995–2014 is 138 mm. Compare values within one product.</div>
+  </div>
+</div>
+
+<!-- ======================================================================= -->
+<h2 id="step3"><span class="num">7</span>Step 3 – Variables</h2>
+
+<div class="side-by-side">
+  <figure class="narrow"><img src="images/variable_filter.png" alt="Variable list filtered by 100-year" style="max-width:300px"></figure>
+  <div>
+    <p>The variables are grouped. Tick single variables or a whole group. The numbers on the right
+    of a group show how many are ticked, for example <span class="mono" style="color:var(--primary)">1 / 8</span>.</p>
+    <ul>
+      <li><b>Filter box</b> – type part of a name or code (<code>100-year</code>, <code>AEP</code>, <code>500 mm</code>,
+          <code>trend</code>) to show only matching variables.</li>
+      <li><span class="ui">Select shown</span> ticks everything currently shown; <span class="ui">Clear</span> unticks all.</li>
+      <li>The grey tag on the right tells which scenarios have the variable:
+          <span class="tag">Hist</span> historical only, <span class="tag">SSP</span> projections only,
+          <span class="tag">Hist + SSP</span> both.</li>
+      <li>Hover over a variable to see its description and code.</li>
+    </ul>
+  </div>
+</div>
+
+<h4>Variable groups (period statistics)</h4>
+<table>
+  <tr><th style="width:22%">Group</th><th style="width:30%">Variables (code)</th><th style="width:9%">Data</th><th>Meaning and unit</th></tr>
+  <tr><td>Mean &amp; change</td><td>Mean climatology (<code>climatology</code>), anomaly vs. historical (<code>anomaly</code>)</td><td>Hist + SSP / SSP</td>
+      <td>Mean of the indicator over the period, and its change from the historical mean. mm</td></tr>
+  <tr><td>Return levels</td><td>1, 5, 10, 20, 25, 50, 100, 500-year event (<code>returnlevel100yr</code> …)</td><td>Hist</td>
+      <td>Precipitation reached or exceeded on average once every N years. mm</td></tr>
+  <tr><td>Return periods</td><td>25, 50, 100, 150, 200, 250, 300, 500, 1000 mm threshold (<code>returnperiod100mm</code> …)</td><td>Hist</td>
+      <td>Average number of years between exceedances of the threshold. years</td></tr>
+  <tr><td>Exceedance probability (AEP)</td><td>Same thresholds (<code>aep100mm</code> …)</td><td>Hist</td>
+      <td>Annual exceedance probability of the threshold. occurrences per year</td></tr>
+  <tr><td>Future return periods</td><td>Historical 1 … 500-year event (<code>frp100yr</code> …)</td><td>SSP</td>
+      <td>Return period, in a future period, of the event that was an N-year event historically. years</td></tr>
+  <tr><td>Future AEP</td><td>Historical 1 … 500-year event (<code>faep100yr</code> …)</td><td>SSP</td>
+      <td>Exceedance probability, in a future period, of the historical N-year event. occurrences per year</td></tr>
+  <tr><td>AEP change factors</td><td>Historical 1 … 500-year event (<code>changefactorfaep100yr</code> …)</td><td>SSP</td>
+      <td>Future AEP divided by the historical AEP of the same event. Above 1 means more frequent. no unit</td></tr>
+</table>
+
+<h4>Additional groups (annual and seasonal)</h4>
+<table>
+  <tr><th style="width:22%">Group</th><th style="width:30%">Variables (code)</th><th style="width:9%">Data</th><th>Meaning and unit</th></tr>
+  <tr><td>Natural variability</td><td><code>natvar</code>, <code>natvarlow</code>, <code>natvarhigh</code></td><td>Hist</td>
+      <td>Range of natural (internal) climate variability and its lower and upper bounds. mm</td></tr>
+  <tr><td>Trend</td><td><code>trend</code>, <code>trendconfidence</code>, <code>trendsignificance</code>, <code>yearofchange</code></td><td>SSP</td>
+      <td>Trend (mm per decade), its confidence (%) and significance, and the year the change emerges</td></tr>
+</table>
+
+<h4>Extracting</h4>
+<p>When the request is complete, click <span class="ui">Extract data</span> or press
+<kbd>Ctrl</kbd>+<kbd>Enter</kbd>. A progress bar replaces the button. <span class="ui">Cancel</span> stops the
+extraction. Typical times on a normal PC are under 1 second for one region, a few seconds for a country
+with all 52 period variables, and under 10 seconds for all 112 regions of Uganda with every variable
+and percentile.</p>
+
+<!-- ======================================================================= -->
+<h2 id="results"><span class="num">8</span>Working with results</h2>
+
+<h3><span class="num">8.1</span>The result list</h3>
+<p>Each extraction is added to the <span class="ui">Result</span> list at the top right (area E in Figure 2).
+Its title names the place, indicator and output. Pick an earlier result to show it again.
+<span class="ui">Remove</span> deletes the selected result from the list (not from disk). Results are kept
+until you close the application; export what you need.</p>
+
+<h3><span class="num">8.2</span>Table</h3>
+<figure>
+  <img src="images/table_filter.png" alt="Table filtered with frp100yr ssp245">
+  <figcaption>Figure 3 – The filter <code>frp100yr ssp245</code> shows the 12 matching rows of 186.</figcaption>
+</figure>
+<ul>
+  <li><b>Filter</b> – type words separated by spaces. A row is shown when it contains <i>all</i> the words in
+      any column (case does not matter). Examples: <code>ssp585 2070</code>, <code>returnlevel100yr median</code>,
+      <code>Cagayan p90</code>. The counter on the right shows <i>shown of total</i> rows.</li>
+  <li><b>Sort</b> – click a column header; click again to reverse.</li>
+  <li><b>Layout</b> (climatology only):
+    <ul>
+      <li><span class="ui">Long</span> – one row per value with a <code>Percentile</code> column. Best for pivot
+          tables, scripts and GIS joins.</li>
+      <li><span class="ui">Percentiles side by side</span> – one row per scenario, period and variable, with
+          <code>median</code>, <code>p10</code> and <code>p90</code> as columns. Easier to read and to paste into reports.</li>
+    </ul>
+  </li>
+</ul>
+<figure>
+  <img src="images/table_wide.png" alt="Table in the percentiles side by side layout">
+  <figcaption>Figure 4 – The same result with percentiles side by side.</figcaption>
+</figure>
+
+<h3><span class="num">8.3</span>Climatology chart</h3>
+<figure>
+  <img src="images/chart_climatology.png" alt="Climatology chart of the future return period of the historical 100-year event">
+  <figcaption>Figure 5 – Future return period of the historical 100-year rx1day event, Region II (Cagayan Valley).</figcaption>
+</figure>
+<ul>
+  <li><span class="ui">Variable</span> – the variable to plot (only variables in the result are listed).</li>
+  <li><span class="ui">Scenarios</span> – click a coloured chip to hide or show a scenario. Grey chips are
+      scenarios that have no data for this variable (for example, <i>Historical</i> for future return periods).</li>
+  <li><span class="ui">10th–90th range</span> – <span class="ui">Shaded</span> draws a band between the 10th and
+      90th percentile; <span class="ui">Error bars</span> draws bars, with the scenarios spread side by side, which
+      is easier to read when ranges overlap (Figure 6); <span class="ui">Off</span> shows the median only.
+      The range needs both the p10 and p90 percentiles.</li>
+  <li><span class="ui">Y-axis label</span> – replaces the automatic label (shown in grey) if you type one.</li>
+  <li>The historical value is drawn at its own period, left of the dashed line; projections are to the right.</li>
+  <li>For <b>monthly</b> and <b>seasonal</b> results a <span class="ui">Month</span> or <span class="ui">Season</span>
+      box appears (Figure 7). For <b>all-regions</b> results a <span class="ui">Region</span> box appears.</li>
+  <li>The toolbar under the chart zooms and pans; the house button resets the view.</li>
+</ul>
+<figure>
+  <img src="images/chart_errorbars.png" alt="AEP change factor chart drawn with error bars">
+  <figcaption>Figure 6 – AEP change factor of the historical 100-year event, drawn with error bars.</figcaption>
+</figure>
+<figure>
+  <img src="images/chart_monthly.png" alt="Monthly climatology chart for August">
+  <figcaption>Figure 7 – Monthly result: the Month box selects the month to plot.</figcaption>
+</figure>
+
+<h3><span class="num">8.4</span>Time-series chart</h3>
+<figure>
+  <img src="images/chart_timeseries.png" alt="Annual time series of rx1day for all scenarios, smoothed over 5 years">
+  <figcaption>Figure 8 – Annual rx1day time series, 5-year smoothing, with the 10th–90th percentile range.</figcaption>
+</figure>
+<ul>
+  <li><span class="ui">Scenarios</span> – click the chips to hide or show scenarios.</li>
+  <li><span class="ui">Smooth lines</span> – centred moving average over the chosen number of years (2–30).
+      Smoothing never runs across the gap between the historical run (to 2014) and the projections (from 2015).
+      Smoothing is applied to the chart only; the table and exports keep the original values.</li>
+  <li><span class="ui">Show 10th–90th percentile range</span> – shaded model range.</li>
+  <li>For all-regions results, pick the region to plot in the <span class="ui">Region</span> box.</li>
+</ul>
+
+<h3><span class="num">8.5</span>Saving and re-opening</h3>
+<table>
+  <tr><th style="width:26%">Action</th><th>What it does</th></tr>
+  <tr><td><span class="ui">Export table…</span> <kbd>Ctrl</kbd>+<kbd>S</kbd></td>
+      <td>Saves the table <b>as shown</b> to CSV: the current layout, and only the filtered rows if a filter is active
+          (the status bar says so). The suggested name describes the content, for example
+          <code>climatology_Region II (Cagayan Valley)_Philippines_rx1day_subnational.csv</code>.</td></tr>
+  <tr><td><span class="ui">Save chart…</span> <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>S</kbd></td>
+      <td>Saves the current chart as PNG (200 dpi), PDF or SVG. PDF and SVG stay sharp at any size in reports.</td></tr>
+  <tr><td><span class="ui">Open CSV…</span> <kbd>Ctrl</kbd>+<kbd>O</kbd></td>
+      <td>Loads a table exported earlier (either layout, or files from version 4). It is added to the result
+          list with full table and chart features. The dataset is not needed. Other CSV files open as a plain table.</td></tr>
+</table>
+<div class="tip"><b>Tip.</b> Keep the indicator code (<code>rx1day</code>, <code>rx5day</code>, <code>rxmonth</code>) in the
+file name when you rename exports. <span class="ui">Open CSV…</span> reads the indicator from the name.</div>
+
+<!-- ======================================================================= -->
+<h2 id="examples"><span class="num">9</span>Worked examples and example files</h2>
+
+<p>The <code>examples</code> folder contains the output of the two examples below. Open them with
+<span class="ui">Open CSV…</span> to try the table and chart features without the dataset, or open them in
+Excel to see the file layout.</p>
+<table>
+  <tr><th style="width:52%">File</th><th>Content</th></tr>
+  <tr><td><code>Example1_Cagayan_Valley_rx1day_climatology.csv</code></td><td>Example 1, long layout (186 rows)</td></tr>
+  <tr><td><code>Example1_Cagayan_Valley_rx1day_climatology_wide.csv</code></td><td>Example 1, percentiles side by side (62 rows)</td></tr>
+  <tr><td><code>Example1_Cagayan_Valley_rx1day_frp100yr_chart.png</code></td><td>Chart: future return period of the historical 100-year event</td></tr>
+  <tr><td><code>Example1_Cagayan_Valley_rx1day_changefactor100yr_chart.png</code></td><td>Chart: AEP change factor, error bars</td></tr>
+  <tr><td><code>Example2_Cagayan_Valley_rx1day_timeseries.csv</code></td><td>Example 2, annual time series 1995–2100 (106 rows)</td></tr>
+  <tr><td><code>Example2_Cagayan_Valley_rx1day_timeseries_chart.png</code></td><td>Chart: time series, all scenarios</td></tr>
+</table>
+
+<h3><span class="num">9.1</span>Example 1 – How will the 100-year daily rainfall change?</h3>
+<p><b>Question.</b> For Region II (Cagayan Valley), Philippines: how large is the historical 100-year 1-day
+rainfall, and how often will that rainfall occur in the future?</p>
+<p><b>Request.</b> Philippines → One region → Region II (Cagayan Valley); rx1day, Climatology, Period
+statistics, all percentiles; variables <code>climatology</code>, <code>returnlevel100yr</code>,
+<code>frp100yr</code>, <code>changefactorfaep100yr</code> (the <a href="#quick">quick start</a> steps).</p>
+<p><b>Result.</b> 186 rows. 4 variables × 3 percentiles; the historical variables have 1 period and the
+SSP variables have 5 scenarios × 4 periods. In the side-by-side layout:</p>
+<table>
+  <tr><th>Variable</th><th>Scenario</th><th>Period</th><th>median</th><th>p10</th><th>p90</th></tr>
+  <tr><td>returnlevel100yr</td><td>Historical</td><td>1985–2014</td><td>195.12 mm</td><td>103.88</td><td>332.59</td></tr>
+  <tr><td>frp100yr</td><td>SSP2-4.5</td><td>2035–2064</td><td>50.54 years</td><td>20.28</td><td>156.87</td></tr>
+  <tr><td>frp100yr</td><td>SSP2-4.5</td><td>2070–2099</td><td>43.67 years</td><td>13.53</td><td>131.66</td></tr>
+  <tr><td>frp100yr</td><td>SSP5-8.5</td><td>2070–2099</td><td>32.72 years</td><td>8.34</td><td>143.79</td></tr>
+  <tr><td>changefactorfaep100yr</td><td>SSP2-4.5</td><td>2070–2099</td><td>2.17</td><td>0.72</td><td>7.72</td></tr>
+  <tr><td>changefactorfaep100yr</td><td>SSP5-8.5</td><td>2070–2099</td><td>3.19</td><td>0.71</td><td>11.37</td></tr>
+</table>
+<p><b>Reading the result.</b> The historical 100-year 1-day rainfall is about 195 mm (model range
+104–333 mm). By 2070–2099 under SSP2-4.5, the model median expects that rainfall about once every
+44 years instead of once every 100 years. Its annual exceedance probability is 2.2 times the historical
+value; under SSP5-8.5 it is 3.2 times. The 10th–90th percentile ranges are wide and include change
+factors below 1. Report the range together with the median.</p>
+<figure class="medium">
+  <img src="../examples/Example1_Cagayan_Valley_rx1day_frp100yr_chart.png" alt="Example 1 chart">
+  <figcaption>Figure 9 – <code>Example1_Cagayan_Valley_rx1day_frp100yr_chart.png</code> as saved by <span class="ui">Save chart…</span></figcaption>
+</figure>
+
+<h3><span class="num">9.2</span>Example 2 – Year-by-year maximum daily rainfall</h3>
+<p><b>Request.</b> Same region and indicator, Output <span class="ui">Time series</span>, all percentiles.</p>
+<p><b>Result.</b> 106 rows (1995–2100). Historical values fill 1995–2014 and the SSP columns fill
+2015–2100. Each scenario has its median column plus <code>_p10</code> and <code>_p90</code> columns.</p>
+<p><b>Reading the result.</b> The 1995–2014 historical median averages 67.9 mm. For 2081–2100 the median
+averages 68.5 mm under SSP1-2.6, 71.8 mm under SSP2-4.5 and 84.9 mm under SSP5-8.5. Smoothing
+(Figure 8) makes the divergence of SSP5-8.5 after about 2060 easier to see.</p>
+
+<!-- ======================================================================= -->
+<h2 id="formats"><span class="num">10</span>Output file formats</h2>
+<p>All files are comma-separated text with a header row. Values are copied from the dataset unchanged.</p>
+
+<h4>Climatology – long layout</h4>
+<table>
+  <tr><th style="width:22%">Column</th><th>Content</th></tr>
+  <tr><td><code>Region Code</code></td><td>ISO3 code for country results (<code>PHL</code>); numeric region code for subnational results (<code>2357</code>)</td></tr>
+  <tr><td><code>Region Name</code>, <code>Country Name</code></td><td>Names from the relation file</td></tr>
+  <tr><td><code>Scenario</code></td><td><code>Historical</code>, <code>SSP119</code>, <code>SSP126</code>, <code>SSP245</code>, <code>SSP370</code>, <code>SSP585</code></td></tr>
+  <tr><td><code>Period</code></td><td>For example <code>2035-2064</code></td></tr>
+  <tr><td><code>Month</code> / <code>Season</code></td><td>Only for monthly (<code>JAN</code>…<code>DEC</code>) and seasonal (<code>DJF</code>, <code>MAM</code>, <code>JJA</code>, <code>SON</code>) results</td></tr>
+  <tr><td><code>Variable</code></td><td>Variable code, for example <code>returnlevel100yr</code> (see <a href="#step3">section 7</a>)</td></tr>
+  <tr><td><code>Percentile</code></td><td><code>median</code>, <code>p10</code> or <code>p90</code></td></tr>
+  <tr><td><code>Value</code></td><td>The value, in the unit of the variable</td></tr>
+</table>
+<h4>Climatology – percentiles side by side</h4>
+<p>Same columns, but <code>Percentile</code> and <code>Value</code> are replaced by the columns <code>median</code>,
+<code>p10</code> and <code>p90</code>.</p>
+<h4>Time series</h4>
+<p><code>Region Code</code>, <code>Region Name</code>, <code>Country Name</code>, <code>Year</code>, then per scenario a median column
+(<code>Historical</code>, <code>SSP1-1.9</code>, <code>SSP1-2.6</code>, <code>SSP2-4.5</code>, <code>SSP3-7.0</code>, <code>SSP5-8.5</code>) and the
+percentile columns <code>&lt;scenario&gt;_p10</code> and <code>&lt;scenario&gt;_p90</code>. Cells are empty where a scenario has no
+data (the historical run ends in 2014; projections start in 2015). All-regions results have one block of
+years per region.</p>
+
+<!-- ======================================================================= -->
+<h2 id="trouble"><span class="num">11</span>Troubleshooting and FAQ</h2>
+<table>
+  <tr><th style="width:34%">Problem</th><th>What to do</th></tr>
+  <tr><td>Status bar shows <span style="color:#b91c1c">Data: not found</span></td>
+      <td>Use <span class="ui">File → Choose data folder…</span> and select the folder that contains <code>extremesdata</code>
+          (<a href="#datafolder">2.4</a>). Make sure <code>extremesdata.tar</code> is fully unpacked.</td></tr>
+  <tr><td><span class="ui">Extract data</span> is greyed out</td>
+      <td>Read the red text above the button. It names the missing choice, for example a region or at least one variable.</td></tr>
+  <tr><td>A variable is missing from the list</td>
+      <td>Variables depend on the <span class="ui">Resolution</span>. Return levels and return periods are in
+          <i>Period statistics</i>; trends and natural variability are in <i>Annual</i> and <i>Seasonal</i>.</td></tr>
+  <tr><td>No historical values for future return periods, future AEP or change factors</td>
+      <td>That is expected: these variables only exist for the SSP scenarios (tag <span class="tag">SSP</span>).</td></tr>
+  <tr><td>The chart shows no 10th–90th range</td>
+      <td>Extract with both the 10th and 90th percentiles switched on.</td></tr>
+  <tr><td>Time-series values differ from the climatology</td>
+      <td>They are separate products of the dataset and are not directly comparable (<a href="#step2">section 6</a>).</td></tr>
+  <tr><td>A re-opened CSV shows no indicator in its title</td>
+      <td>The file name no longer contains <code>rx1day</code>, <code>rx5day</code> or <code>rxmonth</code>. The data is unaffected.</td></tr>
+  <tr><td>Windows SmartScreen warns when starting the program</td>
+      <td>The program is not code-signed. Choose <i>More info → Run anyway</i> if you received it from a trusted colleague.</td></tr>
+  <tr><td>An unexpected error message appears</td>
+      <td>The application keeps running; the last action may not have completed. Click <span class="ui">Show Details…</span>,
+          copy the technical text and send it with a short description of what you were doing to
+          <a href="mailto:xuantinhsea@gmail.com">xuantinhsea@gmail.com</a>.</td></tr>
+</table>
+
+<!-- ======================================================================= -->
+<h2 id="keys"><span class="num">12</span>Keyboard shortcuts</h2>
+<table>
+  <tr><th style="width:34%">Keys</th><th>Action</th></tr>
+  <tr><td><kbd>Ctrl</kbd>+<kbd>Enter</kbd></td><td>Extract data</td></tr>
+  <tr><td><kbd>Ctrl</kbd>+<kbd>O</kbd></td><td>Open CSV…</td></tr>
+  <tr><td><kbd>Ctrl</kbd>+<kbd>S</kbd></td><td>Export table…</td></tr>
+  <tr><td><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>S</kbd></td><td>Save chart…</td></tr>
+  <tr><td><kbd>F1</kbd></td><td>Quick guide</td></tr>
+  <tr><td><kbd>Ctrl</kbd>+<kbd>Q</kbd></td><td>Exit</td></tr>
+</table>
+<p>The <span class="ui">Help</span> menu also opens this manual (<span class="ui">User manual</span>) and the
+<span class="ui">About</span> box.</p>
+
+<!-- ======================================================================= -->
+<h2 id="glossary"><span class="num">13</span>Glossary</h2>
+<dl class="glossary">
+  <dt>CCKP</dt><dd>Climate Change Knowledge Portal: the source of the dataset, which provides CMIP6 climate projections aggregated to countries and subnational regions.</dd>
+  <dt>CMIP6</dt><dd>Coupled Model Intercomparison Project, phase 6: the set of global climate models behind the projections.</dd>
+  <dt>SSP</dt><dd>Shared Socioeconomic Pathway, a future emissions scenario. SSP1-1.9 (very low) and SSP1-2.6 (low),
+      SSP2-4.5 (intermediate), SSP3-7.0 (high), SSP5-8.5 (very high). The number after the dash is the radiative forcing in 2100 (W/m²).</dd>
+  <dt>Historical</dt><dd>Model simulation of the observed past climate, used as the reference (here 1985–2014 or 1995–2014).</dd>
+  <dt>Median, p10, p90</dt><dd>The 50th, 10th and 90th percentile of the values from the different climate models. The p10–p90 range shows the model uncertainty.</dd>
+  <dt>Return level (N-year event)</dt><dd>The precipitation amount that is reached or exceeded on average once every N years.</dd>
+  <dt>Return period</dt><dd>The average number of years between two exceedances of a given amount. Return period ≈ 1 / AEP.</dd>
+  <dt>AEP</dt><dd>Annual exceedance probability: the chance that a given amount is reached or exceeded in any one year (a 100-year event has an AEP of 0.01).</dd>
+  <dt>Future return period / future AEP</dt><dd>The return period or AEP, in a future period, of the amount that was the historical N-year event.</dd>
+  <dt>AEP change factor</dt><dd>Future AEP ÷ historical AEP of the same event. 2 means the event becomes twice as frequent.</dd>
+  <dt>Anomaly</dt><dd>Future value minus the historical value.</dd>
+  <dt>rx1day, rx5day, rxmonth</dt><dd>Largest 1-day, consecutive 5-day and monthly precipitation total of a year.</dd>
+  <dt>Long / wide layout</dt><dd>Long: one value per row. Wide: several values (here the percentiles) in neighbouring columns.</dd>
+</dl>
+
+<footer>
+  CCKP Extreme Precipitation Data Extractor 5.0 · User manual · Developed by Nguyen Xuan Tinh (PhD),
+  Nippon Koei Co.,Ltd. Water Resources &amp; Energy Dept., 〒102-8539: 5-4 Kojimachi, Chiyoda-ku, Tokyo, JAPAN ·
+  E-Mail: <a href="mailto:xuantinhsea@gmail.com">xuantinhsea@gmail.com</a> ·
+  URL: <a href="https://www.n-koei.co.jp/consulting/english/">https://www.n-koei.co.jp/consulting/english/</a>.
+  The climate data belongs to its providers. Check the CCKP terms of use when you publish results.
+</footer>
+
+</main>
+</body>
+</html>
