@@ -38,10 +38,15 @@ python -m pip install -r requirements.txt
 
 ## Data
 
-The CCKP extremes dataset is not included in this repository because of its size
-(about 1 GB). Unpack `extremesdata.tar` so that a folder named `extremesdata`
-sits next to `cckp_gui.py`, or point the program to it with
-**File → Choose data folder…**.
+The program reads the CCKP extremes dataset (`extremesdata.tar`, about 1 GB).
+It is too large for the repository itself, so it is a separate download:
+
+**[⬇ Download the CCKP extremes dataset](https://github.com/xuantinhsea/CCKP-Extreme-Precipitation-Data-Extractor/releases/tag/data-cckp-extremes)**
+
+Unpack it so that a folder named `extremesdata` sits next to `CCKP_Extractor.exe`
+(or next to `cckp_gui.py` when running from source), or point the program to it
+with **File → Choose data folder…**. The data comes from the World Bank Climate
+Change Knowledge Portal; see the download page for its source and licence.
 
 ## Run
 

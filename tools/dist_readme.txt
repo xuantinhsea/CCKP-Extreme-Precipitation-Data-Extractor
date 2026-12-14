@@ -11,7 +11,9 @@ START
 
 DATA
   The program reads the CCKP extremes dataset (the unpacked extremesdata.tar,
-  about 1 GB). It is not included. Either:
+  about 1 GB). It is not included here; download it from:
+    https://github.com/xuantinhsea/CCKP-Extreme-Precipitation-Data-Extractor/releases/tag/data-cckp-extremes
+  Unpack it, then either:
     - copy the "extremesdata" folder into this folder, next to CCKP_Extractor.exe, or
     - start the program and use  File > Choose data folder...  (remembered).
   The status bar shows "Data: ready" when the dataset is found.
