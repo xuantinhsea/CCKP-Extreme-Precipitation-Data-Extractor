@@ -66,6 +66,14 @@ The build copies the user manual and the example files next to the program.
 - Worked examples (Philippines, Region II – Cagayan Valley, Rx1day):
   [examples/](examples/)
 
+## License
+
+Released under the [MIT License](LICENSE).
+
+The CCKP dataset, and the example outputs derived from it, are not covered by
+this licence; they remain subject to the World Bank's terms for the Climate
+Change Knowledge Portal.
+
 ## Developer
 
 Developed by **Nguyen Xuan Tinh (PhD)**  

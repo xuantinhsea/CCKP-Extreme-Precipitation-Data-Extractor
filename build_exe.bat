@@ -108,6 +108,7 @@ if exist "docs" (
 )
 if exist "examples" robocopy "examples" "%OUT%\examples" *.* /njh /njs /nfl /ndl /np >nul
 copy /y "tools\dist_readme.txt" "%OUT%\README.txt" >nul
+if exist "LICENSE" copy /y "LICENSE" "%OUT%\LICENSE.txt" >nul
 
 echo.
 echo ===========================================================================
